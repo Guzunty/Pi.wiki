@@ -1,1 +1,1 @@
-Welcome to the Pi wiki!
+Welcome to the Guzunty Pi wiki!
