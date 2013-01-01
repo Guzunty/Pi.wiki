@@ -7,7 +7,7 @@ The purpose of the Guzunty Pi input/output expander is two-fold:-
 1. Protect the delicate GPIO pins of the Raspberry Pi computer and
 2. Provide up to a net 25 additional input/output expansion lines.
 
-The objective is for it to do this at very low cost. You should be able to build one of these for only about 15 bucks!
+The objective is for it to do this at very low cost. To keep the cost down, it is designed for easy home assembly. Anyone should be able to build one of these for only about 15 bucks!
 
 However, the Guzunty is much more than a simple I/O expander. It is programmable, so you can use it to do things that conventional line driver IC's could not achieve. Things which would otherwise use a lot of CPU time.
 
