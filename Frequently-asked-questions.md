@@ -6,16 +6,19 @@ Currently, the only way is to obtain and build a bare printed circuit board. The
 # How easy is it to build?
 Very easy indeed. The GuzuntyPI has been designed with 'through hole' components only. That is, there are no fiddly surface mount components to deal with at all. Just follow the advice in this great [guide](http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf) and you will be successful. Assembly time varies by soldering experience but most people would need less than an hour.
 
+# What can I do with it?
+Aside from the basic pin protection and I/O expansion, there are a great many things a GuzuntyPI can do. You can think of it like a swiss army knife peripheral or perhaps a 'glue' chip that can bring all the parts of your project together. Check out the Gallery pages to see some examples.
+
+# Do I have to create my own cores?
+Not at all. All you need is the loader available in the repository and a core that does what you need for your project. Once you have the right one, you may never need to replace the core with another. It really depends on whether you like to have many projects at once or one longer term project.
+
 # How do I create new cores?
-There are a number of tools you can use to create CPLD cores. If you are used to creating hardware schematics, you can use those to specify the required behavior of your core. Alternatively, if you prefer, you can use the VHDL and Verilog hardware definition languages. These languages have some similarities to the computer programming language Ada and so are often preferred by people with a programming background.
+The chances are you won't have to, but there is a free toolchain you can use to create CPLD cores. If you are used to creating hardware schematics, you can use those to specify the required behavior of your core. Alternatively, if you prefer, you can use the VHDL and Verilog hardware definition languages. These languages have some similarities to the computer programming language Ada and so are often preferred by people with a programming background.
 
 # Can I do core development on my Pi?
 Unfortunately not. The VHDL flow is supported by the Xilinx integrated development environment, ISE. For the foreseeable future, ISE runs only on Windows and a very limited subset of x86 Linux distributions.
 
-# Do I have to create my own cores?
-Not at all. All you need is the loader available in the repository and a core that does what you need for your project. Once you have the right one, you may never need to replace the core with another.
-
-# I don’t want to get into core development but I’d like to see a core to do ‘X’, how do I do that?
+# I don’t want to get into core development but I’d like to see a core to do ‘X’, what can I do?
 Create an enhancement issue in this repository and tag it with the ‘new core request’ label. If the function is general purpose, either myself or another community member will see if it can be fitted into an XC9572XL’s resources. If the function is very specific, you may have to download the toolchain and create your own core, perhaps starting with building blocks which can be found on the open hardware sites mentioned below. We are here to help you get started with the toolchain, but be aware that you will need to sign up with Xilinx to obtain a free copy of the development tools.
 
 # Are there other resources available?
