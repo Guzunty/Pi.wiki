@@ -1,0 +1,28 @@
+If your question is not answered below please raise an enhancement issue with your question in the body of the issue.
+
+# How do I get a GuzuntyPI?
+Currently, the only way is to obtain and build a bare printed circuit board. The cost for a PCB is only £3 including post and packing in the UK. For the moment, we must currently charge an additional amount to cover increased postage charges but for bare PCB’s this should not be a big deal. To obtain a PCB, please contact us by leaving a comment against issue #1 in this repository. For construction notes and a bill of materials please see the documentation section of this repository. We will review the methods for obtaining GuzuntyPI hardware frequently as the community and demand develops. If you would prefer a kit of parts for example, please indicate this by leaving a comment against issue #2. We estimate a full kit will cost about £10 ($15 US) including postage and packing in the UK.
+
+# How do I create new cores?
+There are a number of tools you can use to create CPLD cores. If you are used to creating hardware schematics, you can use those to specify the required behavior of your core. Alternatively, if you prefer, you can use the VHDL and Verilog hardware definition languages. These languages have some similarities to the computer programming language Ada and so are often preferred by people with a programming background.
+
+# Can I do core development on my Pi?
+Unfortunately not. The VHDL flow is supported by the Xilinx integrated development environment, ISE. For the foreseeable future, ISE runs only on Windows and x86 Linux systems.
+
+# Do I have to create my own cores?
+Not at all. All you need is the loader available in the repository and a core that does what you need for your project. Once you have the right one, you may never need to replace the core with another.
+
+# I don’t want to get into core development but I’d like to see a core to do ‘X’, how do I do that?
+Create an enhancement issue in this repository and tag it with the ‘new core request’ label. If the function is general purpose, either myself or another community member will see if it can be fitted into an XC9572XL’s resources. If the function is very specific, you may have to download the toolchain and create your own core, perhaps starting with building blocks which can be found on the open hardware sites mentioned below. We are here to help you get started. with the toolchain
+
+# Are there other resources available?
+Yes, there are websites that provide generic open source cores in several of the standard Hardware Definition Languages. One example of this is opencores.org. The difference in this website is that here we have cores that have been adapted as required to the XC9572XL CPLD and configured for use with a Raspberry Pi.
+
+# Can I create analog electronics?
+No. A Complex Programmable Logic Device is strictly digital only. You can of course use the CPLD to control analog signals using devices such as a CD4067.
+
+# What is the maximum clock speed?
+That depends to some extent on your design. For example, a simple clock divider core has been shown to work fine up the maximum external clock speed of 125MHz. By contrast, it was found that the LED driver design is best clocked much more slowly; at 4MHz or less.
+
+# How fast can the SPI be run?
+In theory, the SPI, or Serial Peripheral Interface can be clocked at the maximum rate provided by the Raspberry Pi, which provides a range between 3.814 kHz to 125 MHz. However, it has been found that data transfer at 125MHz is very unreliable. Since data transfer at 124MHz appears to be perfectly reliable, it is suspected that the 125MHz setting is unreliable for a reason unrelated to the GuzuntyPI board.
