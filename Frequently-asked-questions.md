@@ -3,6 +3,9 @@ If your question is not answered below please raise an enhancement issue with yo
 # How do I get a GuzuntyPI?
 Currently, the only way is to obtain and build a bare printed circuit board. The cost for a PCB is only £3 including post and packing in the UK. For the moment, we must currently charge an additional amount to cover increased postage charges but for bare PCB’s this should not be a big deal. To obtain a PCB, please contact us by leaving a comment against issue #1 in this repository. For construction notes and a bill of materials please see the documentation section of this repository. We will review the methods for obtaining GuzuntyPI hardware frequently as the community and demand develops. If you would prefer a kit of parts for example, please indicate this by leaving a comment against issue #2. We estimate a full kit will cost about £10 ($15 US) including postage and packing in the UK.
 
+# How easy is it to build?
+Very easy indeed. The GuzuntyPI has been designed with 'through hole' components only. That is, there are no fiddly surface mount components to deal with at all. Just follow the advice in this great [guide](http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf) and you will be successful. Assembly time varies by soldering experience but most people would need less than an hour.
+
 # How do I create new cores?
 There are a number of tools you can use to create CPLD cores. If you are used to creating hardware schematics, you can use those to specify the required behavior of your core. Alternatively, if you prefer, you can use the VHDL and Verilog hardware definition languages. These languages have some similarities to the computer programming language Ada and so are often preferred by people with a programming background.
 
