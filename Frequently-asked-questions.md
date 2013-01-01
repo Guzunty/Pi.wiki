@@ -7,13 +7,13 @@ Currently, the only way is to obtain and build a bare printed circuit board. The
 There are a number of tools you can use to create CPLD cores. If you are used to creating hardware schematics, you can use those to specify the required behavior of your core. Alternatively, if you prefer, you can use the VHDL and Verilog hardware definition languages. These languages have some similarities to the computer programming language Ada and so are often preferred by people with a programming background.
 
 # Can I do core development on my Pi?
-Unfortunately not. The VHDL flow is supported by the Xilinx integrated development environment, ISE. For the foreseeable future, ISE runs only on Windows and x86 Linux systems.
+Unfortunately not. The VHDL flow is supported by the Xilinx integrated development environment, ISE. For the foreseeable future, ISE runs only on Windows and a very limited subset of x86 Linux distributions.
 
 # Do I have to create my own cores?
 Not at all. All you need is the loader available in the repository and a core that does what you need for your project. Once you have the right one, you may never need to replace the core with another.
 
 # I don’t want to get into core development but I’d like to see a core to do ‘X’, how do I do that?
-Create an enhancement issue in this repository and tag it with the ‘new core request’ label. If the function is general purpose, either myself or another community member will see if it can be fitted into an XC9572XL’s resources. If the function is very specific, you may have to download the toolchain and create your own core, perhaps starting with building blocks which can be found on the open hardware sites mentioned below. We are here to help you get started. with the toolchain
+Create an enhancement issue in this repository and tag it with the ‘new core request’ label. If the function is general purpose, either myself or another community member will see if it can be fitted into an XC9572XL’s resources. If the function is very specific, you may have to download the toolchain and create your own core, perhaps starting with building blocks which can be found on the open hardware sites mentioned below. We are here to help you get started with the toolchain, but be aware that you will need to sign up with Xilinx to obtain a free copy of the development tools.
 
 # Are there other resources available?
 Yes, there are websites that provide generic open source cores in several of the standard Hardware Definition Languages. One example of this is opencores.org. The difference in this website is that here we have cores that have been adapted as required to the XC9572XL CPLD and configured for use with a Raspberry Pi.
