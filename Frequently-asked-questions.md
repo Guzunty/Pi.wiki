@@ -6,6 +6,9 @@ Currently, the only way is to obtain and build a bare printed circuit board. The
 # How easy is it to build?
 Very easy indeed. The GuzuntyPI has been designed with 'through hole' components only. That is, there are no fiddly surface mount components to deal with at all. Just follow the advice in our construction notes and this great [guide](http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf) to soldering and you will be successful. Assembly time varies by soldering experience but most people would need less than an hour.
 
+# How does it expand my RPi IO?
+It does this by implementing an SPI (Serial Peripheral Interface) interface that the RPi can send commands across. To do this, four pins are needed on the Guzunty CPLD chip and the corresponding dedicated SPI pins on the Raspberry Pi GPIO array are also needed. This leaves an additional 30 I/O pins available for expansion.
+
 # What can I do with it?
 Aside from the basic pin protection and I/O expansion, there are a great many things a GuzuntyPI can do. You can think of it like a swiss army knife peripheral or perhaps a 'glue' chip that can bring all the parts of your project together. Check out the Gallery pages to see some examples.
 
