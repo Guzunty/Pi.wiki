@@ -1,6 +1,6 @@
 If your question is not answered below please raise an enhancement issue with your question in the body of the issue.
 
-# How do I get a GuzuntyPI?
+# How do I get a Guz_unty_PI?
 Currently, the only way is to obtain and build a bare printed circuit board. The cost for a PCB is only £3 including post and packing in the UK. For the moment, we must currently charge an additional amount to cover increased postage charges but for bare PCB’s this should not be a big deal. To obtain a PCB, please contact us by leaving a comment against issue #1 in this repository. For construction notes and a bill of materials please see the documentation section of this repository. We will review the methods for obtaining GuzuntyPI hardware frequently as the community and demand develops. If you would prefer a kit of parts for example, please indicate this by leaving a comment against issue #2. We estimate a full kit will cost about £10 ($15 US) including postage and packing in the UK.
 
 # How do I create new cores?
