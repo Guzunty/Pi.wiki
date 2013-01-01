@@ -2,6 +2,8 @@
 
 # Welcome to Guzunty Pi Github Community
 
+![GuzuntyPI general image](https://github.com/Guzunty/Pi/blob/master/Documentation/Images/IMG_1783.jpg)
+
 The purpose of the Guzunty Pi input/output expander is two-fold:-
 
 1. Protect the delicate GPIO pins of the Raspberry Pi computer and
