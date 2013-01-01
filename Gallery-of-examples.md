@@ -1,0 +1,13 @@
+Some example uses for a GuzuntyPI board:
+
+# IO Expander
+There are several alternate IO Expansion cores, providing output heavy, input heavy and balanced configurations depending on the needs of your project.
+
+# 7 segment driver
+Drives a four digit, 7 segment LED display without CPU overhead.
+
+# Pulse Width Modulation
+Provides either 8 PWM outputs at 5 bit resolution or 4 PWMs at 8 bit resolution.
+
+# Arduino interface
+Allows programming and interaction with a 5 volt Arduino without risking damage to your Raspberry Pi. 
