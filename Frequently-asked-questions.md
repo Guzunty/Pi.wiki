@@ -4,7 +4,7 @@
 Currently, the only way to get one is to obtain and build a bare printed circuit board. The cost for a PCB is only £3 (about $4.50 US) including post and packing in the UK. For the moment, we must currently ask for an additional amount to cover increased postage charges for all destinations outside the UK. However, for bare PCB’s this should not be a big deal. We'll let you know the mailing costs before you commit your order. To obtain a PCB, please contact us by leaving a comment against issue #1 in this repository. For construction notes and a bill of materials please see the documentation section of this repository. We will review the methods for obtaining GuzuntyPI hardware frequently as the community and demand develops. If you would prefer a kit of parts for example, please indicate this by leaving a comment against issue #2. We estimate a full kit will cost about £10 ($15 US) including postage and packing in the UK.
 
 # What can I do with it?
-Aside from the basic pin protection and I/O expansion, there are a great many things a GuzuntyPI can do. You can think of it like a swiss army knife peripheral or a 'glue' chip that can bring all the parts of your project together. Check out the Gallery pages to see some examples.
+Aside from low cost pin protection and I/O expansion, there are a great many things a GuzuntyPI can do. You can think of it like a swiss army knife peripheral or as a glue device that can bring all the parts of your project together. Check out the Gallery pages to see some examples.
 
 # How easy is it to build?
 Very easy indeed. The GuzuntyPI has been designed with 'through hole' components only. That is, there are no fiddly surface mount components to deal with at all. Just follow the advice in our construction notes and this great [guide](http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf) to soldering and you will be successful. Assembly time varies by soldering experience but unless you really want to savour the experience, you'll need less than an hour.
@@ -37,10 +37,10 @@ Create an enhancement issue in this repository and tag it with the ‘new core r
 Yes, there are websites that provide generic open source cores in several of the standard Hardware Definition Languages. One example of this is opencores.org. The difference in this website is that here we have cores that have been adapted as required to the XC9572XL CPLD and configured for use with a Raspberry Pi.
 
 # Can I create analog electronics?
-No. A Complex Programmable Logic Device is strictly digital only. You can of course use the CPLD to control analog signals using devices such as a CD4067.
+No. A Complex Programmable Logic Device is strictly digital only. You can of course use the CPLD to control analog signals using devices such as a [CD4067](http://www.ti.com/lit/ds/symlink/cd4067b.pdf).
 
 # What is the maximum clock speed?
-The rated maximum clock speed speed of the CPLD is 178 million cycles per second (MHz). In practice the Raspberry Pi can provide a maximum hardware clock speed of 125MHz. The actual speed you might actually want to use depends to some extent on your design. For example, a simple clock divider core has been shown to work fine up the RPi's maximum external clock speed. By contrast, it was found that the LED driver design is best clocked much more slowly; at 4MHz or less.
+The rated maximum clock speed speed of the CPLD is 178 million cycles per second (MHz). In practice, the Raspberry Pi can provide a maximum hardware clock speed of 125MHz. The actual speed you might actually want to use depends to some extent on your design. For example, a simple clock divider core has been shown to work fine up the RPi's maximum external clock speed. By contrast, it was found that the LED driver design is best clocked much more slowly; at 4MHz or less.
 
 # How fast can the SPI be run?
 In theory, the SPI, or Serial Peripheral Interface can be clocked at the maximum rate provided by the Raspberry Pi, which provides a range between 3.814 kHz to 125 MHz. However, it has been found that data transfer at 125MHz is very unreliable. Since data transfer at 124MHz appears to be perfectly reliable, it is suspected that the 125MHz setting is unreliable for a reason unrelated to the GuzuntyPI board.
@@ -59,6 +59,9 @@ Yes, the Guzunty provides Ground, 3.3v and 5v outputs. These are taken from the 
 
 # Can I use the Guzunty with 5v level devices?
 Yes, the CPLD itself operates at 3.3v, but the IO pins are '5 volt tolerant'. This means that it will operate with 5 volt inputs without damage. On the output side, 3.3 volts is reliably sensed as a logic '1' in almost all 5 volt technology logic.
+
+# Can I use the Guzunty with 2.5v devices?
+Yes. To do this, you must remove the IO voltage jumper on the power header (P3) and provide an external 2.5v power source onto pin 2.
 
 # Is GuzuntyPI open source?
 You bet. The schematic is found here. The design was created in [Kicad](http://iut-tice.ujf-grenoble.fr/kicad/) and the design source files are in the repository. Source code for all cores and executables are also available in the repository.
