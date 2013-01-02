@@ -5,6 +5,7 @@ There are several alternate IO Expansion cores, providing output heavy, input he
 
 # 7 segment driver
 [[/Images/IMG_1789.jpg|width=500px]]
+
 Drives a four digit, 7 segment LED display without CPU overhead.
 
 # Pulse Width Modulation
