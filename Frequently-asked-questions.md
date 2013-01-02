@@ -58,7 +58,7 @@ The maximum number of 25 pins is less than the 30 free pins mentioned above in t
 Yes, the Guzunty provides Ground, 3.3v and 5v outputs. These are taken from the power pins on the RPi GPIO header and so **you must be sure to adhere to the overall power drain limits specified for the Pi itself**. Also, **take care not to jumper or otherwise short pins on the power header or you may damage your Pi** (the silk screen shows a warning beside a large exclamation mark to help remind you of this). The Guzunty itself does not draw much power unless it is sinking current for another device it is controlling.
 
 # Can I use the Guzunty with 5v level devices?
-Yes, the CPLD itself operates at 3.3v, but the IO pins are '5 volt tolerant'. This means that it will operate with 5 volt inputs without damage. On the output side, 3.3 volts is reliably sensed as a logic '1' in almost all 5 volt technology logic.
+Yes, the CPLD itself operates at 3.3v, but the IO pins are '5 volt tolerant'. This means that it will operate with 5 volt inputs without damage. On the output side, 3.3 volts is reliably sensed as a logic '1' in almost all 5 volt technology logic. One significant exception to this is 5v CMOS, which requires a level of 3.5v at its inputs to detect a logic '1' value.
 
 # Can I use the Guzunty with 2.5v devices?
 Yes. To do this, you must remove the IO voltage jumper on the power header (P3) and provide an external 2.5v power source onto pin 2.
