@@ -7,7 +7,7 @@ Currently, the only way to get one is to obtain and build a bare printed circuit
 Aside from the basic pin protection and I/O expansion, there are a great many things a GuzuntyPI can do. You can think of it like a swiss army knife peripheral or a 'glue' chip that can bring all the parts of your project together. Check out the Gallery pages to see some examples.
 
 # How easy is it to build?
-Very easy indeed. The GuzuntyPI has been designed with 'through hole' components only. That is, there are no fiddly surface mount components to deal with at all. Just follow the advice in our construction notes and this great [guide](http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf) to soldering and you will be successful. Assembly time varies by soldering experience but most people would need less than an hour.
+Very easy indeed. The GuzuntyPI has been designed with 'through hole' components only. That is, there are no fiddly surface mount components to deal with at all. Just follow the advice in our construction notes and this great [guide](http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf) to soldering and you will be successful. Assembly time varies by soldering experience but unless you really want to savour the experience, you'll need less than an hour.
 
 # How does it work?
 The XC9500XL CPLD is programmed using a file in the Xilinx Serial Vector Format. Cores you can download and cores that you make yourself are stored in this format. To program the CPLD with a particular core you use a utility that decodes the XSVF file and sets up the device using four special programming and test pins called collectively the JTAG interface. The CPLD retains its program during power down, so you only need to program it once (or until you move on to another project). The programming process takes at most a couple of minutes.
@@ -16,7 +16,7 @@ The XC9500XL CPLD is programmed using a file in the Xilinx Serial Vector Format.
 It does this by implementing an SPI (Serial Peripheral Interface) interface that the RPi can send commands across. To do this, four pins are needed on the Guzunty CPLD chip and the corresponding dedicated SPI pins on the Raspberry Pi GPIO array are also needed. This leaves an additional 30 I/O pins available for expansion.
 
 # How do I know which core to use?
-That's easy. Most XSVF files on this site have a coded filename, such as `gz_16o8i.xsvf`. The letters tell you what numbers of pins do what. In this example, the core provides 16 outputs and 8 inputs via the RPi's SPI interface. Besides 'o' and 'i', 'p' denotes a pulse width modulation output. As we get more requests for cores, this list may grow. Additionally, if the letter is upper case it means that the function is provided directly to a Raspberry Pi GPIO pin, rather than via the SPI interface.
+That's easy. Most XSVF files on this site have a coded filename, such as `gz_16o8i.xsvf`. The letters tell you what numbers of pins do what. In this example, the core provides 16 outputs and 8 inputs via the RPi's SPI interface. Besides 'o' and 'i', 'p' denotes a pulse width modulation output. As we get more requests for cores, this list may grow. Additionally, if the letter is upper case it means that the function is provided directly to a Raspberry Pi GPIO pin, rather than via the SPI interface. Cores which provide specialised functionality do not follow this name encoding convention. Examples are `gz_test.xsvf` (which can be used to test your completed board) and `gz_led_driver.xsvf` (which drives a 4 digit 7 segment display).
 
 # How do I know the pinouts for a particular core?
 A companion file for each core tells which Guzunty IO pins map to which functions of the core. For example, `outputs<0> FB2_MC2` means that the lowest output bit is mapped to the pin labeled 'FB2 2' on the board.
@@ -59,4 +59,3 @@ Yes, the Guzunty provides Ground, 3.3v and 5v outputs. These are taken from the 
 
 # Can I use the Guzunty with 5v level devices?
 Yes, the CPLD itself operates at 3.3v, but the IO pins are '5 volt tolerant'. This means that it will operate with 5 volt inputs without damage. On the output side, 3.3 volts is reliably sensed as a logic '1' in almost all 5 volt technology logic.
-
