@@ -3,11 +3,14 @@ If your question is not answered below please raise an enhancement issue with yo
 # How do I get a GuzuntyPI?
 Currently, the only way to get one is to obtain and build a bare printed circuit board. The cost for a PCB is only £3 (about $4.50 US) including post and packing in the UK. For the moment, we must currently ask for an additional amount to cover increased postage charges for destinations outside the UK. However, for bare PCB’s this should not be a big deal. We'll let you know the mailing costs before you commit your order. To obtain a PCB, please contact us by leaving a comment against issue #1 in this repository. For construction notes and a bill of materials please see the documentation section of this repository. We will review the methods for obtaining GuzuntyPI hardware frequently as the community and demand develops. If you would prefer a kit of parts for example, please indicate this by leaving a comment against issue #2. We estimate a full kit will cost about £10 ($15 US) including postage and packing in the UK.
 
+# What can I do with it?
+Aside from the basic pin protection and I/O expansion, there are a great many things a GuzuntyPI can do. You can think of it like a swiss army knife peripheral or a 'glue' chip that can bring all the parts of your project together. Check out the Gallery pages to see some examples.
+
 # How easy is it to build?
 Very easy indeed. The GuzuntyPI has been designed with 'through hole' components only. That is, there are no fiddly surface mount components to deal with at all. Just follow the advice in our construction notes and this great [guide](http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf) to soldering and you will be successful. Assembly time varies by soldering experience but most people would need less than an hour.
 
 # How does it work?
-The XC9500XL CPLD is programmed using a file in the Xilinx Serial Vector Format. Cores you can download and cores that you make yourself are stored in this format. To program the CPLD with a particular core you use a utility that decodes the XSVF file and sets up the device using four special programming and test pins called collectively the JTAG interface. The CPLD retains its program during power down, so you only need to program it once (or until you move on to another project). 
+The XC9500XL CPLD is programmed using a file in the Xilinx Serial Vector Format. Cores you can download and cores that you make yourself are stored in this format. To program the CPLD with a particular core you use a utility that decodes the XSVF file and sets up the device using four special programming and test pins called collectively the JTAG interface. The CPLD retains its program during power down, so you only need to program it once (or until you move on to another project). The programming process takes at most a couple of minutes.
 
 # How does the Guzunty expand my RPi IO?
 It does this by implementing an SPI (Serial Peripheral Interface) interface that the RPi can send commands across. To do this, four pins are needed on the Guzunty CPLD chip and the corresponding dedicated SPI pins on the Raspberry Pi GPIO array are also needed. This leaves an additional 30 I/O pins available for expansion.
@@ -17,9 +20,6 @@ That's easy. Most XSVF files on this site have a coded filename, such as `gz_16o
 
 # How do I know the pinouts for a particular core?
 A companion file for each core tells which Guzunty IO pins map to which functions of the core. For example, `outputs<0> FB2_MC2` means that the lowest output bit is mapped to the pin labeled 'FB2 2' on the board.
-
-# What can I do with it?
-Aside from the basic pin protection and I/O expansion, there are a great many things a GuzuntyPI can do. You can think of it like a swiss army knife peripheral or perhaps a 'glue' chip that can bring all the parts of your project together. Check out the Gallery pages to see some examples.
 
 # Do I have to create my own cores?
 Not at all. All you need is the loader available in the repository and a core that does what you need for your project. Once you have the right one, you may never need to replace the core with another. It really depends on whether you like to have many projects at once or one longer term project.
