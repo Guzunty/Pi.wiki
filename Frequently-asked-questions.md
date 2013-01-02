@@ -1,6 +1,6 @@
 **If your question is not answered below please raise an enhancement issue with your question in the body of the issue.** To do this, click the Issues tab above and click on 'New Issue' to get started.
 
-# How do I get a GuzuntyPI?
+# How do I get my hands on a GuzuntyPI?
 Currently, the only way to get one is to obtain and build a bare printed circuit board. The cost for a PCB is only £3 (about $4.50 US) including post and packing in the UK. For the moment, we must currently ask for an additional amount to cover increased postage charges for all destinations outside the UK. However, for bare PCB’s this should not be a big deal. We'll let you know the mailing costs before you commit your order. To obtain a PCB, please contact us by leaving a comment against issue #1 in this repository. For construction notes and a bill of materials please see the documentation section of this repository. We will review the methods for obtaining GuzuntyPI hardware frequently as the community and demand develops. If you would prefer a kit of parts for example, please indicate this by leaving a comment against issue #2. We estimate a full kit will cost about £10 ($15 US) including postage and packing in the UK.
 
 # What can I do with it?
@@ -40,7 +40,7 @@ Yes, there are websites that provide generic open source cores in several of the
 No. A Complex Programmable Logic Device is strictly digital only. You can of course use the CPLD to control analog signals using devices such as a CD4067.
 
 # What is the maximum clock speed?
-That depends to some extent on your design. For example, a simple clock divider core has been shown to work fine up the maximum external clock speed of 125MHz. By contrast, it was found that the LED driver design is best clocked much more slowly; at 4MHz or less.
+The rated maximum clock speed speed of the CPLD is 178 million cycles per second (MHz). In practice the Raspberry Pi can provide a maximum hardware clock speed of 125MHz. The actual speed you might actually want to use depends to some extent on your design. For example, a simple clock divider core has been shown to work fine up the RPi's maximum external clock speed. By contrast, it was found that the LED driver design is best clocked much more slowly; at 4MHz or less.
 
 # How fast can the SPI be run?
 In theory, the SPI, or Serial Peripheral Interface can be clocked at the maximum rate provided by the Raspberry Pi, which provides a range between 3.814 kHz to 125 MHz. However, it has been found that data transfer at 125MHz is very unreliable. Since data transfer at 124MHz appears to be perfectly reliable, it is suspected that the 125MHz setting is unreliable for a reason unrelated to the GuzuntyPI board.
@@ -55,7 +55,7 @@ The Guzunty board is highly configurable. Its default configuration is designed 
 The maximum number of 25 pins is less than the 30 free pins mentioned above in the interests of ensuring that the Raspberry Pi pin gets as much protection as possible. If you know what you are doing, you can modify the default configuration to make more IO available.
 
 # Can I power my projects from the Guzunty?
-Yes, the Guzunty provides Ground, 3.3v and 5v outputs. These are taken from the power pins on the RPi GPIO header and so **you must be sure to adhere to the overall power drain limits specified for the Pi itself**. The Guzunty itself does not draw much power unless it is sinking current for another device it is controlling.
+Yes, the Guzunty provides Ground, 3.3v and 5v outputs. These are taken from the power pins on the RPi GPIO header and so **you must be sure to adhere to the overall power drain limits specified for the Pi itself**. Also, **take care not to jumper or otherwise short pins on the power header or you may damage your Pi** (the silk screen shows a warning beside a large exclamation mark to help remind you of this). The Guzunty itself does not draw much power unless it is sinking current for another device it is controlling.
 
 # Can I use the Guzunty with 5v level devices?
 Yes, the CPLD itself operates at 3.3v, but the IO pins are '5 volt tolerant'. This means that it will operate with 5 volt inputs without damage. On the output side, 3.3 volts is reliably sensed as a logic '1' in almost all 5 volt technology logic.
