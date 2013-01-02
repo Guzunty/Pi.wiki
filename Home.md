@@ -17,6 +17,6 @@ A CPLD is like having several large breadboards laid out on your desk, full of e
 
 A CPLD program is often referred to as a ‘core’ to distinguish it from a regular computer program. Cores can do things thousands of times faster than an equivalent computer program. 
 
-This community has been started for Guzunty builders so that users can team up to create and share cores that work with the Raspberry Pi. We recommend you start with the [FAQ's](Frequently-asked-questions), then have a look in the cores section of the repository. You may well find a core already in there that does what you want (or maybe more than one).
+This community has been started for Guzunty builders so that users can team up to create and share cores that work with the Raspberry Pi. We recommend you start with the [[FAQ's|Frequently asked questions]], then have a look in the cores section of the repository. You may well find a core already in there that does what you want (or maybe more than one).
 
 Of course, even if you find what you are looking for, you can still learn to create your own cores if you want to. We guarantee you'll be glad you did, it will enable you to get even more out of this amazing, low cost device.
