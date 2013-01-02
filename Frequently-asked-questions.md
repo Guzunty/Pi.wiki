@@ -1,13 +1,22 @@
 If your question is not answered below please raise an enhancement issue with your question in the body of the issue.
 
 # How do I get a GuzuntyPI?
-Currently, the only way is to obtain and build a bare printed circuit board. The cost for a PCB is only £3 including post and packing in the UK. For the moment, we must currently charge an additional amount to cover increased postage charges for overseas but for bare PCB’s this should not be a big deal. We'll let you know the mailing costs before you commit your order. To obtain a PCB, please contact us by leaving a comment against issue #1 in this repository. For construction notes and a bill of materials please see the documentation section of this repository. We will review the methods for obtaining GuzuntyPI hardware frequently as the community and demand develops. If you would prefer a kit of parts for example, please indicate this by leaving a comment against issue #2. We estimate a full kit will cost about £10 ($15 US) including postage and packing in the UK.
+Currently, the only way to get one is to obtain and build a bare printed circuit board. The cost for a PCB is only £3 (about $4.50 US) including post and packing in the UK. For the moment, we must currently ask for an additional amount to cover increased postage charges for destinations outside the UK. However, for bare PCB’s this should not be a big deal. We'll let you know the mailing costs before you commit your order. To obtain a PCB, please contact us by leaving a comment against issue #1 in this repository. For construction notes and a bill of materials please see the documentation section of this repository. We will review the methods for obtaining GuzuntyPI hardware frequently as the community and demand develops. If you would prefer a kit of parts for example, please indicate this by leaving a comment against issue #2. We estimate a full kit will cost about £10 ($15 US) including postage and packing in the UK.
 
 # How easy is it to build?
 Very easy indeed. The GuzuntyPI has been designed with 'through hole' components only. That is, there are no fiddly surface mount components to deal with at all. Just follow the advice in our construction notes and this great [guide](http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf) to soldering and you will be successful. Assembly time varies by soldering experience but most people would need less than an hour.
 
-# How does it expand my RPi IO?
+# How does it work?
+The XC9500XL CPLD is programmed using a file in the Xilinx Serial Vector Format. Cores you can download and cores that you make yourself are stored in this format. To program the CPLD with a particular core you use a utility that decodes the XSVF file and sets up the device using four special programming and test pins called collectively the JTAG interface. The CPLD retains its program during power down, so you only need to program it once (or until you move on to another project). 
+
+# How does the Guzunty expand my RPi IO?
 It does this by implementing an SPI (Serial Peripheral Interface) interface that the RPi can send commands across. To do this, four pins are needed on the Guzunty CPLD chip and the corresponding dedicated SPI pins on the Raspberry Pi GPIO array are also needed. This leaves an additional 30 I/O pins available for expansion.
+
+# How do I know which core to use?
+That's easy. Most XSVF files on this site have a coded filename, such as `gz_16o8i.xsvf`. The letters tell you what numbers of pins do what. In this example, the core provides 16 outputs and 8 inputs via the RPi's SPI interface. Besides 'o' and 'i', 'p' denotes a pulse width modulation output. As we get more requests for cores, this list may grow. Additionally, if the letter is upper case it means that the function is provided directly to a Raspberry Pi GPIO pin, rather than via the SPI interface.
+
+# How do I know the pinouts for a particular core?
+A companion file for each core tells which Guzunty IO pins map to which functions of the core. For example, `outputs<0> FB2_MC2` means that the lowest output bit is mapped to the pin labeled 'FB2 2' on the board.
 
 # What can I do with it?
 Aside from the basic pin protection and I/O expansion, there are a great many things a GuzuntyPI can do. You can think of it like a swiss army knife peripheral or perhaps a 'glue' chip that can bring all the parts of your project together. Check out the Gallery pages to see some examples.
