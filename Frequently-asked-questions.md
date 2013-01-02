@@ -59,3 +59,6 @@ Yes, the Guzunty provides Ground, 3.3v and 5v outputs. These are taken from the 
 
 # Can I use the Guzunty with 5v level devices?
 Yes, the CPLD itself operates at 3.3v, but the IO pins are '5 volt tolerant'. This means that it will operate with 5 volt inputs without damage. On the output side, 3.3 volts is reliably sensed as a logic '1' in almost all 5 volt technology logic.
+
+# Is GuzuntyPI open source?
+You bet. The schematic is found here. The design was created in [Kicad](http://iut-tice.ujf-grenoble.fr/kicad/) and the design source files are in the repository. Source code for all cores and executables are also available in the repository.
