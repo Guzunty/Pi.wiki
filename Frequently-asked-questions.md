@@ -47,3 +47,16 @@ In theory, the SPI, or Serial Peripheral Interface can be clocked at the maximum
 
 # What are all the jumper pads on the underside?
 The Guzunty board is highly configurable. Its default configuration is designed to provide maximum protection for your Raspberry Pi. It is possible to reconfigure the board to your exact needs by cutting links between these pads and joining others with a blob of solder. You can explore the possibilities by studying the schematic. The default configuration will be useful to most people without modification. If you do modify the configuration, we'd love to hear what you did and why.
+
+# What is the maximum amount of IO I can get with an unmodified board?
+17 on P1 and 8 on P2, making a total of 25 IO pins.
+
+# It says above that there are 30 free pins on the chip. Why are they not all available?
+The maximum number of 25 pins is less than the 30 free pins mentioned above in the interests of ensuring that the Raspberry Pi pin gets as much protection as possible. If you know what you are doing, you can modify the default configuration to make more IO available.
+
+# Can I power my projects from the Guzunty?
+Yes, the Guzunty provides Ground, 3.3v and 5v outputs. These are taken from the power pins on the RPi GPIO header and so **you must be sure to adhere to the overall power drain limits specified for the Pi itself**. The Guzunty itself does not draw much power unless it is sinking current for another device it is controlling.
+
+# Can I use the Guzunty with 5v level devices?
+Yes, the CPLD itself operates at 3.3v, but the IO pins are '5 volt tolerant'. This means that it will operate with 5 volt inputs without damage. On the output side, 3.3 volts is reliably sensed as a logic '1' in almost all 5 volt technology logic.
+
