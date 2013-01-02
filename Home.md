@@ -1,4 +1,4 @@
-**Welcome to Guzunty Pi Github Community**
+**Welcome to the Guzunty Pi Github Community**
 
 [[/Images/IMG_1783.jpg|width=500px]]
 
@@ -13,7 +13,7 @@ However, the Guzunty is much more than a simple I/O expander. It is programmable
 
 At the heart of the Guzunty is a Xilinx [XC9500XL](http://www.xilinx.com/support/documentation/data_sheets/ds057.pdf) Complex Programmable Logic Device, or CPLD.
 
-A CPLD is like several large breadboards laid out on your desk, full of every combination of logic devices you are ever going to need. It is waiting to be told what to do. It doesn't need a host of jumper wires and it can be reprogrammed again and again (even at runtime), and it is small enough to fit on top of your Pi.
+A CPLD is like several large breadboards laid out on your desk, full of every combination of logic devices you are ever going to need. It is waiting to be told what to do. It doesn't need a host of jumper wires like a breadboard would. It can be reprogrammed again and again (even at runtime), and it is small enough to fit on top of your Pi.
 
 A CPLD program is often referred to as a ‘core’ to distinguish it from a regular computer program. Cores can do things thousands of times faster than an equivalent computer program. 
 
