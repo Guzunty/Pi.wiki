@@ -1,4 +1,4 @@
-**If you do not see a suitable core below, please raise a 'new core request issue' with a description of your requirement in the body of the issue.** To do this, click the Issues tab above and click on 'New Issue' to get started.
+**If you do not see a suitable core below, please raise a 'new core request' issue with a description of your requirement in the body of the issue.** To do this, click the Issues tab above and click on 'New Issue' to get started.
 
 **Output heavy**
 * gz_25o.xsvf
