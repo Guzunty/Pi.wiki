@@ -4,7 +4,7 @@ Some example uses for a GuzuntyPI board:
 There are several alternate IO Expansion cores, providing output heavy, input heavy and balanced configurations depending on the needs of your project.
 
 # 7 segment driver
-[[/Images/IMG_1783.jpg|width=500px]]
+[[/Images/IMG_1789.jpg|width=500px]]
 Drives a four digit, 7 segment LED display without CPU overhead.
 
 # Pulse Width Modulation
