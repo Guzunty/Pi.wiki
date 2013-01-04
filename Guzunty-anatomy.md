@@ -1,6 +1,8 @@
 Here is what all the pin groups are for:
 
-[[/Images/annotated_top.png|width=500px]]Blue are the programming jumpers.
+[[/Images/annotated_top.png|width=500px]]
+
+The blue pins to the right are the programming jumpers.
 
 Here is an unpopulated Guzunty printed circuit board.
 
