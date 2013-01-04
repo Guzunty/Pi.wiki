@@ -64,4 +64,4 @@ Yes, the CPLD itself operates at 3.3v, but the IO pins are '5 volt tolerant'. Th
 Yes. To do this, you must remove the IO voltage jumper on the power header (P3) and provide an external 2.5v power source onto pin 2.
 
 # Is GuzuntyPI open source?
-You bet. The schematic is found here. The design was created in [Kicad](http://iut-tice.ujf-grenoble.fr/kicad/) and the design source files are in the repository. Source code for all cores and executables are also available in the repository.
+You bet. The schematic is found [[here|Schematic]]. The design was created in [Kicad](http://iut-tice.ujf-grenoble.fr/kicad/) and the design source files are in the repository. Source code for all cores and executables are also available in the repository.
