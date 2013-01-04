@@ -1,6 +1,6 @@
 Here is what all the pin groups are for:
 
-[[/Images/annotated_top.png|width=500px]]
+[[/Images/annotated_top.png|width=500px]]Blue are the programming jumpers.
 
 Here is an unpopulated Guzunty printed circuit board.
 
