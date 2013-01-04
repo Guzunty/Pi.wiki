@@ -19,4 +19,4 @@ LEGEND: o = output, i = input, p = pwm
 **Specialised cores**
 * gz_led_driver.xsvf - 4 digit, 7 segment led display driver
 * gz_test.xsvf       - Simple clock divider test pattern
-* gz_arduino.xsvf    - Enables 5v Arduino programming
+* gz_arduino.xsvf    - Enables 5v Arduino programming and interfacing
