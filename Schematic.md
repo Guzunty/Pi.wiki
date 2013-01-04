@@ -1,6 +1,6 @@
 [[/Images/gz_schematic.png|width=1000px]]
 
-The Guzunty board schematic. A pdf version of this is available in the repository. Please note the license terms, CC BY-SA 3.0. For more details please [see](http://creativecommons.org/licenses/by-sa/3.0/). You may use this work freely under the terms of this license provided you provide attribution and a link back to the home page of this wiki from your distribution site and in any source code or hardware design files you redistribute.
+The Guzunty board schematic. A pdf version of this is available in the repository. Please note the license terms, CC BY-SA 3.0. For more details please see [this page](http://creativecommons.org/licenses/by-sa/3.0/). You may use this work freely under the terms of this license provided you provide attribution and a link back to the home page of this wiki from your distribution site and in any source code or hardware design files you redistribute.
 
 The following links are normally closed on the board:
 
