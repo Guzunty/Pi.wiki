@@ -1,7 +1,11 @@
+Here is what all the pin groups are for:
+
+[[/Images/annotated_top.png|width=500px]]
+
 Here is an unpopulated Guzunty printed circuit board.
 
-[[/Images/IMG_1783.jpg|width=500px]]
+[[/Images/top.png|width=500px]]
 Component side.
 
-[[/Images/IMG_1783.jpg|width=500px]]
+[[/Images/bottom.png|width=500px]]
 Solder side.
