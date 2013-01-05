@@ -3,7 +3,7 @@
 **Output heavy**
 * gz_25o.xsvf
 * gz_24o1i.xsvf
-* gz_16o8i.xsvf
+* gz_16o8i.xsvf - [fitter report](https://github.com/Guzunty/Pi/blob/master/src/gz_16i8o/gz_16o8i_html/fit/ascii.htm) - [wave](https://github.com/Guzunty/Pi/blob/master/src/gz_16i8o/gz_16o8i_wave.png)
 
 **Input heavy**
 * gz_8o16i.xsvf
