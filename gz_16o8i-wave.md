@@ -1,0 +1,2 @@
+This waveform shows how, when the sel signal goes low, the core accepts a bit stream on the mosi signal and sets the appropriate outputs. The testbench sends in a number of bytes and also changes the inputs. You can see the output bitstream change on the miso signal when the inputs change. 
+[[http://github.com/Guzunty/Pi/raw/master/src/gz_16i8o/gz_16o8i_wave.png|width=1200px]]
