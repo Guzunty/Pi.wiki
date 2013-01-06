@@ -18,7 +18,7 @@ Please excuse the dust, this page is under construction.
 
 **Pulse Width Modulation**
 * gz_4p.xsvf
-* gz_8p.xsvf
+* gz_8p8i.xsvf
 
 LEGEND: o = output, i = input, p = pwm
 
