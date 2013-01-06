@@ -18,7 +18,7 @@ Please excuse the dust, this page is under construction.
 
 **Pulse Width Modulation**
 * gz_4p.xsvf
-* gz_8p8i.xsvf
+* gz_8p8i.xsvf - [fitter report](https://github.com/Guzunty/Pi/raw/master/src/gz_8p8i/gz_8p8i.rpt) - [[wave|gz_8p8i waveform]]
 
 LEGEND: o = output, i = input, p = pwm
 
