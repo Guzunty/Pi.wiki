@@ -2,4 +2,4 @@ Nothing particularly remarkable about this one. Four bytes clocked in through th
 
 [[http://github.com/Guzunty/Pi/raw/master/src/gz_25o/gz_25o_wave.png|width=1200px]]
 
-Because there are so many outputs, the bottom three bits didn't fit in the screen capture.
+Because there are so many outputs, the bottom three bits didn't fit in the screen capture. Note that when the SPI selector goes idle, the byte count is rest. That is why the upper output bits take some time in the test case to get assigned a value.
