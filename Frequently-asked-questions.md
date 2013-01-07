@@ -19,7 +19,7 @@ It does this by implementing a Serial Peripheral Interface (SPI) that the RPi ca
 That's easy. First of all, decide how many inputs and outputs your project requires. Most XSVF files on this site have a coded filename, such as `gz_16o8i.xsvf`. The letters tell you what numbers of pins do what. In this example, the core provides 16 outputs and 8 inputs via the RPi's SPI interface. Besides 'o' and 'i', 'p' denotes a pulse width modulation output. As we get more requests for cores, this list may grow. Additionally, if the letter is upper case it means that the function is provided directly to a Raspberry Pi GPIO pin, rather than via the SPI interface. Cores which provide specialised functionality do not follow this name encoding convention. Examples are `gz_test.xsvf` (which can be used to test your completed board) and `gz_led_driver.xsvf` (which drives a 4 digit 7 segment display).
 
 # How do I know the pinouts for a particular core?
-A companion file for each core tells which Guzunty IO pins map to which functions of the core. For example, `outputs<0> FB2_MC2` means that the lowest output bit is mapped to the pin labeled 'FB2 2' on the board.
+The fitter report for each core tells which Guzunty IO pins map to which functions of the core. For example, `outputs<0> FB2_2` means that the lowest output bit is mapped to the pin labeled 'FB2 2' on the board.
 
 # Do I have to create my own cores?
 Not at all. All you need is the loader available in the repository and a core that does what you need for your project. Once you have the right one, you may never need to replace the core with another. It really depends on whether you like to have many projects at once or one longer term project.
