@@ -12,8 +12,8 @@ Please excuse the dust, this page is under construction.
 * gz_16o8i.xsvf - [fitter report](https://github.com/Guzunty/Pi/raw/master/src/gz_16o8i/gz_16o8i.rpt) - [[wave|gz_16o8i waveform]]
 
 **Input heavy**
-* gz_8o16i.xsvf
-* gz_1o24i.xsvf
+* gz_16i8o.xsvf
+* gz_24i1O.xsvf - [fitter report](https://github.com/Guzunty/Pi/raw/master/src/gz_24i1O/gz_24i1O.rpt) - [[wave|gz_24i1O waveform]]
 * gz_25i.xsvf
 
 **Pulse Width Modulation**
