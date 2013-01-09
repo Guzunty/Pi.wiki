@@ -21,6 +21,9 @@ That's easy. First of all, decide how many inputs and outputs your project requi
 # How do I know the pinouts for a particular core?
 The fitter report for each core tells which Guzunty IO pins map to which functions of the core. For example, `outputs<0> FB2_2` means that the lowest output bit is mapped to the pin labeled 'FB2 2' on the board.
 
+# How many RPi GPIO's does Guzunty tie up?
+In the standard configuration, unclocked cores tie up 4 GPIO pins for SPI (GPIO's 8, 9, 10 and 11). Clocked cores (see below) require one additional signal (GPIO4). Programming is done using GPIO's 17, 22, 23 and 24, however once the CPLD is programmed they are no longer dedicated. With reconfiguration, you could get the number of required dedicated pins down to 1 depending on what you're doing.
+
 # Do I have to create my own cores?
 Not at all. All you need is the loader available in the repository and a core that does what you need for your project. Once you have the right one, you may never need to replace the core with another. It really depends on whether you like to have many projects at once or one longer term project.
 
