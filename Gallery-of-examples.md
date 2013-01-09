@@ -12,4 +12,5 @@ Drives a four digit, 7 segment LED display without CPU overhead.
 Provides either 8 PWM outputs at 5 bit resolution or 4 PWMs at 8 bit resolution.
 
 # Arduino interface
-Allows programming and interaction with a 5 volt Arduino without risking damage to your Raspberry Pi. 
+[[/Images/IMG_1795.jpg|width=500px]]
+Allows programming and interaction with a 5 volt Arduino without risking damage to your Raspberry Pi. Here we're programming a bare bones arduino with only 6 wires of which two are supplying power to the ATMega MCU.
