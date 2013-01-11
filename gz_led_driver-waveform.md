@@ -6,4 +6,4 @@ There are four digit enable strobes and seven segment outputs. These are clocked
 
 [[http://github.com/Guzunty/Pi/raw/master/src/gz_led_driver/gz_led_driver_detail_wave.png|width=1200px]]
 
-Note that segments are illuminated when the segment bit is low. This suits a common anode seven segment display. For common cathode displays, the sense of the digit enables would be reversed and segments would be illuminated when the segment bit is high. 
+The example above is displaying the number 2013. Note that segments are illuminated when the segment bit is low. This suits a common anode seven segment display. For common cathode displays, the sense of the digit enables would be reversed and segments would be illuminated when the segment bit is high. 
