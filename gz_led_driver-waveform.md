@@ -4,6 +4,6 @@ This waveform shows the process of clocking in the four digits to be displayed. 
 
 There are four digit enable strobes and seven segment outputs. These are clocked too fast to see in the image above. The waveform below shows two refresh cycles at a time resolution that makes the strobing and segment enables visible.
 
-[[http://github.com/Guzunty/Pi/raw/master/src/gz_led_driver/gz_led_driver_wave_detail.png|width=1200px]]
+[[http://github.com/Guzunty/Pi/raw/master/src/gz_led_driver/gz_led_driver_wave_detail_wave.png|width=1200px]]
 
 Note that segments are illuminated when the segment bit is low. This suits a common anode seven segment display. For common cathode displays, the sense of the digit enables would be reversed and segments would be illuminated when the segment bit is high. 
