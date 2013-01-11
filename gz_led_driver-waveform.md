@@ -1,4 +1,4 @@
-This waveform shows the process of clocking in the four digits to be displayed. The digits are encoded as segments 'a' to 'g' mapped to bits 0 to 6, bit 7 ignored. The digits are clocked in digit 0 through digit 3. At the bottom, you see the cached digit registers getting the values clocked into them.
+This waveform shows the process of clocking in the four digits to be displayed. The digits are encoded as segments 'a' to 'g' mapped to bits 0 to 6, bit 7 ignored. As with all guzunty spi based cores, the bits are clocked in most significant bit (MSB) first. The digits are clocked in digit 0 through digit 3. At the bottom, you see the cached digit registers getting the values clocked into them.
 
 [[http://github.com/Guzunty/Pi/raw/master/src/gz_led_driver/gz_led_driver_wave.png|width=1200px]]
 
