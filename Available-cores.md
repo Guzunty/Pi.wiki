@@ -8,7 +8,7 @@ Please excuse the dust, this page is under construction.
 
 **Output heavy**
 * gz_25o.xsvf - [fitter report](https://github.com/Guzunty/Pi/raw/master/src/gz_25o/gz_25o.rpt) - [[wave|gz_25o waveform]]
-* gz_24o1i.xsvf
+* gz_24o1I.xsvf - [fitter report](https://github.com/Guzunty/Pi/raw/master/src/gz_24o1I/gz_24o1I.rpt) - [[wave|gz_24o1I waveform]]
 * gz_16o8i.xsvf - [fitter report](https://github.com/Guzunty/Pi/raw/master/src/gz_16o8i/gz_16o8i.rpt) - [[wave|gz_16o8i waveform]]
 
 **Input heavy**
