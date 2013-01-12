@@ -1,0 +1,20 @@
+Building a Guzunty is very straightforward. These notes will ensure that you have success first time.
+
+#Tools
+To build a Guzunty, you will need:
+
+* A soldering iron for electronics, 15 to 30 watts should be great. Don't try to use one which is designed for plumbing. If you have a temperature controlled one so much the better, but its not essential.
+* Solder, we recommend using 60/40 lead tin multi core solder. Its not ROHS, but you're only building one and you'll be reusing it a lot. Lead free solder has a higher melting point and can be more difficult to work with.
+* Tip cleaning sponge. A clean iron tip makes the job so much easier.
+* A multimeter. Not absolutely essential, but highly recommended for testing before you connect the Guzunty to your Raspberry Pi.
+* A solder sucker and or soldering braid for correcting mistakes. If you don't make any, you won't need 'em.
+* A pair of small side wire cutters.
+
+#Assembly
+* Before you start, study this soldering guide. It's easy to read and has some great tips.
+* Next, look at the printed circuit board. One side of the board has a lot of square solder pads on it. This the solder side of the board. The other side has printing all over it showing the location and orientation of each component. This is the component side. Hold the board so that the component side is towards you and the header pin position labeled 'P1' is at the top of the board. Unless stated otherwise, all references in this guide to the left, top etc. of the board will be with reference to this position.
+* Start with the three resistors. They are all the same value and can go in either way. Bend the leads so that the leads enter the board at a right angle. The resistors go at the right hand side of the board at the positions labeled R1, R2 and R3. As recommended in the soldering guide, insert the components and bend the legs out slightly on the solder side, before turning the board over and soldering the six places where the leads pass through. Check twice and solder once. Avoid putting solder on unoccupied pads, since doing this will block the through board holes that will be occupied by another component later. Once soldering is complete, trim the excess leads. 
+* Next identify the three ceramic capacitors. They look like flat orange disks. Like the resistors, these capacitors can go in either way round. Use the same insertion and soldering procedure for these.
+* Next up, the tantalum capacitors. These are more brown than orange and look more lumpy than the flat ceramic capacitors. Unlike the ceramic capacitors these caps have polarity. Look for a '+' mark on the capacitor body and ensure that the lead next to this mark goes into the correct hole in the PCB (the PCB also bears a '+' mark). Once inserted, bend, turn over, solder and trim.
+* Now let's add the CPLD socket. This will fit into the board four different ways. ONLY ONE IS CORRECT. The socket has a chamfer (diagonal bit chopped off) at one corner. This goes to the top left as you look ath the PCB. Check twice, turn the board over and solder. Solder just one pin and check that the socket is sitting down nicely on the PCB. If not, reheat the pin while pushing down on the socket. Now solder the other 43 pins.
+* Now lets add the 17 way single in line header pins. There are two of them which go into positions P1 and P2 along the top and bottom of the board.
