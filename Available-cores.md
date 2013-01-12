@@ -24,5 +24,5 @@ LEGEND: o = output, i = input, p = pwm
 
 **Specialised cores**
 * gz_led_driver.xsvf - 4 digit, 7 segment led display driver - [fitter report](https://github.com/Guzunty/Pi/raw/master/src/gz_led_driver/gzleddrvr.rpt) - [[wave|gz_led_driver waveform]]
-* gz_test.xsvf       - Simple clock divider test pattern
+* gz_test.xsvf       - Simple clock divider test pattern - [fitter report](https://github.com/Guzunty/Pi/raw/master/src/gz_test/gz_test.rpt) - [[wave|gz_test waveform]]
 * gz_arduino.xsvf    - Enables 5v Arduino programming and interfacing - [fitter report](https://github.com/Guzunty/Pi/raw/master/src/gz_arduino/gz_arduino.rpt) - [[wave|gz_arduino waveform]]
