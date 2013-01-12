@@ -1,0 +1,1 @@
+This core provides 24 outputs via and 1 direct input.
