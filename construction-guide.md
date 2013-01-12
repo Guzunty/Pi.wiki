@@ -17,4 +17,28 @@ To build a Guzunty, you will need:
 * Next identify the three ceramic capacitors. They look like flat orange disks. Like the resistors, these capacitors can go in either way round. Use the same insertion and soldering procedure for these.
 * Next up, the tantalum capacitors. These are more brown than orange and look more lumpy than the flat ceramic capacitors. Unlike the ceramic capacitors these caps have polarity. Look for a '+' mark on the capacitor body and ensure that the lead next to this mark goes into the correct hole in the PCB (the PCB also bears a '+' mark). Once inserted, bend, turn over, solder and trim.
 * Now let's add the CPLD socket. This will fit into the board four different ways. ONLY ONE IS CORRECT. The socket has a chamfer (diagonal bit chopped off) at one corner. This goes to the top left as you look ath the PCB. Check twice, turn the board over and solder. Solder just one pin and check that the socket is sitting down nicely on the PCB. If not, reheat the pin while pushing down on the socket. Now solder the other 43 pins.
-* Now lets add the 17 way single in line header pins. There are two of them which go into positions P1 and P2 along the top and bottom of the board.
+* Now lets add the 17 way single in line header pins. There are two of them which go into positions P1 and P2 along the top and bottom of the board. Do them one at a time and don't solder all 17 pins at once. Instead insert the strip of pins into the component side of the board and solder just one pin towards the centre of the header. Now turn the board over and check that the connector is sitting right down on the PCB and that the pins are at right angles to the board. If not use a finger at one end of the strip to adjust the header angle while you briefly reheat the single pin. Don't put your finger on the pin you are reheating, you *will* burn it. Once you're happy, solder the other pins. Repeat for the other header.
+* Insert the 2 x 13 Raspberry Pi socket into the *solder side* of the PCB (this is the only component that goes into the component side). Again, solder just one pin on the component side. Turn the board over, check for alignment and seating and adjust as necessary. Then solder all the other pins.
+* Now we have just jumper pin arrays to go. Start with the 1 x 5 pins first. Use the same 'solder one pin, align, solder the rest' strategy. Repeat for the four 1 x 3 jumpers.
+* Congratulations! You're done soldering.
+
+#Check your work
+* Use a multimeter to check the resistance between 3.3v and 5v. It should be open circuit (i.e. infinite resistance). A digital multimeter will likely show a single '1' digit or say something like 'open' if its a fancy one. An analog multimeter needle should not even twitch.
+* Check between Ground and 5v. This should also be open circuit.
+* Check between Ground and 3.3v. This should *not* be open circuit, but should show a very large value upwards of 5 MegaOhm. If you hold the measurement for a while, you may see the reading increase.
+* If any of these readings differ from the above, do *not* connect it to your Raspberry Pi. It might damage it. Instead, examine all solder joints for signs that you might have created a bridge between pads that were not meant to be connected. If you find one, use some solder braid to wick away the excess solder. Be sure to check the soldering on both sides of the PCB.
+
+#Plug in and continue the checks
+* Plug the Guzunty onto the GPIO connector on your Raspberry Pi.
+* Switch on and watch for signs of activity on the RPi LEDs. The Power and SD card access lights should come on immediately followed by the other lights after a few seconds. If the other lights do not come on within ten seconds power down the Pi, remove the Guzunty and re-examine your soldering. Do not retry unless you find and correct a solder bridge.
+
+#Download the programming and test utilities
+* gz_load
+* gz_test.xsvf
+* gz_test
+
+#Program and test
+* The CPLD is blank, so you must first program it.
+* sudo gz_load gz_test.xsvf
+* Wait for the loader to complete (about 45 seconds). If you see a message like 'TDO mismatch and retries exceeded', you probably forgot to install the programming jumpers. Otherwise the loader should report 'SUCCESS'.
+* Now run the tester which simply turns on the hardware clock on GPIO4. 
