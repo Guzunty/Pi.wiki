@@ -4,7 +4,7 @@ Building a Guzunty is very straightforward. These notes will ensure that you hav
 To build a Guzunty, you will need:
 
 * A soldering iron for electronics, 15 to 30 watts should be great. Don't try to use one which is designed for plumbing. If you have a temperature controlled one so much the better, but its not essential.
-* Solder, we recommend using 60/40 lead tin multi core solder. Its not ROHS, but you're only building one and you'll be reusing it a lot. Lead free solder has a higher melting point and can be more difficult to work with.
+* Solder, we recommend using 60/40 lead tin multi core solder. Its not ROHS, but you're only building one and you'll be reusing it a lot. Lead free solder has a higher melting point and can be much more difficult to work with, especially if you need to correct anything.
 * Tip cleaning sponge. A clean iron tip makes the job so much easier.
 * A multimeter. Not absolutely essential, but highly recommended for testing before you connect the Guzunty to your Raspberry Pi.
 * A solder sucker and or soldering braid for correcting mistakes. If you don't make any, you won't need 'em.
