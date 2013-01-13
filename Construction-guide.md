@@ -20,7 +20,7 @@ To build a Guzunty, you will need:
 * Now lets add the 17 way single in line header pins. There are two of them which go into positions P1 and P2 along the top and bottom of the board. Do them one at a time and don't solder all 17 pins at once. Instead insert the strip of pins into the component side of the board and solder just one pin towards the centre of the header. Now turn the board over and check that the connector is sitting right down on the PCB and that the pins are at right angles to the board. If not use a finger at one end of the strip to adjust the header angle while you briefly reheat the single pin. Don't put your finger on the pin you are reheating, you *will* burn it. Once you're happy, solder the other pins. Repeat for the other header.
 * Insert the 2 x 13 Raspberry Pi socket into the **solder side** of the PCB (this is the *only* component that goes into the solder side). Again, solder just one pin on the component side. Turn the board over, check for alignment and seating and adjust as necessary. Then solder all the other pins.
 * Now we have just jumper pin arrays to go. Start with the 1 x 5 pins first. Use the same 'solder one pin, align, solder the rest' strategy. Repeat for the four 1 x 3 jumpers.
-* Congratulations! You're done soldering.
+* Congratulations! You're done soldering. That wasn't so hard, was it?
 
 #Check your work
 * Use a multimeter to check the resistance between 3.3v and 5v. It should be open circuit (i.e. infinite resistance). A digital multimeter will likely show a single '1' digit or say something like 'open' if its a fancy one. An analog multimeter needle should not even twitch.
