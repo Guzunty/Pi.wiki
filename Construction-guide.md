@@ -24,13 +24,14 @@ To build a Guzunty, you will need:
 * Congratulations! You're done soldering. That wasn't so hard, was it?
 
 #Check your work
+* Examine all solder joints for signs that you might have created a bridge between pads that were not meant to be connected. If you find one, use some solder braid to wick away the excess solder. Be sure to check the soldering on both sides of the PCB.
 * Use a multimeter on connector J3 to check the resistance between 3.3v and 5v. It should be open circuit (i.e. infinite resistance). A digital multimeter will likely show a single '1' digit or say something like 'open' if its a fancy one. An analog multimeter needle should not even twitch.
 * Check between Ground and 5v. This should also be open circuit.
 * Check between Ground and 3.3v. This should *not* be open circuit, but should show a very large value, upwards of 5 MegaOhm. If you hold the measurement for a while, you may see the reading increase.
 * If all the measurements look good, insert the CPLD into its socket.
 * Add the five jumpers. Four go on the upper two pins of jumpers 1 through 4. The last one goes on the lower two pins of P3. **Never, ever place jumpers on the upper pins of P3**. Doing this will short the power supply, probably damaging your Raspberry Pi in the process.
 * Repeat the impedance readings and if they still all look good, continue to the next step.
-* If any of the readings differ from the above, **do not** connect it to your Raspberry Pi. It might damage it. Instead, examine all solder joints for signs that you might have created a bridge between pads that were not meant to be connected. If you find one, use some solder braid to wick away the excess solder. Be sure to check the soldering on both sides of the PCB.
+* If any of the readings differ from the above, **do not** connect it to your Raspberry Pi. It might damage it. Instead, repeat your visual inspection of both sides of the PCB with even more care.
 
 #Plug in and continue the checks
 * Plug the Guzunty onto the GPIO connector on your Raspberry Pi.
