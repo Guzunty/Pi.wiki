@@ -24,7 +24,7 @@ To build a Guzunty, you will need:
 * Congratulations! You're done soldering. That wasn't so hard, was it?
 
 #Check your work
-* Use a multimeter to check the resistance between 3.3v and 5v. It should be open circuit (i.e. infinite resistance). A digital multimeter will likely show a single '1' digit or say something like 'open' if its a fancy one. An analog multimeter needle should not even twitch.
+* Use a multimeter on connector J3 to check the resistance between 3.3v and 5v. It should be open circuit (i.e. infinite resistance). A digital multimeter will likely show a single '1' digit or say something like 'open' if its a fancy one. An analog multimeter needle should not even twitch.
 * Check between Ground and 5v. This should also be open circuit.
 * Check between Ground and 3.3v. This should *not* be open circuit, but should show a very large value, upwards of 5 MegaOhm. If you hold the measurement for a while, you may see the reading increase.
 * If all the measurements look good, insert the CPLD into its socket.
