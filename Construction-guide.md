@@ -48,4 +48,4 @@ To build a Guzunty, you will need:
 * Now run the tester which simply turns on the hardware clock on GPIO4.
 * Check the voltage on the header pins. Some will read a voltage between 1.5 and 2 volts, other pins will alternate between 0v and 3.3v. If this is what you find, well done. The outputs are oscillating and your Guzunty is working as it should.
 * Continue to check that all header pins are oscillating using the multimeter. If you have an oscilloscope you can look at the waveforms to ensure that they are nice and clean.
-* You are now ready to try out some of the other cores on this site.
+* You are now ready to try out some of the other [[cores|Available cores]] on this site.
