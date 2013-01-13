@@ -29,12 +29,12 @@ To build a Guzunty, you will need:
 * If all the measurements look good, insert the CPLD into its socket.
 * Add the five jumpers. Four go on the upper two pins of jumpers 1 through 4. The last one goes on the lower two pins of S3. *Never* place jumpers on the upper pins of S3 doing this will short the power supply, probably damaging your Raspberry Pi in the process.
 * Repeat the impedance readings and if they still all look good, continue to the next step.
-* If any of the readings differ from the above, do *not* connect it to your Raspberry Pi. It might damage it. Instead, examine all solder joints for signs that you might have created a bridge between pads that were not meant to be connected. If you find one, use some solder braid to wick away the excess solder. Be sure to check the soldering on both sides of the PCB.
+* If any of the readings differ from the above, **do not** connect it to your Raspberry Pi. It might damage it. Instead, examine all solder joints for signs that you might have created a bridge between pads that were not meant to be connected. If you find one, use some solder braid to wick away the excess solder. Be sure to check the soldering on both sides of the PCB.
 
 #Plug in and continue the checks
 * Plug the Guzunty onto the GPIO connector on your Raspberry Pi.
 * Switch on and watch for signs of activity on the RPi LEDs. The Power and SD card access lights should come on immediately followed by the other lights after a few seconds.
-* If the other lights do not come on within ten seconds, power down the Pi, remove the Guzunty and re-examine your soldering. Do not retry unless you find and correct a solder bridge. If you can't find anything, take a low resolution (800x600 or so) photo and attach it to a github issue.
+* If the other lights do not come on within ten seconds, power down the Pi, remove the Guzunty and re-examine your soldering. Do not retry unless you find and correct a solder bridge. If you can't find anything, take a low resolution (800x600 or so) photo of both sides of the PCB and attach it to a github issue.
 
 #Download the programming and test utilities
 * gz_load
