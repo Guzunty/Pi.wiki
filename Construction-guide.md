@@ -46,6 +46,6 @@ To build a Guzunty, you will need:
 * `sudo gz_load gz_test.xsvf`
 * Wait for the loader to complete (about 45 seconds). If you see a message like 'TDO mismatch and retries exceeded', you probably forgot to install the programming jumpers. Otherwise the loader should report 'SUCCESS'.
 * Now run the tester which simply turns on the hardware clock on GPIO4.
-* Check the voltage on the header pins. Some will read a voltage between 1.5 and 2 volts, other pins will alternate between 0v and 3.3v. If it does, well done. Your Guzunty is working as it should.
-* Check that all header pins are oscillating. If you have an oscilloscope you can look at the waveforms to ensure that they are nice and clean.
+* Check the voltage on the header pins. Some will read a voltage between 1.5 and 2 volts, other pins will alternate between 0v and 3.3v. If this is what you find, well done. The outputs are oscillating and your Guzunty is working as it should.
+* Continue to check that all header pins are oscillating using the multimeter. If you have an oscilloscope you can look at the waveforms to ensure that they are nice and clean.
 * You are now ready to try out some of the other cores on this site.
