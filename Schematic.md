@@ -1,6 +1,6 @@
 [[/Images/gz_schematic.png|width=1000px]]
 
-The Guzunty board schematic. A pdf version of this is available in the repository.
+The Guzunty board schematic. A pdf version of this is available [here](https://github.com/Guzunty/Pi/raw/master/schematic/gz_schematic_16.pdf).
 
 The following links are normally closed on the board:
 
