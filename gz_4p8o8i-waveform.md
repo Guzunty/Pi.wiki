@@ -1,4 +1,4 @@
-When the sel signal goes low, the core accepts a bit stream on the mosi signal and sets the appropriate outputs. Only the hi byte is significant, the low byte is ignored. The testbench sends in a number of bytes and also changes the inputs. You can see the output bitstream change on the miso signal when the inputs change.
+To control the PWM outputs, write the PWM number (0 - 3) to the SPI, then write a duty cycle value (0 - 255). To control the 8 ouputs, select the output register by writing 4 to the SPI, then follow with an 8 bit value to set the I/O. For a discussion about PWM operation see.
  
 [[http://github.com/Guzunty/Pi/raw/master/src/gz_4p8o8i/gz_4p8o8i_wave.png|width=1200px]]
 
