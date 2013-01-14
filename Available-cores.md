@@ -17,7 +17,7 @@ Please excuse the dust, this page is under construction.
 * gz_25i.xsvf - [fitter report](https://github.com/Guzunty/Pi/raw/master/src/gz_25i/gz_25i.rpt) - [[wave|gz_25i waveform]]
 
 **Pulse Width Modulation**
-* gz_4p.xsvf
+* gz_4p8o8i.xsvf - [fitter report](https://github.com/Guzunty/Pi/raw/master/src/gz_4p8o8i/gz_4p8o8i.rpt) - [[wave|gz_4p8o8i waveform]]
 * gz_8p8i.xsvf - [fitter report](https://github.com/Guzunty/Pi/raw/master/src/gz_8p8i/gz_8p8i.rpt) - [[wave|gz_8p8i waveform]]
 
 LEGEND: o = output, i = input, p = pwm
