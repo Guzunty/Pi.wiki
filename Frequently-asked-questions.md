@@ -69,5 +69,8 @@ Yes, the CPLD itself operates at 3.3v, but the IO pins are '5 volt tolerant'. Th
 # Can I use the Guzunty with 2.5v devices?
 Yes. To do this, you must remove the IO voltage jumper on the power header (P3) and provide an external 2.5v power source onto pin 2.
 
+# Can I run more than one Guzunty on the same Raspberry Pi?
+Yes. To do that you modify one of the boards to connect the SPI CEO1 slave select signal (make link JP15 and, if you wish to maintain full Pi protection, break link JP27). You would then modify the constraints file for the core of the second Guzunty to map the core select signal to the CE1 signal and rebuild the core. You will then be able to address the second Guzunty on the /dev/spidev0.1 device, while the first Guzunty remains accessible on /dev/spidev0.0.
+
 # Is GuzuntyPI open source?
 You bet. The schematic is found [[here|Schematic]]. The design was created in [Kicad](http://iut-tice.ujf-grenoble.fr/kicad/) and the design source files are in the repository. Source code for all cores and executables are also available in the repository.
