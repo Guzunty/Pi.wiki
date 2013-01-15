@@ -18,7 +18,7 @@ The 'wave' link shows you a waveform view, a logic analyser like view of the sig
 * gz_4p8o8i.xsvf - [fitter report](https://github.com/Guzunty/Pi/raw/master/src/gz_4p8o8i/gz_4p8o8i.rpt) - [[wave|gz_4p8o8i waveform]]
 * gz_8p8i.xsvf - [fitter report](https://github.com/Guzunty/Pi/raw/master/src/gz_8p8i/gz_8p8i.rpt) - [[wave|gz_8p8i waveform]]
 
-LEGEND: o = output, i = input, p = pwm
+LEGEND: o = output, i = input, p = pwm - Upper case means direct IO not via SPI
 
 **Specialised cores**
 * gz_led_driver.xsvf - 4 digit, 7 segment led display driver - [fitter report](https://github.com/Guzunty/Pi/raw/master/src/gz_led_driver/gzleddrvr.rpt) - [[wave|gz_led_driver waveform]]
