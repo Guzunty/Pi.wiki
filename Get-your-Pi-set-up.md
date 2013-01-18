@@ -1,6 +1,7 @@
 # Install needed packages
-`sudo apt-get install git
-sudo apt-get install geany (optional for tinkering)
+`sudo apt-get install git'
+
+`sudo apt-get install geany (optional for tinkering)`
 sudo apt-get install openjdk-7-jdk (optional for working on LA project)
 sudo apt-get install doxygen (optional, requires just under a GB of storage)
 sudo apt-get install arduino (optional if you want to run the arduino i/f core)`
