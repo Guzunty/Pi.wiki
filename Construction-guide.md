@@ -40,7 +40,8 @@ To build a Guzunty, you will need:
 * If the other lights do not come on within ten seconds, power down the Pi, remove the Guzunty and re-examine your soldering. Do not retry unless you find and correct a solder bridge. If you can't find anything, take a low resolution (800x600 or so) photo of both sides of the PCB and attach it to a github issue.
 
 #Download the programming and test utilities
-First, [[set up your Pi|Get your Pi set up]]
+First, [[set up your Pi|Get your Pi set up]].
+
 You'll be using the following utilities
 * gz_load
 * gz_test.xsvf
