@@ -42,10 +42,14 @@ To build a Guzunty, you will need:
 #Download the programming and test utilities
 First, [[set up your Pi|Get your Pi set up]].
 
-You'll be using the following utilities
+You'll be using the following utilities:
 * gz_load
 * gz_test.xsvf
 * gz_test
+
+# Make the test program
+* `cd to Pi/src/gz_test`
+* `make`
 
 #Program and test
 * The CPLD is blank, so you must first program it.
