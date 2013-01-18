@@ -3,8 +3,8 @@ This looks like a lot, but it doesn't take long
 # Install needed packages
 
 * `sudo apt-get install git`
-* `sudo apt-get install geany` (code editor optional for tinkering)
-* `sudo apt-get install doxygen` (optional, requires just under a GB of storage)
+* `sudo apt-get install geany` (optional code editor for tinkering)
+* `sudo apt-get install doxygen` (optional, for nice library documentation. Warning: requires just under a GB of storage)
 * `sudo apt-get install arduino` (optional if you want to run the arduino i/f core)
 * `sudo apt-get install openjdk-7-jdk` (optional for working on the experimental Logic Analyser project)
 
@@ -27,7 +27,7 @@ Make a folder for your Guzunty projects and change to it.
 # Make and install the Guzunty loader
 * `cd Pi/src/gz_load`
 * `make`
-* sudo cp gz_load/gz_load /usr/bin`
+* `sudo cp gz_load/gz_load /usr/bin`
 
 # Make and install the Guzunty library (gzlib)
 * `cd Pi/src/gzlib/src`
