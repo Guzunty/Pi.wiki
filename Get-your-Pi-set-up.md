@@ -1,5 +1,5 @@
 
-# Install needed packages
+#Install needed packages
 
 *sudo apt-get install git
 *sudo apt-get install geany (optional for tinkering)
