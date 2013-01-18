@@ -1,4 +1,5 @@
-# Procedure
+This looks like a lot, but it doesn't take long
+
 # Install needed packages
 
 * `sudo apt-get install git`
@@ -28,7 +29,7 @@ Make a folder for your Guzunty projects and change to it.
 * `make`
 * sudo cp gz_load/gz_load /usr/bin`
 
-# Make and install the Guzunty library, gzlib
+# Make and install the Guzunty library (gzlib)
 * `cd Pi/src/gzlib/src`
 * `make`
 * `make install`
