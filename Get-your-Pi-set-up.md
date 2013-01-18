@@ -1,7 +1,6 @@
-
 ## Install needed packages
 
-*sudo apt-get install git
+* sudo apt-get install git
 *sudo apt-get install geany (optional for tinkering)
 *sudo apt-get install openjdk-7-jdk (optional for working on LA project)
 
