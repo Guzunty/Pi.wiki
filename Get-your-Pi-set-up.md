@@ -33,9 +33,9 @@ Make a folder for your Guzunty projects and change to it.
 * make install
 
 # Enable SPI (optional, but needed for almost all cores)
-* Edit (as root) /etc/modprobe.d/raspi-blacklist.conf
-* Insert # in front of the line: blacklist spi-bcm2708
-* -- reboot
+Edit (as root) /etc/modprobe.d/raspi-blacklist.conf
+Insert # in front of the line: blacklist spi-bcm2708
+Save and reboot
 * sync
 * sync
 * sudo shutdown -r now
