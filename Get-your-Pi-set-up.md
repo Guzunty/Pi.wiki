@@ -6,16 +6,15 @@
 * sudo apt-get install doxygen (optional, requires just under a GB of storage)
 * sudo apt-get install arduino (optional if you want to run the arduino i/f core)`
 
-# Download the bcm2835 library
--- download the bcm2835 library from
--- http://www.open.com.au/mikem/bcm2835/bcm2835-1.17.tar.gz
-gunzip bcm2835-1.17.tar.gz
-tar -xvf bcm2835-1.17.tar
-cd bcm2835-1.17
-./configure
-make
-sudo make check
-sudo make install
+# Download and install the bcm2835 library
+Download the bcm2835 library from http://www.open.com.au/mikem/bcm2835/bcm2835-1.17.tar.gz
+* gunzip bcm2835-1.17.tar.gz
+* tar -xvf bcm2835-1.17.tar
+* cd bcm2835-1.17
+* ./configure
+* make
+* sudo make check
+* sudo make install
 
 # Get the Guzunty Pi example code and cores
 Change to a folder of your choice
