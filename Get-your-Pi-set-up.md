@@ -17,23 +17,25 @@ Download the bcm2835 library from http://www.open.com.au/mikem/bcm2835/bcm2835-1
 * sudo make install
 
 # Get the Guzunty Pi example code and cores
-Change to a folder of your choice
-git clone https://github.com/Guzunty/Pi.git
+Make a folder for your Guzunty projects and change to it.
+* mkdir Guzunty
+* cd Guzunty
+* git clone https://github.com/Guzunty/Pi.git
 
 # Make and install the Guzunty loader
-cd Pi/src/gz_load
-make
-sudo cp gz_load/gz_load /usr/bin
+* cd Pi/src/gz_load
+* make
+* sudo cp gz_load/gz_load /usr/bin
 
 # Make and install the Guzunty library, gzlib
-cd Pi/src/gzlib/src
-make
-make install
+* cd Pi/src/gzlib/src
+* make
+* make install
 
 # Enable SPI (optional, but needed for almost all cores)
-Edit (as root) /etc/modprobe.d/raspi-blacklist.conf
-Insert # in front of line: blacklist spi-bcm2708
--- reboot
-sync
-sync
-sudo shutdown -r now
+* Edit (as root) /etc/modprobe.d/raspi-blacklist.conf
+* Insert # in front of the line: blacklist spi-bcm2708
+* -- reboot
+* sync
+* sync
+* sudo shutdown -r now
