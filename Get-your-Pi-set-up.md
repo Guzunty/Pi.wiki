@@ -32,7 +32,7 @@ Make a folder for your Guzunty projects and change to it.
 # Make and install the Guzunty library (gzlib)
 * `cd Pi/src/gzlib/src`
 * `make`
-* `make install`
+* `sudo make install`
 
 # Enable SPI (optional, but needed for almost all cores)
 Edit (as root) /etc/modprobe.d/raspi-blacklist.conf
