@@ -31,7 +31,7 @@ To build a Guzunty, you will need:
 * The 5v trace passes close to pins 3 and 4 of J1, so check those too (pins 3 and 4 are one pair up from the bottom of J1). There should be open circuit between both of them and the 5v pin.
 * If all the measurements look good, insert the CPLD into its socket. Like the socket, the CPLD has a chamfer at the top left corner and a dimple in the centre of the top edge. It won't go into the socket the wrong way. If it is resisting, check the orientation before using more force. 
 * Add the five jumpers. Four go on the upper two pins of jumpers 1 through 4. The last one goes on the lower two pins of P3. **Never, ever place jumpers on the upper pins of P3**. Doing this will short the power supply, probably damaging your Raspberry Pi in the process.
-* Repeat the impedance readings and if they still all look good, continue to the next step.
+* Repeat the resistance readings and if they still all look good, continue to the next step.
 * If any of the readings differ from the above, **do not** connect it to your Raspberry Pi. It might damage it. Instead, repeat your visual inspection of both sides of the PCB with even more care.
 
 #Plug in and continue the checks
