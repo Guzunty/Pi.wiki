@@ -2,6 +2,9 @@ Some example uses for a GuzuntyPI board:
 
 # IO Expander
 There are several alternate IO Expansion cores, providing output heavy, input heavy and balanced configurations depending on the needs of your project.
+[[/Images/IMG_1798.jpg|width=500px]]
+
+This image shows the 16o8i core driving 16 LEDs.
 
 # 7 segment driver
 [[/Images/IMG_1789.jpg|width=500px]]
