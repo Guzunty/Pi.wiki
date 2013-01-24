@@ -6,4 +6,4 @@ Note that as for the other cores with outputs, they are updated immediately as t
 
 [[http://github.com/Guzunty/Pi/raw/master/src/gz_4p8o8i/pwm0.png|width=600px]]
 
-Here is an oscilloscope trace for PWM<0>.
+Here is an oscilloscope trace for PWM 0.
