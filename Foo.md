@@ -1,1 +1,1 @@
-(https://github.com/Guzunty/Pi.wiki.git/html/Buy.html)
+(https://github.com/Guzunty/Pi/wiki/git/html/Buy.html)
