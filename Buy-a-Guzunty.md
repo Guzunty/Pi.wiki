@@ -1,1 +1,1 @@
-[Paypal](w.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=X7QH96GMJXBVE)
+[Paypal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=X7QH96GMJXBVE)
