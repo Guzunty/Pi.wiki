@@ -4,11 +4,9 @@
 Currently, the only way to get one is to obtain and build a bare printed circuit board. The cost for a PCB is only £3 (about $4.50 US) including post and packing in the UK. For construction notes and a bill of materials please see the documentation section of this repository. We will review the methods for obtaining GuzuntyPI hardware frequently as the community and demand develops. If you would prefer a kit of parts for example, please indicate this by leaving a comment against issue #2. We estimate a full kit will cost about £10 ($15 US) including postage and packing in the UK.
 
 # How do I order a PCB?
-To obtain a PCB, If you have not done so already, please become a member on the Raspberry Pi forums and send us a private message there, username is guzunty. Register at:
+To obtain a PCB, use the Paypal link [[here|Buy a Guzunty]].
 
-http://www.raspberrypi.org/phpBB3/ucp.php?mode=register
-
-Please include your mailing address and a Paypal payment for 3.00 pounds (GBP) for UK addresses, GPB 3.60 ($5.50 US) for most international destinations. We will not take payment until the board is on its way to you.
+Please ensure your mailing address is set up in your Paypal account. We will not take payment until the board is on its way to you.
 
 # What can I do with it?
 Aside from low cost pin protection and I/O expansion, there are a great many things a GuzuntyPI can do. You can think of it like a swiss army knife peripheral or as a glue device that can bring all the parts of your project together. Check out the Gallery pages to see some examples.
