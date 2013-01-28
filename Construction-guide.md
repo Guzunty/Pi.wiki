@@ -58,6 +58,7 @@ You'll be using the following utilities:
 * Now run the tester which simply turns on the hardware clock on GPIO4.
 * `sudo ./gz_test`
 * Check the voltage on the header pins. The pins will alternate between 0v and 3.3v. The pins oscillate in groups of 8, with the lowest bit having a frequency of about 9Hz and each successive bit oscillating half as quickly as its neighbour. To maximise protection to your Pi, there is no output expected on some P2 pins (FB4_8 through FB4_17), nor on GTS1, GTS2, GSR or GCK1. If this is what you find, well done. The outputs are oscillating and your Guzunty is working as it should.
+* If you are using an oscilloscope and wish to speed up the rate at which the pins change, you can change the call to gz_clock_ena() so that it passes a smaller divisor (the second parameter). Conversely, if you are testing with a multi meter, you may wish to slow the clock by passing a larger divisor. Be aware if you do this, that the top bit may take a minute or two to toggle. Oh and don't forget to run make again or your change won't make it into the executable.
 * Continue to check that all header pins are oscillating using the multimeter. If you have an oscilloscope you can look at the waveforms to ensure that they are nice and clean.
 * Press any key to exit the test program.
 * You are now ready to try out some of the other [[cores|Available cores]] on this site.
