@@ -56,8 +56,8 @@ You'll be using the following utilities:
 * `sudo gz_load gz_test.xsvf`
 * Wait for the loader to complete (about 45 seconds). If you see a message like 'TDO mismatch and retries exceeded', you probably forgot to install the programming jumpers. Otherwise the loader should report 'SUCCESS'.
 * Now run the tester which simply turns on the hardware clock on GPIO4.
-* `sudo gz_test`
-* Check the voltage on the header pins. Some will read a voltage between 1.5 and 2 volts, other pins will alternate between 0v and 3.3v. If this is what you find, well done. The outputs are oscillating and your Guzunty is working as it should.
+* `sudo ./gz_test`
+* Check the voltage on the header pins. The pins will alternate between 0v and 3.3v. The pins oscillate in groups of 8, with the lowest bit having a frequency of about 9Hz and each successive bit oscillating half as quickly as its neighbour. To maximise protection to your Pi, there is no output expected on some P2 pins (FB4_8 through FB4_17), nor on GTS1, GTS2, GSR or GCK1. If this is what you find, well done. The outputs are oscillating and your Guzunty is working as it should.
 * Continue to check that all header pins are oscillating using the multimeter. If you have an oscilloscope you can look at the waveforms to ensure that they are nice and clean.
 * Press any key to exit the test program.
 * You are now ready to try out some of the other [[cores|Available cores]] on this site.
