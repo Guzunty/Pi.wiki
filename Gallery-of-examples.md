@@ -13,6 +13,8 @@ This image shows the 16o8i core driving 16 LEDs.
 Drives a four digit, 7 segment LED display without CPU overhead.
 
 # Pulse Width Modulation
+[[/Images/IMG_1806.jpg|width=500px]]
+
 Provides either 8 PWM outputs at 5 bit resolution or 4 PWMs at 8 bit resolution.
 
 # Arduino interface
