@@ -62,3 +62,8 @@ You'll be using the following utilities:
 * If you are using an oscilloscope and wish to speed up the rate at which the pins change, you can change the call to gz_clock_ena() so that it passes a smaller divisor (the second parameter). Conversely, if you are testing with a multimeter, you may wish to slow the clock by passing a larger divisor. Be aware if you do this, that the top bit may take a minute or two to toggle. Oh and don't forget to run make again or your change won't make it into the executable.
 * Press any key to exit the test program.
 * You are now ready to try out some of the other [[cores|Available cores]] on this site.
+
+
+#Finishing touch
+* We recommend you stick a thick self adhesive felt pad to the underside of the PCB directly underneath JP3.
+* This contacts the upper surface of the main power supply capacitor and provides mechanical support.
