@@ -27,10 +27,10 @@ Make a folder for your Guzunty projects and change to it.
 # Make and install the Guzunty loader
 * `cd Pi/src/gz_load`
 * `make`
-* `sudo cp gz_load/gz_load /usr/bin`
+* `sudo cp gz_load /usr/bin`
 
 # Make and install the Guzunty library (gzlib)
-* `cd Pi/src/gzlib/src`
+* `cd ../gzlib/src`
 * `make`
 * `sudo make install`
 
