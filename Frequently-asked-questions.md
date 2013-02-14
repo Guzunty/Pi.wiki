@@ -9,7 +9,7 @@ To obtain a PCB, use the Paypal link [[here|Buy a Guzunty]].
 Please ensure your mailing address is set up in your Paypal account. We will not take payment until the board is on its way to you.
 
 # What can I do with it?
-Aside from low cost pin protection and I/O expansion, there are a great many things a GuzuntyPI can do. You can think of it like a swiss army knife peripheral or as a glue device that can bring all the parts of your project together. Check out the Gallery pages to see some examples.
+Aside from low cost pin protection and I/O expansion, there are a great many things a GuzuntyPI can do. You can think of it like a swiss army knife peripheral or as a glue device that can bring all the parts of your project together. Check out the [[Gallery pages|Gallery of examples]] to see some examples.
 
 # How easy is it to build?
 Very easy indeed. The GuzuntyPI has been designed with 'through hole' components only. That is, there are no fiddly surface mount components to deal with at all. Just follow the advice in our construction [[notes|Construction guide]] and this great [guide](http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf) to soldering and you will be successful. Assembly time varies by soldering experience but unless you really want to savour the experience, you'll need less than an hour.
