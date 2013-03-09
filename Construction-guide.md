@@ -15,7 +15,7 @@ To build a Guzunty, you will need:
 * Familiarise yourself with the printed circuit board [[here|Guzunty anatomy]].
 * Ensure you have all the parts you will need:
 
-[[/Images/Build steps/Step 0 - Parts List.JPG|width=500px]]
+[[/Images/Build steps/Step 0 - Parts List.JPG|width=500px]] Assembly photographs courtesy Alex Eames at raspi.tv
 
 Left to right:- Jumpers, GPIO header, CPLD socket, CPLD device, 17x1 male header pins (x2), 47 kilo ohm resistor (x3), 3x1 male header (x3), 5 x 1 male header, Guzunty PCB, 100 nano Farad ceramic capacitor (x3), 3.3 micro Farad tantalum capacitor (x2).
 * Next, look at the PCB. One side of the board has a lot of square solder pads on it. This is the solder side of the board. The other side has printing all over it showing the location and orientation of each component. This is the component side. Hold the board so that the component side is towards you and the header pin position labeled 'P1' is at the top of the board. Unless stated otherwise, all references in this guide to the left, top etc. of the board will be with reference to this position.
@@ -33,10 +33,17 @@ Left to right:- Jumpers, GPIO header, CPLD socket, CPLD device, 17x1 male header
 
 * Now let's add the CPLD socket. This will fit into the board four different ways. **ONLY ONE WAY IS CORRECT**. The socket has a chamfer (diagonal bit chopped off) at one corner. This goes to the top left as you look at the PCB. Check twice, turn the board over and solder. Solder just one pin and check that the socket is sitting down nicely on the PCB. If not, reheat the pin while pushing down on the socket. Now solder the other 43 pins. Do not insert the CPLD device at this time.
 
-[[/Images/Build steps/Step 4 - Socket.JPG|width=500px]]  Socket goes this way up.
+[[/Images/Build steps/Step 4 - Socket.JPG|width=500px]]
+[[/Images/Build steps/Step 6 - Socket completed.JPG|width=500px]]
 
 * Now lets add the 17 way single in line header pins. There are two of them which go into positions P1 and P2 along the top and bottom of the board. Do them one at a time and don't solder all 17 pins at once. Instead insert the strip of pins into the component side of the board and solder just one pin towards the centre of the header. Now turn the board over and check that the connector is sitting right down on the PCB and that the pins are at right angles to the board. If not use a finger at one end of the strip to adjust the header angle while you briefly reheat the single pin. Don't put your finger on the pin you are reheating, you *will* burn it. Once you're happy, solder the other pins. Repeat for the other header.
+
+[[/Images/Build steps/Step 7 - IO Headers.JPG|width=500px]]  Input output headers added.
+
 * Insert the 2 x 13 Raspberry Pi socket into the **solder side** of the PCB (this is the *only* component that goes into the solder side). Again, solder just one pin on the component side. Turn the board over, check for alignment and seating and adjust as necessary. Then solder all the other pins.
+
+[[/Images/Build steps/Step 8 - GPIO Header.JPG|width=500px]]  GPIO header on underside.
+
 * Now we have just jumper pin arrays to go. Start with the 1 x 5 pins first. Use the same 'solder one pin, align, solder the rest' strategy. Repeat for the four 1 x 3 jumpers.
 * Congratulations! You're done soldering. That wasn't so hard, was it?
 
