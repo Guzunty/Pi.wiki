@@ -15,7 +15,7 @@ To build a Guzunty, you will need:
 * Familiarise yourself with the printed circuit board [[here|Guzunty anatomy]].
 * Ensure you have all the parts you will need:
 
-[[/Images/Build steps/Step 0 - Parts List.JPG|width=500px]] Assembly photographs courtesy Alex Eames at raspi.tv
+[[/Images/Build steps/Step 0 - Parts List.JPG|width=500px]] Assembly photographs courtesy Alex Eames at [raspi.tv](http://raspi.tv)
 
 Left to right:- Jumpers, GPIO header, CPLD socket, CPLD device, 17x1 male header pins (x2), 47 kilo ohm resistor (x3), 3x1 male header (x3), 5 x 1 male header, Guzunty PCB, 100 nano Farad ceramic capacitor (x3), 3.3 micro Farad tantalum capacitor (x2).
 * Next, look at the PCB. One side of the board has a lot of square solder pads on it. This is the solder side of the board. The other side has printing all over it showing the location and orientation of each component. This is the component side. Hold the board so that the component side is towards you and the header pin position labeled 'P1' is at the top of the board. Unless stated otherwise, all references in this guide to the left, top etc. of the board will be with reference to this position.
@@ -49,7 +49,7 @@ Left to right:- Jumpers, GPIO header, CPLD socket, CPLD device, 17x1 male header
  
 * Add the five jumpers. Four go on the upper two pins of jumpers 1 through 4. The last one goes on the lower two pins of P3. **Never, ever place jumpers on the upper pins of P3**. Doing this will short the power supply, probably damaging your Raspberry Pi in the process.
 
-[[/Images/Build steps/Step 10 - Add jumpers.JPG|width=500px]]  Socket goes this way up.
+[[/Images/Build steps/Step 10 - Add jumpers.JPG|width=500px]]
 
 * Repeat the resistance readings and if they still all look good, continue to the next step.
 * If any of the readings differ from the above, **do not** connect it to your Raspberry Pi. It might damage it. Instead, repeat your visual inspection of both sides of the PCB with even more care.
