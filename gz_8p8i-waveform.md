@@ -1,4 +1,4 @@
-In this core, the inputs work like they do in ordinary IO cores, but the 'pwms' output bus switches each bit dynamically between logic '1' and logic '0' as an internal counter passes the value of a cached value for each pwm output bit. When the internal counter rolls over, the output bits are set bock to logic '1' and the cycle repeats. To control the PWM outputs, write a pwm number (0 - 7) to the SPI bus followed by a duty cycle value (0 - 32).
+In this core, the inputs work like they do in ordinary IO cores, but the 'pwms' output bus switches each bit dynamically between logic '1' and logic '0' as an internal counter passes the value of a cached value for each pwm output bit. When the internal counter rolls over, the output bits are set back to logic '1' and the cycle repeats. To control the PWM outputs, write a pwm number (0 - 7) to the SPI bus followed by a duty cycle value (0 - 32).
 
 [[http://github.com/Guzunty/Pi/raw/master/src/gz_8p8i/gz_8p8i_wave.png|width=1200px]]
 
