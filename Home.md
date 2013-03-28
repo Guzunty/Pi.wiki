@@ -2,7 +2,7 @@
 
 [[/Images/IMG_1783.jpg|width=500px]]
 
-The purpose of the Guzunty Pi input/output expander is two-fold:-
+The purpose if the Guzunty Pi input/output expander is two-fold:-
 
 1. Protect the delicate GPIO pins of the Raspberry Pi computer and
 2. Provide up to a net 25 additional input/output expansion lines.
