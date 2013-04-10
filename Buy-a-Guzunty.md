@@ -1,4 +1,4 @@
-WOW, thank you all for your support. I have been both surprised and thrilled by the interest in the Guzunty board. The interest has been so great that I am for the moment out of boards. Don't panic, I do have more on the way. Feel free to go ahead and place an order but please be aware that it may take two weeks for me to get them out to you.
+WOW, thank you all for your support. I have been both surprised and thrilled by the interest in the Guzunty board. The interest has been so great that I am for the moment low on boards. Don't panic, I always have more on the way. Feel free to go ahead and place an order but please be aware that it may take two weeks for me to get them out to you.
 
 Just click on the appropriate link below to be taken to Paypal
 
