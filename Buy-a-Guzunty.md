@@ -4,7 +4,7 @@ Just click on the appropriate link below to be taken to Paypal
 
 [Bare PCB UK Only GBP 3.20 incl. p&p](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=X7QH96GMJXBVE)  
 
-[Complete Kit UK Only GBP 10.00 + GBP 2.20 p&p](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=JSE8DGZP658SL)  
+[Complete Kit UK Only GBP 10.00 + GBP 2.20 p&p](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=3A2UUXGP9SRWJ)  
 
 [Bare PCB Worldwide GBP 2.60 + GBP 3.30 p&p (total about $8.85 US)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=QTHB2C4CMDETY)
 
