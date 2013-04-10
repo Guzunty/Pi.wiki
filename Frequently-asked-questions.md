@@ -4,7 +4,7 @@
 Currently, the only way to get one is to obtain and build a bare printed circuit board. You can get a complete kit or a bare PCB. The cost varies depending on where you live, please click the link in the next section to find out.
 
 # How do I order a PCB?
-To obtain a PCB, use the Paypal link [[here|Buy a Guzunty]].
+To obtain a PCB, use the Paypal links [[here|Buy a Guzunty]].
 
 Please ensure your mailing address is set up in your Paypal account. We will not take payment until the board is on its way to you.
 
