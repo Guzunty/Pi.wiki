@@ -1,0 +1,5 @@
+Some servos will work with a simple [[PWM|gz_4p8o8i waveform]] output, however the specification for driving servos is as follows, a pulse every 50 to 160 milliseconds. Pulse length between 1 and 2 mS. The pulse length is what specifies the required servo position, 1ms maximum anti clockwise and 2ms maximum clockwise rotation. To control the servo outputs, write the servo number (0 - 3) to the SPI, then write a pulse length value (0 - 255). 0 means 1 ms 255 means 2 ms To control the 8 outputs, select the output register by writing 4 to the SPI, then follow with an 8 bit value to set the I/O.
+ 
+[[http://github.com/Guzunty/Pi/raw/master/src/gz_4s8o8i/gz_4s8o8i_wave.png|width=1200px]]
+
+Note that as for the other cores with outputs, they are updated immediately as the bits come in. This results in a one serial clock (sclk) skew on each output bit.
