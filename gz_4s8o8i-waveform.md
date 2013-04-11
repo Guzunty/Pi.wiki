@@ -2,4 +2,6 @@ Some servos will work with a simple [[PWM|gz_4p8o8i waveform]] output, however t
  
 [[http://github.com/Guzunty/Pi/raw/master/src/gz_4s8o8i/gz_4s8o8i_wave.png|width=1200px]]
 
-Note that as for the other cores with outputs, they are updated immediately as the bits come in. This results in a one serial clock (sclk) skew on each output bit.
+Note the tiny blip at 15 ms in the above waveform. That is all you can see of the SPI data transfer. There is another transfer at 22 ms, but that one is hidden under a ledger line. You can see the servo outputs changing after receiving new SPI data. If you were able to zoom into the area of the blip, you would see SPI data transfer with clocking just as for the PWM core lined above. The timescale is expanded in this waveform because, as you can see, the servo pulses are relatively far apart compared to the SPI clock speed.
+
+As for the other cores with outputs, they are updated immediately as the bits come in. This results in a one serial clock (sclk) skew on each output bit.
