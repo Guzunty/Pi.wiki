@@ -1,6 +1,4 @@
-WOW, thank you all for your support. I have been both surprised and thrilled by the interest in the Guzunty board. The interest has been so great that from time to time I get low on boards. Don't panic, I always have more on the way. Normally, I like to ship within 24 hours of an order arriving. If it takes longer than that, it is likely because I am awaiting the next shipment of PCBs. Although PCBs have a lead time of about three weeks, it is very rare that you will have to wait that long because I always reorder well before I run out. As I learn to predict demand better I expect to eliminate this message completely.
-
-Just click on the appropriate link below to be taken to Paypal
+WOW, thank you all for your support. I have been both surprised and thrilled by the interest in the Guzunty board. Just click on the appropriate link below to be taken to Paypal
 
 [Bare PCB UK Only GBP 3.20 incl. p&p](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=X7QH96GMJXBVE)  
 
