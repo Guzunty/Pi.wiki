@@ -1,5 +1,7 @@
 **Welcome to the Guzunty Pi Github Community**
 
+[[Get yourself a kit here!|Buy a Guzunty]]
+
 [[/Images/IMG_1783.jpg|width=500px]]
 
 The purpose of the Guzunty Pi input/output expander is two-fold:-
