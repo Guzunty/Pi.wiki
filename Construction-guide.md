@@ -101,7 +101,7 @@ You'll be using the following files and utilities:
 
 `sudo gz_load gz_8i8o.xsvf` 
 
-* That's it! You're ready to use your new hardware functionality.
+* That's it! You're ready to use your new hardware functionality. Don't forget to build and run the example code in the same folder. This code exercises the new hardware and provides a starting point for code to use the hardware in your own project.
 
 #Finishing touch
 * We recommend you stick a thick self adhesive felt pad to the underside of the PCB directly underneath JP3.
