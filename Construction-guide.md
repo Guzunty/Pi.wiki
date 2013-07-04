@@ -92,6 +92,16 @@ You'll be using the following files and utilities:
 * Press any key to exit the test program.
 * You are now ready to try out some of the other [[cores|Available cores]] on this site.
 
+#Finding a core
+* When you performed the git clone during Pi setup, you transferred all the available cores into your Guzunty folder.
+* Look under 'src' and you will find a folder for each of the cores found on the [[cores|Available cores]] page.
+* Under each folder is the source hardware definition files in case you wish to build the cores yourself, or use them as a starting point for your own design.
+* Also under the same folder, you will find an xsvf file bearing the same name as parent folder.
+* To load it, you use the same procedure as for the test core above, e.g.
+
+`sudo gz_load gz_8i8o.xsvf` 
+
+* That's it! You're ready to use your new hardware functionality.
 
 #Finishing touch
 * We recommend you stick a thick self adhesive felt pad to the underside of the PCB directly underneath JP3.
