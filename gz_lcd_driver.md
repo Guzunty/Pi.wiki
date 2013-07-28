@@ -8,7 +8,7 @@ The waveform shows the clocking in of the 16 bits to be sent to the display. Whe
 
 [[http://github.com/Guzunty/Pi/raw/master/src/gz_lcd/gz_lcd_driver_wave.png|width=1200px]]
 
-There are two additional signals required to drive the display, Command/Data (CD or RS) and Reset. These are  allocated to two additional Raspberry Pi GPIO pins and do not pass through the Guzunty. For this reason, you must build your Guzunty in its flexible configuration to get easy access to the additional signals. You tell the driver which pins with parameters when you start it using the modprobe command.
+There are two additional signals required to drive the display, Command/Data (CD or RS) and Reset. These are  allocated to two additional Raspberry Pi GPIO pins and do not pass through the Guzunty. For this reason, you must build your Guzunty in its [hybrid] (https://github.com/Guzunty/Pi/wiki/Standard-build-configurations#hybrid) configuration to get easy access to the additional signals. You tell the driver which pins with parameters when you start it using the modprobe command.
 
 Here is my /etc/modules file which is used at boot time to automatically start the LCD display driver:
 
