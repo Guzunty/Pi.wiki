@@ -4,6 +4,6 @@ This core works with the wonderful linux framebuffer driver work by notro. You'l
 
 The waveform shows the clocking in of the 16 bits to be sent to the display. When the last bit (bit zero) has been clocked in, the write signal goes high which causes the display to latch the 16 data bits. The display chip select is simply the SPI CS0 signal inverted.
 
-[[http://github.com/Guzunty/Pi/raw/master/src/gz_lcd/gz_lcd_wave.png|width=1200px]]
+[[http://github.com/Guzunty/Pi/raw/master/src/gz_lcd/gz_lcd_driver_wave.png|width=1200px]]
 
 There are two additional signals required to drive the display, Command/Data (CD or RS) and Reset. These can be allocated to two additional GPIO pins. You tell the driver which pins with parameters when you start it using the modprobe command.
