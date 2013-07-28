@@ -18,3 +18,5 @@ fbtft_device name=sainsmart32spifb gpios=reset:22,dc:27 rotate=3 verbose=0 speed
 sainsmart32fb
 
 The Sega Genesis emulator in the gallery page shot is found [here] (http://dgen.sourceforge.net). The Sonic the Hedgehog ROM image is copyright Sega corporation. If you already own a copy, Google is your friend. If you do not, please do not steal game images.
+
+You may notice that the gallery photograph shows a daughter board which allows the display to be connected via a 40 way ribbon cable. I have a *very limited* number of these that I can supply. If there is demand, please add a comment to the daughter board issue.
