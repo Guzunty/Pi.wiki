@@ -7,6 +7,11 @@ There are several alternate IO Expansion cores, providing output heavy, input he
 
 This image shows the 16o8i core driving 16 LEDs.
 
+# LCD display driver
+[[/Images/IMG_0016.jpg|width=500px]]
+
+Drives an LCD display module using an open source linux framebuffer driver.
+
 # 7 segment driver
 [[/Images/IMG_1789.jpg|width=500px]]
 
