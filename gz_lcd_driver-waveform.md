@@ -17,6 +17,6 @@ ads7846_device swap_xy=1 cs=1 speed=2000000 model=7846 x_min=300 x_max=3800 y_mi
 fbtft_device name=sainsmart32spifb gpios=reset:22,dc:27 rotate=3 verbose=0 speed=32000000 fps=30
 sainsmart32fb
 
-The Sega Genesis emulator in the gallery page shot is found [here] (http://dgen.sourceforge.net). The Sonic the Hedgehog ROM image is copyright Sega corporation. If you already own a copy, Google is your friend. If you do not, please do not steal game images.
+The Sega Genesis emulator in the gallery page shot is DGen which is found [here] (http://dgen.sourceforge.net). The Sonic the Hedgehog ROM image is copyright Sega corporation. If you already own a copy, Google is your friend. If you do not, please do not steal game images.
 
 You may notice that the gallery photograph shows a daughter board which allows the display to be connected via a 40 way ribbon cable. I have a *very limited* number of these that I can supply. If there is demand, please add a comment to [issue #16] (https://github.com/Guzunty/Pi/issues/16).
