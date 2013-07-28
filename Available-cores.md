@@ -25,7 +25,7 @@ LEGEND: o = output, i = input, p = pwm, s = servo - Upper case means direct IO n
 * gz_led_driver.xsvf - 4 digit, 7 segment led display driver - [fitter report](https://github.com/Guzunty/Pi/raw/master/src/gz_led_driver/gzleddrvr.rpt) - [[wave|gz_led_driver waveform]]
 * gz_test.xsvf       - Simple clock divider test pattern - [fitter report](https://github.com/Guzunty/Pi/raw/master/src/gz_test/gz_test.rpt) - [[wave|gz_test waveform]]
 * gz_arduino.xsvf    - Enables 5v Arduino programming and interfacing - [fitter report](https://github.com/Guzunty/Pi/raw/master/src/gz_arduino/gz_arduino.rpt) - [[wave|gz_arduino waveform]]
+* gz_lcd_driver.xsvf - Drives popular SSD1289 LCD touch screens while leaving GPIOs to spare. Flexible build configuration recommended for this one. - [fitter report](https://github.com/Guzunty/Pi/raw/master/src/gz_lcd/gz_lcd.rpt) - [[wave|gz_lcd waveform]]
 
 **Coming Soon!**
-* gz_lcd_driver.xsvf - Drives popular SSD1289 LCD touch screens while leaving GPIOs to spare. Flexible build configuration recommended for this one.
 * gz_ppm.xsvf - One for Radio Control fans. Reads a common PPM signal from an RC receiver and provides decoded values for the Pi to read on the SPI bus.
