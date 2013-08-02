@@ -1,0 +1,1 @@
+This daughterboard allows you to interface to many small touchscreen LCD modules.
