@@ -15,4 +15,4 @@ Build this configuration if you have other IO boards that you wish to use with y
 In the flexible configuration, the Raspberry Pi is connected via a 2 by 13 array of male pins soldered to the upper side of the board. This allows you to connect the GuzuntyPI via a ribbon cable. Built this way, it can co-exist and interact with electronics on other expansion boards.
 
 # Hybrid
-Did we say two ways? A third possible configuration is use a 2 by 13 female header with long pins as used in wire wrapping applications. This allows the GuzuntyPI to be plugged directly onto your RPi but still allows a ribbon cable to be attached.
+Did we say two ways? A third possible configuration is use a 2 by 13 female header with long pins as used in wire wrapping applications. This allows the GuzuntyPI to be plugged directly onto your RPi but still allows a ribbon cable to be attached. The downside with this configuration is that it does expose the Pi GPIO pins, which of course is fine if you are confident you know what you're doing.

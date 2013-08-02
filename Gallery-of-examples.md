@@ -7,6 +7,11 @@ There are several alternate IO Expansion cores, providing output heavy, input he
 
 This image shows the 16o8i core driving 16 LEDs.
 
+# LCD display driver
+[[/Images/IMG_0016.jpg|width=500px]]
+
+Drives an LCD display module using an open source linux framebuffer driver. Here you can see I've made a small daughter board to keep things tidy, but you can wire it up with a set of Female-Female DuPont jumpers instead. Find out more [[here|gz_lcd_driver waveform]].
+
 # 7 segment driver
 [[/Images/IMG_1789.jpg|width=500px]]
 
