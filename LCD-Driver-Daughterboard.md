@@ -4,7 +4,7 @@ Here is the daughterboard and partner Guzunty:
 
 [[/Images/IMG_1891.JPG|width=500px]]
 
-Note the long pins on the Guzunty Pi header socket that extend above the Guzunty PCB.
+Note the long pins on the Guzunty Pi header socket that extend above the Guzunty PCB. The daughter card is shown upside down in this image so that its connectors are clearly visible.
 
 Here is the Daughterboard mated with the Guzunty board ready for mounting on the Pi GPIO.
 
