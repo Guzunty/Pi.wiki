@@ -3,6 +3,7 @@ This looks like a lot, but it doesn't take long
 # Install needed packages
 
 * `sudo apt-get install git`
+* `sudo apt-get install libncurses5-dev libncursesw5-dev` (for running the core test/demo executables)
 * `sudo apt-get install geany` (optional code editor for tinkering)
 * `sudo apt-get install doxygen` (optional, for nice library documentation. Warning: requires just under a GB of storage)
 * `sudo apt-get install arduino` (optional if you want to run the arduino i/f core)
