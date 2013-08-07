@@ -6,8 +6,8 @@ This looks like a lot, but it doesn't take long
 * `sudo apt-get install libncurses5-dev libncursesw5-dev` (for running the core test/demo executables)
 * `sudo apt-get install geany` (optional, code editor for tinkering)
 * `sudo apt-get install doxygen` (optional, for nice library documentation. Warning: requires just under a GB of storage)
-* `sudo apt-get install arduino` (optional if you want to run the arduino i/f core)
-* `sudo apt-get install openjdk-7-jdk` (optional for working on the experimental Logic Analyser project)
+* `sudo apt-get install arduino` (optional, if you want to run the arduino i/f core)
+* `sudo apt-get install openjdk-7-jdk` (optional, for working on the experimental Logic Analyser project)
 
 # Download and install the bcm2835 library
 Download the bcm2835 library from http://www.open.com.au/mikem/bcm2835/bcm2835-1.17.tar.gz
