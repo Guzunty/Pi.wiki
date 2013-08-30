@@ -12,11 +12,13 @@ There are two additional signals required to drive the display, Command/Data (CD
 
 Here is my /etc/modules file which is used at boot time to automatically start the LCD display driver:
 
+***
 ads7846
-ads7846_device swap_xy=1 cs=1 speed=2000000 model=7846 x_min=300 x_max=3800 y_min=700 y_max=3400 x_plate_ohms=60 pressure_max=255 gpio_pendown=25 keep_vref_on=1
-fbtft_device name=sainsmart32spifb gpios=reset:22,dc:27 rotate=3 verbose=0 speed=32000000 fps=30
-sainsmart32fb
 
+ads7846_device swap_xy=1 cs=1 speed=2000000 model=7846 x_min=300 x_max=3800 y_min=700 y_max=3400 x_plate_ohms=60 pressure_max=255 gpio_pendown=25 keep_vref_on=1
+
+fbtft_device name=sainsmart32_spi gpios=reset:22,dc:27 rotate=90 verbose=0 speed=32000000 fps=30 txbuflen=-1
+***
 The Sega Genesis emulator in the gallery page shot is DGen which is found [here] (http://dgen.sourceforge.net). The Sonic the Hedgehog ROM image is copyright Sega corporation. If you already own a copy, Google is your friend. If you do not, please do not steal game images.
 
-You may notice that the gallery photograph shows a daughter board which allows the display to be connected via a 40 way ribbon cable. I have a *very limited* number of these that I can supply. If there is demand, please add a comment to [issue #16] (https://github.com/Guzunty/Pi/issues/16).
+You may notice that the gallery photograph shows a daughter board [[(see here for more detail)|LCD Driver Daughterboard]] which allows the display to be connected via a 40 way ribbon cable. I have a *very limited* number of these that I can supply. If you would like one, please let me know before ordering a kit so that we can ship everything at once. If you'd like one sometime in the future, please add a comment to [issue #16] (https://github.com/Guzunty/Pi/issues/16).
