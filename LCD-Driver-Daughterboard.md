@@ -18,3 +18,6 @@ Because the daughter card accesses the required Pi GPIO signals directly, no rec
 Construction is straightforward. You do not need to populate P2 or P5, they are reserved for future expansion. Also, Q1 is unneeded. It is there to support a possible future brightness control. You do need to link the lower two pads of JP1 with a drop of solder (you would link the upper two pads to enable brightness control in the future). If you forget to do this you will have no backlight.
 
 All connectors are populated on the lower side of the PCB and soldered on the upper side (the upper side is the one with the outline for the transistor).
+
+# Schematic
+[[/Images/Guzunty Pi LCD Adapter Schematic Rev-1-5.png|width=1000px]]
