@@ -1,5 +1,7 @@
 On the 16th November 2013 an Apple 1 computer, serial number 46 is going under the [hammer](http://www.breker.com/english/index.htm) in Cologne, Germany (click Press Release on the right hand side to go to the actual upcoming auction). These machines are extremely rare, only 200 were actually made, but they catapulted Steve Jobs and Steve Wozniak (not to mention the rest of the world) on a lifelong adventure.
 
+[[/Images/Apple-1-ad.jpg|width=500px]]
+
 Steve Wozniak's unique idea was to combine the functions of processor, keyboard and display into one product, vastly simplifying computer design and reducing the cost. It was the beginning of the revolution we have witnessed over the past 40 years.
 
 Apple 1, number 46 is expected to raise up to half a million Euros. However, *you* can experience the excitement of those early days for *FREE* using just your Raspberry Pi.
@@ -56,6 +58,6 @@ So does the Terminal tab have any function? Well you could use it to talk to rea
 
 The one thing you can't do with the emulator is experiment with any Apple 1 hardware. Like your Raspberry Pi, the Apple 1 had Input/Output signals that could be used for experimentation.
 
-If there were enough demand, we could design a low cost Apple 1 replica that shares some of the Raspberry Pi resources, such as power, storage, input and output. That way, owning an Apple 1 replica could be made much more cheaply. If you'd like that, please add a comment to issue #10 (<-just click here).
+If there were enough demand, it might be fun to design a low cost Apple 1 replica that shares some of the Raspberry Pi resources, such as power, storage, input and output. That way, owning an Apple 1 replica could be made much less of an investment. If you'd like that, please add a comment to issue #19 (click on the ! in a circle at the top right of this page).
 
 G.
