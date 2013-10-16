@@ -7,9 +7,11 @@ Apple 1, number 46 is expected to raise up to half a million Euros. However, *yo
 Starting from a clean new install of Raspbian, here's how:
 
 Get the java RXTX serial library
+
 `sudo apt-get install librxtx-java`
 
-For some reason, the Apple 1 emulator expects the RXTX library to have a different name. We fix this with a symbolic link.
+For some reason, the Apple 1 emulator expects the RXTX library to have a different name than the one apt-get installs. We fix this with a symbolic link.
+
 `sudo ln -s /usr/lib/jni/librxtxSerial.so /usr/lib/jni/rxtxSerial.so`
 
 Now download Ken Wessens excellent Apple 1 emulator from [here](http://school.anhb.uwa.edu.au/personalpages/kwessen/apple1/Krusader.htm):
@@ -18,10 +20,15 @@ The download link you want is *The Krusader Toolkit*. You may also want to grab 
 Unpack the zip file somewhere convenient.
 
 Change directory into the unpacked folder:
+
 `cd ktk`
 
 Now you can run the emulator:
+
 `java -cp ktk.jar:/usr/share/java/RXTXcomm.jar -Djava.library.path=/usr/lib/jni krusader.editor.KrusaderEditor`
 
+The emulator starts:
+
+[[/Images/Emulator.png|width=500px]]
 
 Slow? You bet, so is the Real Thing! Just be glad you can experience computing on a Raspberry Pi. Yours cost $35, the Apple 1 cost $666!
