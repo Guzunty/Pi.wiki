@@ -37,7 +37,10 @@ The program actually has three functions, corresponding to the three tabs at the
 * The Terminal tab allows you to type commands and get output from an Apple 1 if you have one.
 * Finally, the Emulator tab takes you to the Apple 1 emulator itself 
 
-Go ahead and click the Emulator tab. Everything you type now will be as if you are typing on a real Apple 1. The emulator is set up as if the Apple 1 had a ROM with some utilities in it. One of these utilities is a BASIC interpreter. To enter it type:
+Go ahead and click the Emulator tab. Everything you type now will be as if you are typing on a real Apple 1. 
+The monitor displays a flashing '@' symbol, to show it is ready for input. The monitor program (the Apple 1's equivalent of its Operating System) uses, get this, 256 bytes of memory. You will notice that the Apple 1 displays only upper case characters. This was to keep the parts cost to a minimum.
+ 
+The emulator is set up as if the Apple 1 had a ROM with some utilities in it. One of these utilities is a BASIC interpreter. To enter it type:
 
 `E000R`
 
@@ -45,7 +48,7 @@ E000 is the hexadecimal address of the BASIC interpreter entry point. The 'R' te
 
 [[/Images/Emulator-2.png|width=500px]]
  
-Slow? You bet, so is the Real Thing! Actually the 6502 processor in the Apple 1 is a lot faster than it looks, except when it is writing to the Apple 1 screen. This was very slow, in order to minimise the cost of the parts. Just be glad you can experience computing on a Raspberry Pi. Your Pi cost $35, the Apple 1 cost $666 back in the mid 1970's! It didn't come with a keyboard, file storage or a monitor either. It had 4k of RAM compared to 512k on the Pi. Storage was on magnetic tape, and the interface for that was an optional add on.
+Slow? You bet, so is the Real Thing! Actually the 6502 processor in the Apple 1 is a lot faster than it looks, except when it is writing to the Apple 1 screen. This was very slow, again in order to minimise the cost of the parts. Just be glad you can experience computing on a Raspberry Pi. Your Pi cost $35, the Apple 1 cost $666 back in the mid 1970's! It didn't come with a keyboard, file storage or a monitor either. It had 4k of RAM compared to 512k on the Pi. Storage was on magnetic tape, and the interface for that was an optional add on.
 
 By clicking the Editor tab, you can load some ready made programs supplied with the emulator. These are found under the folder "sample programs". Refer to the Emulator user manual to discover how to build and run them.
 
