@@ -41,17 +41,9 @@ Go ahead and click the Emulator tab. Everything you type now will be as if you a
 
 `E000R`
 
-E000 is the hexadecimal address of the BASIC interpreter entry point. The 'R' tells the Apple 1 monitor to begin running the opcodes at that address. The BASIC interpreter prompt is a '>'. Now enter:
+E000 is the hexadecimal address of the BASIC interpreter entry point. The 'R' tells the Apple 1 monitor to begin running the opcodes at that address. The BASIC interpreter prompt is a '>'. Now enter a small program:
 
-`10 FOR X=1 TO 5`
-
-`20 PRINT "HELLO WORLD"`
-
-`30 NEXT X`
-
-`40 END`
-
-`RUN`
+[[/Images/Emulator-2.png|width=500px]]
  
 Slow? You bet, so is the Real Thing! Just be glad you can experience computing on a Raspberry Pi. Your Raspberry Pi cost $35, the Apple 1 cost $666 back in the mid 1970's! It didn't come with a keyboard or a monitor either. Actually the 6502 processor in the Apple 1 is a lot faster than it looks, except when it is writing to the Apple 1 screen.
 
