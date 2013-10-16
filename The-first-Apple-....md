@@ -58,6 +58,6 @@ So does the Terminal tab have any function? Well, you could use it to talk to a 
 
 The one thing you can't do with the emulator is experiment with any Apple 1 hardware. Like your Raspberry Pi, the Apple 1 had Input/Output signals that could be used for experimentation.
 
-If there were enough demand, it might be fun to design a low cost, open hardware Apple 1 replica that shares some of the Raspberry Pi resources, such as power, storage, input and output. That way, owning an Apple 1 replica could be made much less of an investment. If you'd like that, please add a comment to issue #19 (click on the (!) in a circle at the top right of this page).
+If there were enough demand, it might be fun to design a low cost, open hardware Apple 1 replica that shares some of the Raspberry Pi resources, such as power, storage, keyboard and display. That way, owning an Apple 1 replica could be made much less of an investment. If you'd like that, please add a comment to issue #19 (click on the (!) in a circle at the top right of this page).
 
 G.
