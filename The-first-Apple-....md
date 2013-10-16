@@ -44,6 +44,8 @@ The emulator is set up as if the Apple 1 had a ROM with some utilities in it. On
 
 `E000R`
 
+followed by the return key.
+
 E000 is the hexadecimal address of the BASIC interpreter entry point. The 'R' tells the Apple 1 monitor to begin running the opcodes at that address. The BASIC interpreter prompt is a '>'. Now enter a small program:
 
 [[/Images/Emulator-2.png|width=500px]]
