@@ -6,7 +6,7 @@ Steve Wozniak's unique idea was to combine the functions of processor, keyboard 
 
 Apple 1, number 46 is expected to raise up to half a million Euros. However, *you* can experience the excitement of those early days for *FREE* using just your Raspberry Pi.
 
-Starting from a clean new install of Raspbian, here's how:
+Starting from a clean new install of Raspbian, here's how to get started:
 
 Get the java RXTX serial library
 
