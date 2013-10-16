@@ -7,6 +7,7 @@ Apple 1, number 46 is expected to raise up to half a million Euros. However, *yo
 Starting from a clean new install of Raspbian, here's how:
 
 Get the java RXTX serial library
+
 `sudo apt-get install librxtx-java`
 
 For some reason, the Apple 1 emulator expects the RXTX library to have a different name. We fix this with a symbolic link.
@@ -18,6 +19,7 @@ The download link you want is *The Krusader Toolkit*. You may also want to grab 
 Unpack the zip file somewhere convenient.
 
 Change directory into the unpacked folder:
+
 `cd ktk`
 
 Now you can run the emulator:
