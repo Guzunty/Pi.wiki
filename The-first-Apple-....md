@@ -16,8 +16,7 @@ For some reason, the Apple 1 emulator expects the RXTX library to have a differe
 
 `sudo ln -s /usr/lib/jni/librxtxSerial.so /usr/lib/jni/rxtxSerial.so`
 
-Now download Ken Wessens excellent Apple 1 emulator from [here](http://school.anhb.uwa.edu.au/personalpages/kwessen/apple1/Krusader.htm):
-The download link you want is *The Krusader Toolkit*. You may also want to grab the user manual while you are there.
+Now download Ken Wessens excellent Apple 1 emulator from [here](http://school.anhb.uwa.edu.au/personalpages/kwessen/apple1/Krusader.htm). The download link you want is *The Krusader Toolkit*. You may also want to grab the user manual while you are there.
 
 Unpack the zip file somewhere convenient.
 
