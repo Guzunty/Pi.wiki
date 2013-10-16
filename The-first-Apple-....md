@@ -31,4 +31,31 @@ The emulator starts:
 
 [[/Images/Emulator.png|width=500px]]
 
-Slow? You bet, so is the Real Thing! Just be glad you can experience computing on a Raspberry Pi. Yours cost $35, the Apple 1 cost $666!
+The program actually has three functions, corresponding to the three tabs at the bottom of the window.
+* The Editor allows you to create programs locally on your Pi and send them to the target machine when they're ready.
+* The Terminal tab allows you to type commands and get output from an Apple 1 if you have one.
+* Finally, the Emulator tab takes you to the Apple 1 emulator itself 
+
+Go ahead and click the Emulator tab. Everything you type now will be as if you are typing on a real Apple 1. The emulator is set up as if the Apple 1 had a ROM with some utilities in it. One of these utilities is a BASIC interpreter. To enter it type:
+
+`E000R`
+
+E000 is the hexadecimal address of the BASIC interpreter entry point. The 'R' tells the Apple 1 monitor to begin running the opcodes at that address. The BASIC interpreter prompt is a '>'. Now enter:
+
+`10 FOR X=1 TO 5
+20 PRINT "HELLO WORLD"
+30 NEXT
+40 END
+RUN`
+ 
+Slow? You bet, so is the Real Thing! Just be glad you can experience computing on a Raspberry Pi. Your Raspberry Pi cost $35, the Apple 1 cost $666 back in the mid 1970's! It didn't come with a keyboard or a monitor either. Actually the 6502 processor in the Apple 1 is a lot faster than it looks, except when it is writing to the Apple 1 screen.
+
+By switching to the editor, you can load some ready made programs supplied with the emulator. These are found under the folder "sample programs". Refer to the Emulator user manual to discover how to build and run them.
+
+So does the Terminal tab have any function? Well you could use it to talk to real Apple 1 if you had half a million Euros to spend on one, but you can also buy Apple 1 replicas if you want to have a little bit of computing history. There are some beautiful ones which are hard to tell apart from the originals, using only the exact components that were used to build the original. These kinds are quite expensive because it is now quite difficult to find the original parts. Other kinds use modern components, but use the original microprocessor devices which can still be bought today. These are a bit cheaper, but still cost over 100 Euros.
+
+The one thing you can't do with the emulator is experiment with any Apple 1 hardware. Like your Raspberry Pi, the Apple 1 had Input/Output signals that could be used for experimentation.
+
+If there were enough demand, we could design a low cost Apple 1 replica that shares some of the Raspberry Pi resources, such as power, storage, input and output. That way, owning an Apple 1 replica could be made much more cheaply. If you'd like that, please add a comment to issue #10 (<-just click here).
+
+G.
