@@ -32,7 +32,7 @@ The emulator starts:
 
 [[/Images/Emulator.png|width=500px]]
 
-The program actually has three functions, corresponding to the three tabs at the bottom of the window.
+The program has three functions, corresponding to the three tabs at the bottom of the window.
 * The Editor allows you to create programs locally on your Pi and send them to the target machine when they're ready.
 * The Terminal tab allows you to type commands and get output from an Apple 1 if you have one.
 * Finally, the Emulator tab takes you to the Apple 1 emulator itself 
