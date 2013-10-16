@@ -1,8 +1,8 @@
-On the 16th November 2013 an Apple 1 computer, serial number 46 is going under the [hammer](http://www.breker.com/english/index.htm) in Cologne, Germany. These machines are extremely rare, only 200 were actually made, but they catapulted Steve Jobs and Steve Wozniak (not to mention the rest of the world) on a lifelong adventure.
+On the 16th November 2013 an Apple 1 computer, serial number 46 is going under the [hammer](http://www.breker.com/english/index.htm) in Cologne, Germany (click Press Release on the right hand side to go to the actual upcoming auction). These machines are extremely rare, only 200 were actually made, but they catapulted Steve Jobs and Steve Wozniak (not to mention the rest of the world) on a lifelong adventure.
 
 Steve Wozniak's unique idea was to combine the functions of processor, keyboard and display into one product vastly simplifying computer design and reducing the cost. It was the beginning of the revolution we have witnessed over the past 40 years.
 
-Apple 1, number 46 is expected to raise up to half a million Euros. However, *you* can experience the excitement of those early days for FREE using just your Raspberry Pi.
+Apple 1, number 46 is expected to raise up to half a million Euros. However, *you* can experience the excitement of those early days for *FREE* using just your Raspberry Pi.
 
 Starting from a clean new install of Raspbian, here's how:
 
