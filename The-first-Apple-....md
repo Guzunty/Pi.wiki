@@ -52,9 +52,12 @@ E000 is the hexadecimal address of the BASIC interpreter entry point. The 'R' te
  
 Slow? You bet, so is the Real Thing! Actually the 6502 processor in the Apple 1 is a lot faster than it looks, except when it is writing to the Apple 1 screen. This was very slow, again in order to minimise the cost of the parts. Just be glad you can experience computing on a Raspberry Pi. Your Pi cost $35, the Apple 1 cost $666 back in the mid 1970's! It didn't come with a keyboard, file storage or a monitor either. It had 4k of RAM compared to 512k on the Pi. Storage was on magnetic tape, and the interface for that was an optional add on.
 
-By clicking the Editor tab, you can load some ready made programs supplied with the emulator. These are found under the folder "sample programs". Refer to the Emulator user manual to discover how to build and run them.
+Other utilities built into the emulator are a 6502 assembler, disassembler and debugger.  Refer to the Emulator user manual to discover how start them.
 
-So does the Terminal tab have any function? Well, you could use it to talk to a real Apple 1 if you had half a million Euros to spend on one, but you can also buy Apple 1 replicas if you want to have a little bit of computing history. There are some beautiful ones which are hard to tell apart from the originals, using only the exact components that were used to build the original. These kinds are quite expensive because it is now quite difficult to find the original parts. Other kinds use modern components, but keep the original microprocessor devices which can still be bought today. These are a bit cheaper, but still cost over 100 Euros. To find out more about these, type Apple 1 into Wikipaedia.
+
+By clicking the Editor tab, you can load some ready made programs supplied with the emulator. These are found under the folder "sample programs". Refer to the Emulator user manual to discover how to use the assembler to build and run them.
+
+So does the Terminal tab have any function? Well, you could use it to talk to a real Apple 1 if you had half a million Euros to spend on one, but you can also buy Apple 1 replicas if you want to have a little bit of computing history and the terminal tab will work with those. There are some beautiful replicas which are hard to tell apart from the originals, using only the exact components that were used to build the original. These kinds are quite expensive because it is now quite difficult to find the original parts. Other replicas use modern components, but keep the original microprocessor devices which can still be bought today. These are a bit cheaper, but still cost over 100 Euros. To find out more about these, type Apple 1 into Wikipedia.
 
 The one thing you can't do with the emulator is experiment with any Apple 1 hardware. Like your Raspberry Pi, the Apple 1 had Input/Output signals that could be used for experimentation.
 
