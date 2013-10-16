@@ -38,7 +38,7 @@ The program has three functions, corresponding to the three tabs at the bottom o
 * Finally, the Emulator tab takes you to the Apple 1 emulator itself 
 
 Go ahead and click the Emulator tab. Everything you type now will be as if you are typing on a real Apple 1. 
-The monitor displays a flashing '@' symbol, to show it is ready for input. The monitor program (the Apple 1's equivalent of its Operating System) uses, get this, 256 bytes of memory. You will notice that the Apple 1 displays only upper case characters. This was to keep the parts cost to a minimum.
+The monitor program displays a flashing '@' symbol, to show it is ready for input. The monitor program (the Apple 1's equivalent of its Operating System) uses only 256 bytes of memory. That's not data area, that's how big the whole program is! You will notice that the Apple 1 displays only upper case characters. This was to keep the parts cost to a minimum. Saves you having to use the shift key too.
  
 The emulator is set up as if the Apple 1 had a ROM with some utilities in it. One of these utilities is a BASIC interpreter. To enter it type:
 
