@@ -1,7 +1,7 @@
 WOW, thank you all for your support. I have been both surprised and thrilled by the interest in the Guzunty board. Just click on the appropriate link below to be taken to Paypal
 
 TEMPORARY ORDERING NEWS
-A couple of large orders has left us with a depleted supply of PCB's. More are on the way, but please be aware that your order will be delayed by about 2 weeks. Sorry about this, we'll try to keep larger stocks in the future.
+A couple of large orders has left us with a depleted supply of PCB's. More are on the way, but please be aware that your order will be delayed by about 1 week. Sorry about this, we'll try to keep larger stocks in the future.
 
 [Bare PCB UK Only GBP 3.20 incl. p&p](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=X7QH96GMJXBVE)  
 
