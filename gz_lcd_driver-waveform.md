@@ -2,7 +2,7 @@ This core interfaces a touch screen LCD to the Raspberry Pi. To do this, we once
 
 This core works with the wonderful linux framebuffer driver work by notro. You'll find his site [here] (https://github.com/notro/fbtft).
 
-We used the [Sainsmart 3.2 Touchscreen LCD module] (http://www.sainsmart.com/arduino-compatibles-1/lcd-module/sainsmart-3-2-tft-lcd-display-touch-panel-pcb-adapter-sd-slot-for-arduino-2560.html|), but there are many LCD modules that have the same pinouts and can be made to work using either a dedicated driver from notro's impressive list or else using his generic flexible framebuffer driver. For the generic driver, you do need to figure out the initialization codes for your display controller.
+We used the [Sainsmart 3.2 Touchscreen LCD module] (http://www.sainsmart.com/arduino-compatibles-1/lcd-module/sainsmart-3-2-tft-lcd-display-touch-panel-pcb-adapter-sd-slot-for-arduino-2560.html), but there are many LCD modules that have the same pinouts and can be made to work using either a dedicated driver from notro's impressive list or else using his generic flexible framebuffer driver. For the generic driver, you do need to figure out the initialization codes for your display controller.
 
 The waveform shows the clocking in of the 16 bits to be sent to the display. When the last bit (bit zero) has been clocked in, the write signal goes high which causes the display to latch the 16 data bits. The display chip select is simply the SPI CS0 signal inverted.
 
