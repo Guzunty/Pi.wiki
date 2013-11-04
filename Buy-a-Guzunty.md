@@ -1,7 +1,6 @@
 WOW, thank you all for your support. I have been both surprised and thrilled by the interest in the Guzunty board. Just click on the appropriate link below to be taken to Paypal
 
-TEMPORARY ORDERING NEWS
-A couple of large orders has left us with a depleted supply of PCB's. More are on the way, but please be aware that your order will be delayed by about 1 week. Sorry about this, we'll try to keep larger stocks in the future.
+**USA BUYERS** Mark MacMillan has kindly volunteered to distribute Guzunty in the USA. You can therefore get a Guzunty from him at a much lower postage cost. Please see his eBay listing  [here](http://cgi.ebay.com/ws/eBayISAPI.dll?ViewItem&item=121204815018).
 
 [Bare PCB UK Only GBP 3.20 incl. p&p](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=X7QH96GMJXBVE)  
 
