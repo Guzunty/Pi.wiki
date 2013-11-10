@@ -63,6 +63,6 @@ The one thing you can't do with the emulator is experiment with any Apple 1 hard
 
 If there is enough interest, it might be fun to design a low cost, open hardware Apple 1 replica that shares some of the Raspberry Pi resources, such as power, storage, keyboard and display. That way, owning an Apple 1 replica could be made much less of an investment. If you'd like that, please add a comment to issue #19 (click on the (!) in a circle at the top right of this page).
 
-Of course, you don't need any Apple 1 clone to experiment with interfacing to electronics! Your Raspberry Pi already has its own GPIO connector for that. If this article has inspired you to give the fascinating world of electronics a try, have a look at our own Guzunty programmable IO add-on. It adds extra input output and helps protect your Pi from accidental exposure to higher voltages. It won't break the bank either.
+Of course, you don't need any Apple 1 clone to experiment with interfacing to electronics! Your Raspberry Pi already has its own GPIO connector for that. If this article has inspired you to give the fascinating world of electronics a try, have a look at our own Guzunty programmable IO add-on. It adds extra input output and helps protect your Pi from accidental exposure to higher voltages. It won't break the bank like an original Apple 1 would either.
 
 G.
