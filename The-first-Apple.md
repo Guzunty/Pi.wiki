@@ -1,4 +1,4 @@
-On the 16th November 2013 an Apple 1 computer, serial number 46 is going under the [hammer](http://www.breker.com/english/index.htm) in Cologne, Germany (click Press Release on the right hand side to go to the actual upcoming auction). **Update:** This auction did not run to completion. Either the lot did not make its reserve or it was withdrawn for other reasons. Perhaps a private sale was concluded, we will likely never know.
+On the 16th November 2013 an Apple 1 computer, serial number 46 went under the [hammer](http://www.breker.com/english/index.htm) in Cologne, Germany. It sold for $330,000. An earlier auction of a similar machine in May raised $660,000.
 
 These machines are extremely rare, only 200 were actually made, but they catapulted Steve Jobs and Steve Wozniak (not to mention the rest of the world) on a lifelong adventure.
 
