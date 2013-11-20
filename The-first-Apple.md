@@ -6,7 +6,7 @@ These machines are extremely rare, only 200 were actually made, but they catapul
 
 Steve Wozniak's unique idea was to combine the functions of processor, keyboard and display into one product, vastly simplifying computer design and reducing the cost. It was the beginning of the revolution we have witnessed over the past 40 years.
 
-Apple 1, number 46 is expected to raise up to half a million Euros. However, *you* can experience the excitement of those early days for *FREE* using just your Raspberry Pi.
+Apple 1, number 46 was expected to raise up to half a million Euros, maybe the next one will smash the previous record. However, *you* can experience the excitement of those early days for *FREE* using just your Raspberry Pi.
 
 Starting from a clean new install of Raspbian, here's how to get started:
 
