@@ -61,7 +61,7 @@ In my experience, ISim is the part of ISE that is the most sensitive to the host
 
 Finally, please note that this is a not for profit site giving you extremely inexpensive hardware (and software tool how-to’s) to get you started with programmable logic devices. I’m so sorry, but I can’t answer detailed ISE or Linux installation questions. My goal is to spend my time developing example cores and HDL tutorial materials to work with the Guzunty board. Similarly, I’m simply not the right person to ask about VHDL or Verilog programming problems. I happen to think programmable logic is really neat, but that doesn’t make me a HDL guru.
 
-Having said all that, there are lots of excellent resources out there with communities that will provide you with guidance. Have a look at this [page|Useful Links] to get you started.
+Having said all that, there are lots of excellent resources out there with communities that will provide you with guidance. Have a look at this [[page!|Useful Links]] to get you started.
 
 I most certainly *will* help if you have a design that behaves correctly in ISim but does not appear to function correctly when loaded into Guzunty. To get help in this case, please raise a GitHub issue attaching your ISim output and a description of how the observed behaviour differs from what you expected.
 
