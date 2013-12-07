@@ -1,4 +1,4 @@
-Here’s how to install Xilinx ISE WebPack on Linux based machines.
+Here’s how to install Xilinx ISE WebPack. This page describes how to perform the installation on a Linux based host, but a Windows install is going to be broadly the same.
 
 ### 1. Download ISE
 First of all, go to the [ISE website](http://www.xilinx.com/support/download/index.htm) and download the latest version of Xilinx ISE WebPack for your platform (select Linux Full Installer). ISE is rather picky about which versions of Linux it will run with. It has a long list of dependencies, many of which are at specific revision levels. It is therefore best to choose a Linux distribution that is in Xilinx’s supported list, basically Red Hat Enterprise 5 and 6 or SuSE Enterprise Desktop 11. It should be noted that all of these are subscription based distributions. If you prefer a free distribution, try Ubuntu LTS Desktop 13. This is the one I use because I also need to run KiCAD which is no longer easy to get running under SLED 11. As far as I know, ISE is fully functional in the Ubuntu 13 environment. However, please note that Xilinx will not support you if you choose Ubuntu.
