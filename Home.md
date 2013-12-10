@@ -1,5 +1,7 @@
 **Welcome to the Guzunty Pi Github Community**
 
+**New** Learn how to set up your computer to develop your own cores [[here|Set up to build your own cores]]!
+
 [[Get yourself a kit here!|Buy a Guzunty]]
 
 [[/Images/IMG_1783.jpg|width=500px]]
