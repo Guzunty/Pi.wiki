@@ -1,4 +1,4 @@
-This looks like a lot, but it doesn't take long. Please note that these directions are for Raspbian, the most commonly used operating system on the Raspberry Pi, but with some slight modifications you should be able to get Guzunty running on other distributions. For Arch Linux for example, there are several differences in the commands to use, please see issue #23.
+This looks like a lot, but it doesn't take long. Please note that these directions are for Raspbian, the most commonly used operating system on the Raspberry Pi, but with some slight modifications you should be able to get Guzunty running on other distributions. For Arch Linux for example, there are several differences in the commands to use, please see [issue #23](https://github.com/Guzunty/Pi/issues/23).
 
 # Install needed packages
 
