@@ -45,7 +45,7 @@ Save and reboot
 * `sudo shutdown -r now`
 
 # Set up Python support (optional, for Python users)
-Install the Python developers library
+Install the Python developers library and build and install the Python GZ module
 * `sudo apt-get install python-dev`
 * `cd Guzunty/Pi/src/gzlib/src`
 * `sudo python setup.py install`
