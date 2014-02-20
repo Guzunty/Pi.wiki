@@ -20,7 +20,7 @@ Download the bcm2835 library from http://www.open.com.au/mikem/bcm2835/bcm2835-1
 * `sudo make install`
 
 # Get the Guzunty Pi example code and cores
-Make a folder for your Guzunty projects and change to it.
+Make a folder for your Guzunty projects and change to it. You can put this folder anywhere you like, but the root of your home directory or a Projects folder would be a good candidate.
 * `mkdir Guzunty`
 * `cd Guzunty`
 * `git clone https://github.com/Guzunty/Pi.git`
@@ -43,3 +43,9 @@ Save and reboot
 * `sync`
 * `sync`
 * `sudo shutdown -r now`
+
+# Set up Python support (Optional, if you're a Python fan)
+Install the Python developers library
+* `sudo apt-get install python-dev`
+* `cd Guzunty/Pi/src/gzlib/src`
+* `sudo python setup.py install`
