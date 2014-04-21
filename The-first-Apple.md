@@ -52,7 +52,7 @@ E000 is the hexadecimal address of the BASIC interpreter entry point. The 'R' te
 
 [[/Images/Emulator-2.png|width=500px]]
  
-Slow? You bet, so is the Real Thing! Actually the 6502 processor in the Apple 1 is a lot faster than it looks, except when it is writing to the Apple 1 screen. This was very slow, again in order to minimise the cost of the parts. Just be glad you can experience computing on a Raspberry Pi. Your Pi cost $35, the Apple 1 cost $666 back in the mid 1970's! It didn't come with a keyboard, file storage or a monitor either. It had 4k of RAM compared to 512k on the Pi. Storage was on magnetic tape, and the interface for that was an optional add on.
+Slow? You bet, so is the Real Thing! Actually the 6502 processor in the Apple 1 is a lot faster than it looks, except when it is writing to the Apple 1 screen. This was very slow, again in order to minimise the cost of the parts. Just be glad you can experience computing on a Raspberry Pi. Your Pi cost $35, the Apple 1 cost $666 back in the mid 1970's! It didn't come with a keyboard, file storage or a monitor either. It had 4k of RAM compared to 512m on the Pi. Storage was on magnetic tape, and the interface for that was an optional add on.
 
 Other utilities built into the emulator are a 6502 assembler, disassembler and debugger.  Refer to the Emulator user manual to discover how start them.
 
