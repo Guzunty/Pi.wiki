@@ -2,8 +2,6 @@ WOW, thank you all for your support. I have been both surprised and thrilled by 
 
 **Temporary Note: LCD daughterboards are now back in stock.** Just order as a bare PCB below and add a note to your payment requesting an LCD daughterboard.
 
-**NORTH AMERICAN BUYERS** Mark MacMillan has kindly volunteered to distribute Guzunty in the USA. You can therefore get a Guzunty from him at a much lower postage cost. Please see his eBay listing  [here](http://cgi.ebay.com/ws/eBayISAPI.dll?ViewItem&item=331138227986). Canadian purchasers can also buy from Mark through eBay.
-
 [Bare PCB UK Only GBP 3.20 incl. p&p](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=X7QH96GMJXBVE)  
 
 [Complete Kit UK Only GBP 10.00 + GBP 2.20 p&p](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=3A2UUXGP9SRWJ)  
