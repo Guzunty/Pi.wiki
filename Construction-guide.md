@@ -15,7 +15,9 @@ To build a Guzunty, you will need:
 * Familiarise yourself with the printed circuit board [[here|Guzunty anatomy]].
 * Ensure you have all the parts you will need:
 
-[[/Images/Build steps/Step 0 - Parts List.JPG|width=500px]] Assembly photographs courtesy Alex Eames at [raspi.tv](http://raspi.tv)
+![](./Images/Build steps/Step 0 - Parts List.JPG)
+
+Assembly photographs courtesy Alex Eames at [raspi.tv](http://raspi.tv)
 
 Left to right:- Jumpers (x5), GPIO header, CPLD socket, CPLD device, 17x1 male header pins (x2), 47 kilo-ohm resistor (x3), 3x1 male header (x4), 5 x 1 male header, Guzunty PCB, 100 nano Farad ceramic capacitor (x3), 3.3 micro Farad tantalum capacitor (x2).
 
@@ -24,18 +26,18 @@ Kit purchasers, please note that the 100 nF capacitors supplied are different th
 * Next, look at the PCB. One side of the board has a lot of square solder pads on it. This is the solder side of the board. The other side has printing all over it showing the location and orientation of each component. This is the component side. Hold the board so that the component side is towards you and the header pin position labeled 'P1' is at the top of the board. Unless stated otherwise, all references in this guide to the left, top etc. of the board will be with reference to this position.
 * Start with the three resistors. They are all the same value and can go in either way. Bend the leads so that the leads enter the board at a right angle. The resistors go at the right hand side of the board at the positions labeled R1, R2 and R3. As recommended in the soldering guide, insert the components and bend the legs out slightly on the solder side, before turning the board over and soldering the six places where the leads pass through. Check twice and solder once. Avoid putting solder on unoccupied pads, since doing this will block the through board holes that will be occupied by another component later. Once soldering is complete, trim the excess leads.
 * Next identify the three ceramic capacitors. They look like flat orange disks or small brown rectangles and on either kind you can usually find a '104' mark on them. Like the resistors, these capacitors can go in either way round. Use the same insertion and soldering procedure for these. They go into the positions marked C4, C5 and C6.
-* Next up, the tantalum capacitors. These are more brown than orange and look more lumpy than the flat ceramic capacitors. Unlike the ceramic capacitors, tantalum caps have polarity. Look for a '+' mark on the capacitor body and ensure that the lead next to this mark goes into the correct hole in the PCB (the PCB also bears a '+' mark). Once inserted, bend, turn over, solder and trim. These go into positions C2 and C3. For kit builders, we mark the '+' side of the tantalum caps with a black spot so its easier to see (this spot also distinguishes them from the 100 nF caps). 
+* Next up, the tantalum capacitors. These are more brown than orange and look more lumpy than the flat ceramic capacitors. Unlike the ceramic capacitors, tantalum caps have polarity. Look for a '+' mark on the capacitor body and ensure that the lead next to this mark goes into the correct hole in the PCB (the PCB also bears a '+' mark). Once inserted, bend, turn over, solder and trim. These go into positions C2 and C3. For kit builders, we mark the '+' side of the tantalum caps with a black or red spot so it is easier to see (this spot also distinguishes them from the 100 nF caps). 
 * Now let's add the CPLD socket. This will fit into the board four different ways. **ONLY ONE WAY IS CORRECT**. The socket has a chamfer (diagonal bit chopped off) at one corner. This goes to the top left as you look at the PCB. Sometimes the pins on the socket get bent out of position during shipping. For our kits, we inspect our sockets and insert them into foam to avoid this, but its worth checking for this if the socket is not keen to drop into the board. Check orientation twice, turn the board over and solder. Solder just one pin and check that the socket is sitting down nicely on the PCB. If not, reheat the pin while pushing down on the socket. Now solder the other 43 pins. Do not insert the CPLD device at this time.
 
-[[/Images/Build steps/Step 4 - Socket.JPG|width=500px]] Resistors and capacitors in place, note socket orientation.
+![](./Images/Build steps/Step 4 - Socket.JPG) Resistors and capacitors in place, note socket orientation.
 
 * Now lets add the 17 way single in line header pins. There are two of them which go into positions P1 and P2 along the top and bottom of the board. Do them one at a time and don't solder all 17 pins at once. Instead insert the strip of pins into the component side of the board and solder just one pin towards the centre of the header. Now turn the board over and check that the connector is sitting right down on the PCB and that the pins are at right angles to the board. If not use a finger at one end of the strip to adjust the header angle while you briefly reheat the single pin. Don't put your finger on the pin you are reheating, you *will* burn it. Once you're happy, solder the other pins. Repeat for the other header.
 
-[[/Images/Build steps/Step 7 - IO Headers.JPG|width=500px]]  Input output headers added.
+![](./Images/Build steps/Step 7 - IO Headers.JPG)  Input output headers added.
 
 * Insert the 2 x 13 Raspberry Pi socket into the **solder side** of the PCB (this is the *only* component that goes into the solder side). Again, solder just one pin on the component side. Turn the board over, check for alignment and seating and adjust as necessary. Then solder all the other pins.
 
-[[/Images/Build steps/Step 8 - GPIO Header.JPG|width=500px]]  GPIO header on underside.
+![](./Images/Build steps/Step 8 - GPIO Header.JPG)  GPIO header on underside.
 
 * Now we have just jumper pin arrays to go. Start with the 1 x 5 pins first. Use the same 'solder one pin, align, solder the rest' strategy. Repeat for the four 1 x 3 jumpers.
 * Congratulations! You're done soldering. That wasn't so hard, was it?
@@ -48,13 +50,13 @@ Kit purchasers, please note that the 100 nF capacitors supplied are different th
 * The 5v trace passes close to pins 3 and 4 of J1, so check those too (pins 3 and 4 are one pair up from the bottom of J1). There should be open circuit between both of them and the 5v pin.
 * If all the measurements look good, insert the CPLD into its socket. Like the socket, the CPLD has a chamfer at the top left corner and a dimple in the centre of the top edge. It won't go into the socket the wrong way. If it is resisting, check the orientation before using more force.
 
-[[/Images/Build steps/Step 9 - Insert CPLD.JPG|width=500px]]
+![](./Images/Build steps/Step 9 - Insert CPLD.JPG)
 
 **Note that this photograph and the one below show a Guzunty built to work with a ribbon cable. If you're building the standard compact Guzunty, yours will not have the male pins sticking out above the board at the left side.**
 
 * Add the five jumpers. Four go on the upper two pins of jumpers 1 through 4. The last one goes on the lower two pins of P3. **Never, ever place jumpers on the upper pins of P3**. Doing this will short the power supply, probably damaging your Raspberry Pi in the process.
 
-[[/Images/Build steps/Step 10 - Add jumpers.JPG|width=500px]]
+![](./Images/Build steps/Step 10 - Add jumpers.JPG)
 
 * Repeat the resistance readings and if they still all look good, continue to the next step.
 * If any of the readings differ from the above, **do not** connect it to your Raspberry Pi. It might damage it. Instead, repeat your visual inspection of both sides of the PCB with even more care.
