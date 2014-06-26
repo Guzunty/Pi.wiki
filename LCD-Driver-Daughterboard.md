@@ -20,4 +20,4 @@ Construction is straightforward. You do not need to populate P2 or P5, they are 
 All connectors are populated on the lower side of the PCB and soldered on the upper side (the upper side is the one with the outline for the transistor).
 
 # Schematic
-[[/Images/Guzunty Pi LCD Adapter Schematic Rev-1-5.png|width=1000px]]
+[[/Images/GuzuntyPiLCDAdapterSchematicRev-1-5.png|width=1000px]]
