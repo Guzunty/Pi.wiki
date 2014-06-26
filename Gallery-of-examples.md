@@ -1,3 +1,5 @@
+Our apologies. The links below are broken and we can't figure out why. We'll get them back up as soon as possible.
+
 Some example uses for a GuzuntyPI board:
 
 # IO Expander
