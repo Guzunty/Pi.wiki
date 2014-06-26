@@ -6,7 +6,7 @@ We used the [Sainsmart 3.2 Touchscreen LCD module] (http://www.sainsmart.com/ard
 
 The waveform shows the clocking in of the 16 bits to be sent to the display. When the last bit (bit zero) has been clocked in, the write signal goes high which causes the display to latch the 16 data bits. The display chip select is simply the SPI CS0 signal inverted.
 
-[[http://github.com/Guzunty/Pi/raw/master/src/gz_lcd/gz_lcd_driver_wave.png|width=1200px]]
+[[https://github.com/Guzunty/Pi/raw/master/src/gz_lcd/gz_lcd_driver_wave.png|width=1200px]]
 
 There are two additional signals required to drive the display, Command/Data (CD or RS) and Reset. These are  allocated to two additional Raspberry Pi GPIO pins and do not pass through the Guzunty. For this reason, you must build your Guzunty in its [hybrid] (https://github.com/Guzunty/Pi/wiki/Standard-build-configurations#hybrid) configuration to get easy access to the additional signals. You tell the driver which pins with parameters when you start it using the modprobe command.
 
