@@ -11,3 +11,5 @@
 * [[gz_test|gz_test waveform]]
 * [[gz_arduino|gz_arduino waveform]]
 * [[gz_lcd_driver|gz_lcd_driver waveform]]
+
+[[more info...|Available cores]]
