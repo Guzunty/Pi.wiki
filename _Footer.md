@@ -1,1 +1,1 @@
-**Guzunty** The *only* fully programmable peripheral for the Raspberry Pi
+**Guzunty** A *fully programmable* peripheral for the Raspberry Pi
