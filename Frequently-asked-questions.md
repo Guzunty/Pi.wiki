@@ -81,4 +81,4 @@ Yes. To do that you modify one of the boards to connect the SPI CE1 slave select
 You bet. The schematic is found [[here|Schematic]]. The design was created in [Kicad](http://iut-tice.ujf-grenoble.fr/kicad/) and the design source files are in the repository. Source code for all cores and executables are also available in the repository.
 
 # How did you capture the waveforms in the documentation?
-Those are created with iSim, which is part of the Xilinx free tool suite, ISE. Find out how to set up your computer to develop cores, including iSim, [[here|Set up to develop your own cores]]
+Those are created with iSim, which is part of the Xilinx free tool suite, ISE. Find out how to set up your computer to develop cores, including iSim, [[here|Set up to develop your own cores]].
