@@ -80,5 +80,5 @@ Yes. To do that you modify one of the boards to connect the SPI CE1 slave select
 # Is GuzuntyPI open source?
 You bet. The schematic is found [[here|Schematic]]. The design was created in [Kicad](http://iut-tice.ujf-grenoble.fr/kicad/) and the design source files are in the repository. Source code for all cores and executables are also available in the repository.
 
-# How did capture the waveforms in the documentation?
+# How did you capture the waveforms in the documentation?
 Those are created with iSim, which is part of the Xilinx free tool suite, ISE.
