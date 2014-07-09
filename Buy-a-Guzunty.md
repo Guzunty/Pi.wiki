@@ -1,7 +1,5 @@
 WOW, thank you all for your support. I have been both surprised and thrilled by the interest in the Guzunty board. Just click on the appropriate link below to be taken to Paypal
 
-**Temporary Note: We will be on vacation from June 30th through the July 8th. Orders placed between those dates will be dispatched on July 9th.**
-
 **LCD daughterboards:** Just order as a bare PCB below and **add a note** to your payment requesting an LCD daughterboard.
 
 
