@@ -1,6 +1,6 @@
 WOW, thank you all for your support. I have been both surprised and thrilled by the interest in the Guzunty board. Just click on the appropriate link below to be taken to Paypal
 
-**Temporary Note: LCD daughterboards** These are currently out of stock. More are on the way, but the waiting time will be 2 to 3 weeks.
+**LCD daughterboards:** Back in stock. Just order as a bare PCB below and **add a note** to your payment requesting an LCD daughterboard.
 
 
 **NORTH AMERICAN BUYERS** Mark MacMillan has kindly volunteered to distribute Guzunty in the USA. You can therefore get a Guzunty from him at a much lower postage cost. Please see his eBay listing  [here](http://www.ebay.com/dsc/i.html?_sacat=0&LH_TitleDesc=1&_udlo=&_udhi=&_ftrt=901&_ftrv=1&_sabdlo=&_sabdhi=&_samilow=&_samihi=&_sadis=10&_fpos=&_fsct=&LH_SALE_CURRENCY=0&_fss=1&_fsradio=%26LH_SpecificSeller%3D1&_saslop=1&_sasl=cabin-globa&_sop=12&_dmd=1&_ipg=50&_nkw=Guzunty&_in_kw=1&_ex_kw=). Canadian purchasers can also buy from Mark through eBay.
