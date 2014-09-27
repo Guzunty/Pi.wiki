@@ -17,7 +17,7 @@ ads7846
 
 ads7846_device swap_xy=1 cs=1 speed=2000000 model=7846 x_min=300 x_max=3800 y_min=700 y_max=3400 x_plate_ohms=60 pressure_max=255 gpio_pendown=25 keep_vref_on=1
 
-fbtft_device name=sainsmart32_spi gpios=reset:22,dc:27 rotate=90 verbose=0 speed=32000000 fps=30 txbuflen=-1
+fbtft_device name=sainsmart32_spi gpios=reset:22,dc:27 rotate=90 verbose=0 speed=32000000 fps=30 txbuflen=65535
 ***
 The Sega Genesis emulator in the gallery page shot is DGen which is found [here] (http://dgen.sourceforge.net). The Sonic the Hedgehog ROM image is copyright Sega corporation. If you already own a copy, Google is your friend. If you do not, please do not steal game images.
 
