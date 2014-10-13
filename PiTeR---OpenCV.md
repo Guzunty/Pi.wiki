@@ -13,7 +13,7 @@ sudo apt-get update 
 sudo apt-get upgrade
 sudo apt-get install python-opencv
 ```
-The python programs which test PiTeRs visual system are found [here](https://github.com/Guzunty/Pi/tree/master/src/gz_piter/tracking)in the repository. You don’t need a robot to try these programs for yourself, you just need a Pi camera or webcam.
+The python programs which test PiTeRs visual system are found [here](https://github.com/Guzunty/Pi/tree/master/src/gz_piter/tracking) in the repository. You don’t need a robot to try these programs for yourself, you just need a Pi camera or webcam.
 
 What follows here are some notes that relate the programs themselves to an OpenCV article published in the MagPi magazine issue 26, November 2014.
 
@@ -26,11 +26,11 @@ success, frame = cap.read()
 cv2.imshow(frame)
 ```
 
-colour.py - This program displays six sliders to control the range of the colour values; Hue, Saturation and Value. We use these values rather than the more familiar Red, Green and Blue because they are more suited to setting up a colour range. Each colour value has a high and low which mark the ends of the range that will be accepted as the part of the image we’re looking for. This program opens another window, which shows the result of applying the OpenCV inRange function. The image capture and filtering happen inside a while loop, so that you can adjust the sliders and see the effect of your adjustments.
+**colour.py** - This program displays six sliders to control the range of the colour values; Hue, Saturation and Value. We use these values rather than the more familiar Red, Green and Blue because they are more suited to setting up a colour range. Each colour value has a high and low which mark the ends of the range that will be accepted as the part of the image we’re looking for. This program opens another window, which shows the result of applying the OpenCV inRange function. The image capture and filtering happen inside a while loop, so that you can adjust the sliders and see the effect of your adjustments.
 
-patch.py - This program incorporates more of the concepts discussed in the article. It takes a set of fixed colour range values and outputs a grayscale image of the image captured by the camera. If it finds a patch of colour which passes the filter (as illustrated by colour.py), it uses the findContours and boundingRect functions discussed in the article to draw a green rectangle around the area.
+**patch.py** - This program incorporates more of the concepts discussed in the article. It takes a set of fixed colour range values and outputs a grayscale image of the image captured by the camera. If it finds a patch of colour which passes the filter (as illustrated by colour.py), it uses the findContours and boundingRect functions discussed in the article to draw a green rectangle around the area.
  
-tracking.py - Finally, this program builds on the previous three examples to perform full symbol recognition. It uses detectAndCompute to find the key points in the image and the knnMatch function to compute a match and locate the symbol. If the match is good enough, the matched points are used to compute a transformation of a rectangle within which the symbol is located.
+**tracking.py** - Finally, this program builds on the previous three examples to perform full symbol recognition. It uses detectAndCompute to find the key points in the image and the knnMatch function to compute a match and locate the symbol. If the match is good enough, the matched points are used to compute a transformation of a rectangle within which the symbol is located.
 
 If everything worked perfectly, the transformed rectangle shown in blue should look as if it lies right on top of the symbol in the camera image, even if the symbol appears at an angle to the camera. It doesn’t always get it perfectly right, but it does so often enough to be impressive in my opinion. Try it!
 
