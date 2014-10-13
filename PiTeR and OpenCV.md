@@ -17,7 +17,7 @@ The python programs which test PiTeRs visual system are found [here](https://git
 
 What follows here are some notes that relate the programs themselves to an OpenCV article published in the MagPi magazine issue 26, November 2014.
 
-imageCap.py - This program covers the first three steps covered in the article:
+**imageCap.py** - This program covers the first three steps covered in the article:
 
 ```
 import cv2
