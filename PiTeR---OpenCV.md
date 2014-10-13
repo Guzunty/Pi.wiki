@@ -8,10 +8,11 @@ http://www.linux-projects.org/modules/sections/index.php?op=viewarticle&artid=14
 
 OpenCV itself can be installed using apt:
 
+```
    sudo apt-get update 
    sudo apt-get upgrade
    sudo apt-get install python-opencv
-
+```
 The python programs which test PiTeRs visual system are found here in the repository. You don’t need a robot to try these programs for yourself, you just need a Pi camera or webcam.
 
 What follows here are some notes that relate the programs themselves to an OpenCV article published in the MagPi magazine issue 26, November 2014.
