@@ -1,4 +1,4 @@
-PiTeR uses OpenCV for his vision system. OpenCV is a really powerful library of computer vision utilities which can run on Linux, Windows and Mac OSX. You can use OpenCV to make your robot do all kinds of extra-ordinary things.
+PiTeR uses OpenCV for his vision system. OpenCV is a really powerful library of computer vision utilities which can run on Linux, Windows and Mac OSX. You can use OpenCV to make your robot do all kinds of extra-ordinary things. Find out much more about OpenCV [here](https://github.com/Guzunty/Pi/tree/master/src/gz_piter/tracking). Many of the examples found here were based on tutorials found on this site under the documentation link.
 
 To use OpenCV on your Raspberry Pi, you need to install the packages python-opencv and uv4l.
 
