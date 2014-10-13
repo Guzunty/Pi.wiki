@@ -9,20 +9,22 @@ http://www.linux-projects.org/modules/sections/index.php?op=viewarticle&artid=14
 OpenCV itself can be installed using apt:
 
 ```
-   sudo apt-get update 
-   sudo apt-get upgrade
-   sudo apt-get install python-opencv
+sudo apt-get update 
+sudo apt-get upgrade
+sudo apt-get install python-opencv
 ```
-The python programs which test PiTeRs visual system are found here in the repository. You don’t need a robot to try these programs for yourself, you just need a Pi camera or webcam.
+The python programs which test PiTeRs visual system are found [here](https://github.com/Guzunty/Pi/tree/master/src/gz_piter/tracking)in the repository. You don’t need a robot to try these programs for yourself, you just need a Pi camera or webcam.
 
 What follows here are some notes that relate the programs themselves to an OpenCV article published in the MagPi magazine issue 26, November 2014.
 
 imageCap.py - This program covers the first three steps covered in the article:
 
+```
 import cv2
 cap = cv2.VideoCapture(-1)
 success, frame = cap.read()
 cv2.imshow(frame)
+```
 
 colour.py - This program displays six sliders to control the range of the colour values; Hue, Saturation and Value. We use these values rather than the more familiar Red, Green and Blue because they are more suited to setting up a colour range. Each colour value has a high and low which mark the ends of the range that will be accepted as the part of the image we’re looking for. This program opens another window, which shows the result of applying the OpenCV inRange function. The image capture and filtering happen inside a while loop, so that you can adjust the sliders and see the effect of your adjustments.
 
