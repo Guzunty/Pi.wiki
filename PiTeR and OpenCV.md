@@ -27,6 +27,7 @@ cv2.imshow(frame)
 ```
 
 **colour.py** - This program displays six sliders to control the range of the colour values; Hue, Saturation and Value. We use these values rather than the more familiar Red, Green and Blue because they are more suited to setting up a colour range. Each colour value has a high and low which mark the ends of the range that will be accepted as the part of the image we’re looking for.
+
 [[/Images/colour-sliders.png|width=250px]][[/Images/colour-original.png|width=500px]]
 
 This program opens other windows, one shows the original view, another shows the result of applying the OpenCV inRange function and a third shows the final mask after noise reduction. The image capture and filtering happen inside a while loop, so that you can adjust the sliders and see the effect of your adjustments.
