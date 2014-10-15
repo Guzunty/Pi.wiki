@@ -34,7 +34,7 @@ This program opens other windows, one shows the original view, another shows the
 
 [[/Images/colour-ranged.png|width=375px]][[/Images/colour-thresholded.png|width=375px]]
 
-**patch.py** - This program incorporates more of the concepts discussed in the article. It takes a set of fixed colour range values and outputs a grayscale image of the image captured by the camera. If it finds a patch of colour which passes the filter (as illustrated by colour.py), it uses the findContours and boundingRect functions discussed in the article to draw a green rectangle around the relevant area in the output image.
+**patch.py** - This program incorporates more of the concepts discussed in the article. It takes a set of fixed colour range values and outputs the image captured by the camera. If it finds a patch of colour which passes the filter (as illustrated by colour.py above), it uses the findContours and boundingRect functions discussed in the article to draw a green rectangle around the relevant area in the output image.
 
 [[/Images/patch.png|width=500px]]
  
