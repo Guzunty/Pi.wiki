@@ -2,7 +2,7 @@ PiTeR uses OpenCV for his vision system. OpenCV is a really powerful library of 
 
 To use OpenCV on your Raspberry Pi, you need to install the packages python-opencv and uv4l.
 
-Userspace Video for Linux (uv4l) enables easy access to the Raspberry Pi camera. If you do a websearch, you will find other ways to access the camera, including some which have been highlighted on the Raspberry Pi Foundation blog. However in my opinion, using uv4l is by far the easiest way to get going. To install uv4l, follow the instructions found here:
+Userspace Video for Linux (uv4l) enables easy access to the Raspberry Pi camera. If you do a websearch, you will find other ways to access the camera from OpenCV, including some which have been highlighted on the Raspberry Pi Foundation blog. However in my opinion, using uv4l is by far the easiest way to get going. To install uv4l, follow the instructions found here:
 
 http://www.linux-projects.org/modules/sections/index.php?op=viewarticle&artid=14
 
