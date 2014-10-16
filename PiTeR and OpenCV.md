@@ -2,7 +2,7 @@ PiTeR uses OpenCV for his vision system. OpenCV is a really powerful library of 
 
 To use OpenCV on your Raspberry Pi, you need to install the packages python-opencv and uv4l.
 
-Userspace Video for Linux (uv4l) enables easy access to the Raspberry Pi camera. If you do a websearch, you will find other ways to access the camera, including some which have been highlighted on the Raspberry Pi Foundation blog. However in my opinion, using uv4l is by far the easiest way to get going. To install uv4l, follow the instructions found here:
+Userspace Video for Linux (uv4l) enables easy access to the Raspberry Pi camera. If you do a websearch, you will find other ways to access the camera from OpenCV, including some which have been highlighted on the Raspberry Pi Foundation blog. However in my opinion, using uv4l is by far the easiest way to get going. To install uv4l, follow the instructions found here:
 
 http://www.linux-projects.org/modules/sections/index.php?op=viewarticle&artid=14
 
@@ -34,7 +34,9 @@ This program opens other windows, one shows the original view, another shows the
 
 [[/Images/colour-ranged.png|width=375px]][[/Images/colour-thresholded.png|width=375px]]
 
-**patch.py** - This program incorporates more of the concepts discussed in the article. It takes a set of fixed colour range values and outputs a grayscale image of the image captured by the camera. If it finds a patch of colour which passes the filter (as illustrated by colour.py), it uses the findContours and boundingRect functions discussed in the article to draw a green rectangle around the relevant area in the output image.
+**patch.py** - This program incorporates more of the concepts discussed in the article. It takes a set of fixed colour range values and outputs the image captured by the camera. If it finds a patch of colour which passes the filter (as illustrated by colour.py above), it uses the findContours and boundingRect functions discussed in the article to draw a green rectangle around the relevant area in the output image.
+
+[[/Images/patch.png|width=500px]]
  
 **tracking.py** - Finally, this program builds on the previous three examples to perform full symbol recognition. It uses detectAndCompute to find the key points in the image and the knnMatch function to compute a match and locate the symbol. If the match is good enough, the matched points are used to compute a transformation of a rectangle within which the symbol is located.
 
