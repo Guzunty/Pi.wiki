@@ -1,5 +1,7 @@
 To balance the robot, we use what is called a PID controller. PID stands for Proportional, Integral, Derivative. Here is how it works:
 
+[[/Images/PID.png|width=500px]]
+
 To keep the robot vertical, the controller reads the angle measured by the Inertial Measurement Unit (IMU). It then uses the motor controller to output current to drive the motors forwards or backwards to produce just the right amount of torque to counteract any deviation from the desired upright angle. The right amount of torque is produced by tuning the three P, I and D constants shown above.
 
 Now let's think about getting the robot to move forwards. How does a human do it? The answer is that a walking human is in a perpetual state of falling forwards. In other words we deliberately put our centre of gravity in front of our feet and fall forwards. Our brain then moves a foot forward to catch us and we again allow our centre of gravity to get in front of our feet, then we move our other foot, rinse, repeat and we’re walking! Small wonder it takes babies a year or so to figure out how to do this.
