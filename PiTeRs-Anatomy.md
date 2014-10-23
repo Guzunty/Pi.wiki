@@ -1,3 +1,5 @@
+[[Piter Home|Say Hello to PiTeR]]
+
 Brrrrrrr. Here, you can see all my parts.
 
 [[/Images/piters_anatomy.png|width=500px]]
