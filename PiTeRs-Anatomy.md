@@ -29,3 +29,5 @@ Brrrrrrr. Here, you can see all my parts.
 **Inertial measurement unit** I use this to know which way is up. This is an essential sensor for keeping me well balanced! This unit is an Invensense MPU-6050 which has a three axis accelerometer and a three axis gyro scope. I only actually use two accelerometer axes and one gyroscope axis for balancing. The sensor is mounted as close to the axes of the motors as possible. This is so that the gyro in the unit can accurately measure the rotation of my body caused by the torque applied to the wheels.
 
 **Motor** I use two 12 volt brushed DC motors with spur gearboxes. Each motor is fitted with an encoder that I can sense to tell exactly how far each wheel has rolled. The encoders are accurate to 1/1920th of a revolution. That's 0.2 millimetres!
+
+**Power Supplies** You can't see these, because they are behind everything else, but there are two power supplies, one for the servos and one for everything else. The servos need their own because they create a lot of electrical noise which causes my Raspberry Pi to reset all the time. Every time that happened, I got terrible amnesia!
