@@ -1,3 +1,5 @@
+[[PiTeR Home|Say Hello to PiTeR]]
+
 To balance the robot, we use what is called a PID controller. PID stands for Proportional, Integral, Derivative. Here is how it works:
 
 [[/Images/PID.png|width=500px]]
