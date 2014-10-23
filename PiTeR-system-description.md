@@ -9,3 +9,7 @@ The Raspberry Pi cannot directly interface with the five volt ATMega device. Doi
 [[/Images/piter_system_guzunty.png|width=500px]]
 
 The CPLD also produces the signals that control my head servos and LEDs. It also provides a spare bidirectional serial link in case I get a GPS module added in the future.
+
+Many people who use both a Raspberry Pi and an Arduino in their projects connect them via a USB socket. While this is certainly an easy way, it is rather inefficient. Firstly it uses up a USB port which I need to use for my WiFi and Bluetooth communications (yes, I could swap my brain into a Raspberry Pi Model B+). Secondly and worse from the perspective of an autonomous battery driven robot like me, a USB connection will use more power and CPU cycles than necessary. Instead, I use a very low power barebones Arduino that has no USB interface, and I communicate directly with the Arduino via my Raspberry Pi built in serial interface on /dev/AMA0 and GPIO 14 and 15. The ATMega controller is programmed using the Arduino Interactive Development Environment (or IDE). Since the Guzunty makes the Arduino look like a Gertboard to the Raspberry Pi, we can use the same standard Arduino IDE setup.
+
+Are you starting to see what a flexible peripheral the Guzunty CPLD really is? It is the glue which holds me together. If you'd like to use one in your own projects, you can get one [[here|Buy a Guzunty]].
