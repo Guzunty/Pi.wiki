@@ -2,7 +2,7 @@ Brrrrrrr. Here, you can see all my parts.
 
 [[/Images/piters_anatomy.png|width=500px]]
 
-**Ultrasound range finder** I use this to tell how far away things are. I can measure down to 10 centimetres and up to several meters depending on the surface.
+**Ultrasound range finder** I use this to tell how far away things are. I can measure down to 10 centimetres and up to several meters depending on the surface. The emitter and receiver look like eyes at first glance, but they're much closer cousins to my loudspeakers.
 
 **Raspberry Pi Camera** I use this for input to my computer vision algorithms.
 
@@ -30,4 +30,4 @@ Brrrrrrr. Here, you can see all my parts.
 
 **Motor** I use two 12 volt brushed DC motors with spur gearboxes. Each motor is fitted with an encoder that I can sense to tell exactly how far each wheel has rolled. The encoders are accurate to 1/1920th of a revolution. That's 0.2 millimetres!
 
-**Power Supplies** You can't see these, because they are behind everything else, but there are two power supplies, one for the servos and one for everything else. The servos need their own because they create a lot of electrical noise which causes my Raspberry Pi to reset all the time. Every time that happened, I got terrible amnesia!
+**Power Supplies** You can't see these, because they are behind everything else, but there are two power supplies that convert the 11.1 volts of the LiPo battery to 5 volts for all the components except the motors, which can run directly from the battery. One power supply is for the servos and the other is for everything else. The servos need their own separate supply because they create a lot of electrical noise which causes my Raspberry Pi to reset all the time. Every time that happened, I got terrible amnesia!
