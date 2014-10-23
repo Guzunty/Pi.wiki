@@ -1,6 +1,6 @@
 [[Piter Home|Say Hello to PiTeR]]
 
-Brrrrrrr. Here, you can see all my parts. I have three 6mm plywood decks he'd apart by four 8mm threaded rods. The top deck carries the head, servos and speakers. The middle deck carries electronics on both sides; the Raspberry Pi, Guzunty CPLD, Audio board and power supply boards are above and the Arduino and motor controller are underneath. The bottom deck carries the Lithium Polymer battery above and the motors and IMU sensor below.
+Brrrrrrr. Here, you can see all my parts. I have three 6mm plywood decks held apart by four 8mm threaded rods. The top deck carries the head, servos and speakers. The middle deck carries electronics on both sides; the Raspberry Pi, Guzunty CPLD, Audio board and power supply boards are above and the Arduino and motor controller are underneath. The bottom deck carries the Lithium Polymer battery above and the motors and IMU sensor below.
 
 [[/Images/piters_anatomy.png|width=500px]]
 
