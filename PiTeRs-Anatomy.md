@@ -10,7 +10,7 @@ Brrrrrrr. Here, you can see all my parts.
 
 **Servos** I have two servos to pan and tilt my head, so that I can look around as I rove.
 
-**Guzunty CPLD** The glue chip that allows all my parts to work together. It provides a communication path to the ATMega microcontroller that operates my wheels, and it directly controls my head servos and controls the brightness of my LEDs.  
+**Guzunty CPLD** The glue chip that allows all my parts to work together. It provides a communication path to the ATMega microcontroller that operates my wheels, and it directly controls my head servos and controls the brightness of my LEDs. You can find out much more about this amazingly useful device [[here|Home]]. 
 
 **Speakers** I can talk in stereo!
 
