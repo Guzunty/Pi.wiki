@@ -1,0 +1,29 @@
+Here, you can see all my parts.
+
+**Ultrasound range finder** I use this to tell how far away things are. I can measure down to 10 centimetres and up to several meters depending on the surface.
+
+**Raspberry Pi Camera** I use this for input to my computer vision algorithms.
+
+**LEDs** I have two, tri-colour ultra bright light emitting diodes. I use these as a flashlight at night, to provide illumination for the camera and to create dazzling displays.
+
+**Servos** I have two servos to pan and tilt my head, so that I can look around as I rove.
+
+**Guzunty CPLD** The glue chip that allows all my parts to work together.
+
+**Speakers** I can talk in stereo!
+
+**Audio board** A little amplifier that allows me to raise my voice.
+
+**Raspberry Pi** My main brain, I use this to connect to the internet, to receive commands from my remote controller and to process input from my camera.
+
+**Motor controller** This allows the Arduino to control current to my twin motors.
+
+**Arduino** This is my secondary brain. It is this 16MHz ATMega controller that keeps me balanced at all times.
+
+**Lithium Polymer Battery** The blue pack on my bottom deck provides all my power. It is a 11.1 volt (nominal) 3 cell battery. Depending on what I am doing, it can power me from between half an hour to three hours.
+
+**Wheel** I balance on two 124mm rubber tyred wheels.
+
+**Inertial measurement unit** I use this to know which way is up. This is an essential sensor for keeping me well balanced!
+
+**Motor** I use two 12 volt brushed DC motors with spur gearboxes. Each motor is fitted with an encoder that I can sense to tell exactly how far each wheel has rolled. The encoders are accurate to 1/1920th of a revolution. That's 0.2 millimetres!
