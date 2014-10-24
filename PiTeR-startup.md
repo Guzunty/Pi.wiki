@@ -1,4 +1,4 @@
-PiTer has a couple of safety interlocks. When powered up, the Arduino reads the accelerometer to see if the robot is upright. If it isn't, a boolean, 'calibrated' is set to false. This boolean prevents the motor receiving any current, even if the robot is subsequently set upright.
+PiTeR has a couple of safety interlocks. When powered up, the Arduino reads the accelerometer to see if the robot is upright. If it isn't, a boolean, 'calibrated' is set to false. This boolean prevents the motor receiving any current, even if the robot is subsequently set upright.
 
 If the robot is upright when the Arduino starts, 'calibrated' is set to true and the zero point is set at the moment it leaves the reset state. If the robot angle subsequently stays outside of the range in which the robot for a given timeout, the robot assumes it has fallen over and disarms its motors. In this state, restoring it to the upright position rearms the motors.
 
