@@ -1,3 +1,5 @@
+[[Back to PiTeR balancing and driving|PiTeR balancing and driving]]
+
 Here is how I went about tuning PiTeRs PID balancing algorithm. I have read lots of conflicting advice on various great sites across the net, but this is what worked for me. It is a bit more procedural than most, and as such is probably more repeatable. I don't recommend changing the parameters willy-nilly, there are just too many combinations. Like the proverbial monkeys, you are very unlikely to come up with the PID equivalent of Romeo and Juliet at random. That being said, I found the balancing algorithm still worked as I added extra hardware like the head and speaker. It follows that if you construct your robot with roughly the same dimensions as PiTeR, the tunings supplied in the open source code (in sketch/PiTeR/PiTeR.ino) may well just work for you.
 
 ***
