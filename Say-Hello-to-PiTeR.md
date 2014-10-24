@@ -9,3 +9,5 @@ All my code is open source, including the custom Guzunty core which enables all 
 You can find out about more about my construction [[here|PiTeRs Anatomy]]. A more in depth technical explanation is found with my [[system diagram|PiTeR system description]]. You can learn about how I balance [[here|PiTeR balancing and driving]], and you can read all about my computer vision capabilities [[here|PiTeR and OpenCV]].
 
 You start me up using [[this|PiTeR startup]] procedure.
+
+There is a collection of useful reference material [[here|PiTeR useful links].
