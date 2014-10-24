@@ -7,3 +7,5 @@ I am just over 30 centimetres tall and I balance upright on two wheels, like a S
 All my code is open source, including the custom Guzunty core which enables all my vital components to work together.
 
 You can find out about more about my construction [[here|PiTeRs Anatomy]]. A more in depth technical explanation is found with my [[system diagram|PiTeR system description]]. You can learn about how I balance [[here|PiTeR balancing and driving]], and you can read all about my computer vision capabilities [[here|PiTeR and OpenCV]].
+
+You start me up using [[this|PiTeR startup]] procedure.
