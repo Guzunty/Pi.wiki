@@ -2,7 +2,7 @@ There were a couple of really useful links I found when designing PiTeRs balanci
 
 [A beginners guide to PID](http://brettbeauregard.com/blog/2011/04/improving-the-beginners-pid-introduction/) - This one was great for eliminating glitches from the PID algorithm.
 
-[KAS Bot](http://www.x-firm.com/?page_id=145) - I started from this code but what I ended up with was a long way from where I started. The links to the discussion threads appear to be broken, use the link below instead.
+[KAS Bot](http://www.x-firm.com/?page_id=145) - I started from this code but what I ended up with was a long way from where I started.
 
 [Balancing robot for dummies](http://forum.arduino.cc/index.php/topic,8871.0.html) - This is a working link to the original balancing robot discussions in the Arduino forums. A lot of interesting thoughts in here.
 
