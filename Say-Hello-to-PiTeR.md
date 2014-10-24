@@ -10,4 +10,4 @@ You can find out about more about my construction [[here|PiTeRs Anatomy]]. A mor
 
 You start me up using [[this|PiTeR startup]] procedure.
 
-There is a collection of useful reference material [[here|PiTeR useful links].
+There is a collection of useful reference material [[here|PiTeR useful links]].
