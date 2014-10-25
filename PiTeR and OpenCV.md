@@ -53,3 +53,5 @@ The main robot control program **PiTeR.py**, will integrate these experimental p
 Once that is complete, I hope to post some pictures here, so watch this space!
 
 Wish me luck! :-)
+
+[[PiTeR Home|Say Hello to PiTeR]]
