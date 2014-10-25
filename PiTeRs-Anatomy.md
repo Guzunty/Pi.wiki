@@ -32,4 +32,6 @@ Brrrrrrr. Here, you can see all my parts. I have three 6mm plywood decks held ap
 
 **Motor** I use two 12 volt brushed DC motors with spur gearboxes. Each motor is fitted with an encoder that I can sense to tell exactly how far each wheel has rolled. The encoders are accurate to 1/1920th of a revolution. That's 0.2 millimetres!
 
-**Power Supplies** You can't see these, because they are behind everything else, but there are two power supplies that convert the 11.1 volts of the LiPo battery to 5 volts for all the components except the motors, which can run directly from the battery. One power supply is for the servos and the other is for everything else. The servos need their own separate supply because they create a lot of electrical noise which causes my Raspberry Pi to reset all the time. Every time that happened, I got terrible amnesia!
+**Power Supplies** You can't see these, because they are behind everything else, but there are two power supplies that convert the 11.1 volts of the LiPo battery to 5 volts for all the components except the motors, which can run directly from the battery. One power supply is for the servos and the other is for everything else. The servos need their own separate supply because they create a lot of electrical noise which caused my Raspberry Pi to reset all the time. Every time that happened, I got terrible amnesia!
+
+[[PiTeR Home|Say Hello to PiTeR]]
