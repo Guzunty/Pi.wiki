@@ -4,9 +4,9 @@ PiTeR uses OpenCV for his vision system. OpenCV is a really powerful library of 
 
 To use OpenCV on your Raspberry Pi, you need to install the packages python-opencv and uv4l.
 
-Userspace Video for Linux (uv4l) enables easy access to the Raspberry Pi camera. If you do a websearch, you will find other ways to access the camera from OpenCV, including some which have been highlighted on the Raspberry Pi Foundation blog. However in my opinion, using uv4l is by far the easiest way to get going. To install uv4l, follow the instructions found here:
+Video for Linux (v4l) enables easy access to the Raspberry Pi camera. If you do a websearch, you will find other ways to access the camera from OpenCV, including some which have been highlighted on the Raspberry Pi Foundation blog. However in my opinion, using uv4l is by far the easiest way to get going. v4l2 is installed by default in the latest raspbian release, but you must start the driver like this:
 
-http://www.linux-projects.org/modules/sections/index.php?op=viewarticle&artid=14
+`sudo modprobe bcm2385-v4l2`
 
 OpenCV itself can be installed using apt:
 
@@ -15,6 +15,7 @@ sudo apt-get update 
 sudo apt-get upgrade
 sudo apt-get install python-opencv
 ```
+
 The python programs which test PiTeRs visual system are found [here](https://github.com/Guzunty/Pi/tree/master/src/gz_piter/MagPi) in the repository. You don’t need a robot to try these programs for yourself, you just need a Pi camera or webcam.
 
 What follows here are some notes that relate the programs themselves to an OpenCV article published in the MagPi magazine issue 26, November 2014.
@@ -47,6 +48,11 @@ This program opens other windows, one shows the original view, another shows the
 [[/Images/tracking.png|width=500px]]
 
 If everything worked perfectly, the transformed rectangle shown in blue should look as if it lies right on top of the symbol in the camera image, even if the symbol appears at an angle to the camera. It doesn’t always get it perfectly right, but it does so often enough to be impressive in my opinion. Try it! If you have trouble, try stronger lighting. Don't forget though that if you change the lighting, you will likely need to retune the HSV parameters.
+
+**Important** - The version of open cv installed by default by apt-get does not include the SURF feature detection. This will be fixed in upcoming revisions of OpenCV, but for now you'll need to use a prebuilt library supplied in the MagPi folder. It is called **cv2.so**. You'll need to copy it to two places in your python configuration:
+
+`/usr/lib/pymodules/python2.7` and
+`/usr/lib/pyshared/python2.7`
 
 The main robot control program **PiTeR.py**, will integrate these experimental programs and use their output to control PiTeR to autonomously find and visit each symbol in a trail. This will appear in GitHub as I complete the integration work ahead of the cub scout meeting in November.
 
