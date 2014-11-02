@@ -49,9 +49,8 @@ This program opens other windows, one shows the original view, another shows the
 
 If everything worked perfectly, the transformed rectangle shown in blue should look as if it lies right on top of the symbol in the camera image, even if the symbol appears at an angle to the camera. It doesn’t always get it perfectly right, but it does so often enough to be impressive in my opinion. Try it! If you have trouble, try stronger lighting. Don't forget though that if you change the lighting, you will likely need to retune the HSV parameters.
 
-**Important** - The version of open cv installed by default by apt-get does not include the SURF feature detection that tracking.py relies on. This will be fixed in upcoming revisions of OpenCV, but for now you'll need to use a prebuilt library supplied in the MagPi folder. It is called **cv2.so**. You'll need to copy it to two places in your python configuration:
+**Important** - The version of open cv installed by default by apt-get does not include the SURF feature detection that tracking.py relies on. This will be fixed in upcoming revisions of OpenCV, but for now you'll need to use a prebuilt library supplied in the MagPi folder. It is called **cv2.so**. You'll need to copy it into your python configuration:
 
-`/usr/lib/pymodules/python2.7` and
 `/usr/lib/pyshared/python2.7`
 
 The main robot control program **PiTeR.py**, will integrate these experimental programs and use their output to control PiTeR to autonomously find and visit each symbol in a trail. This will appear in GitHub as I complete the integration work ahead of the cub scout meeting in November.
