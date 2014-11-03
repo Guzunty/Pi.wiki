@@ -68,7 +68,7 @@ You'll need to do these steps if you want to run the most advanced program that 
 
 - Clone the prebuilt library files found at:
 
-`git clone https://github.com/Nolaan/libopencv_24`
+`git clone https://github.com/Nolaan/libopencv_24` (thanks to Raspberry Pi forum member Nolaan for this)
 - Create a new folder 'opencv' at /usr/local/lib
 
 `sudo mkdir /usr/local/lib/opencv`
