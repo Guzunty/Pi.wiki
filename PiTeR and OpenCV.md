@@ -53,6 +53,8 @@ If everything worked perfectly, the transformed rectangle shown in blue should l
 
 `/usr/lib/pyshared/python2.7`
 
+Note that this changes the version of OpenCV that python uses. You may wish to copy aside the previous cv2.so library file so that you can reinstate it later if you wish.
+
 The main robot control program **PiTeR.py**, will integrate these experimental programs and use their output to control PiTeR to autonomously find and visit each symbol in a trail. This will appear in GitHub as I complete the integration work ahead of the cub scout meeting in November.
 
 Once that is complete, I hope to post some pictures here, so watch this space!
