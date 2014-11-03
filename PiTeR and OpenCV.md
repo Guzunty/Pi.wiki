@@ -1,6 +1,6 @@
 [[PiTeR Home|Say Hello to PiTeR]]
 
-PiTeR uses OpenCV for his vision system. OpenCV is a really powerful library of computer vision utilities which can run on Linux, Windows and Mac OSX. You can use OpenCV to make your robot do all kinds of extra-ordinary things. Find out much more about OpenCV [here](http://docs.opencv.org/index.html). Many of the examples found here were based on tutorials found on this site under the OpenCV Tutorials link.
+PiTeR uses OpenCV for his vision system. OpenCV is a really powerful library of computer vision utilities which can run on Linux, Windows and Mac OSX. You can use OpenCV to make your robot do all kinds of extra-ordinary things. Find out much more about OpenCV [here](http://docs.opencv.org/index.html). Many of the examples found here were based on tutorials found on this site under the OpenCV Tutorials link. Much kudos and thanks to the wonderful people at OpenCV who put these tutorials together.
 
 To use OpenCV on your Raspberry Pi, you need to install the packages python-opencv and uv4l.
 
@@ -18,7 +18,7 @@ sudo apt-get install python-opencv
 
 The python programs which test PiTeRs visual system are found [here](https://github.com/Guzunty/Pi/tree/master/src/gz_piter/MagPi) in the repository. You don’t need a robot to try these programs for yourself, you just need a Pi camera or webcam.
 
-What follows here are some notes that relate the programs themselves to an OpenCV article published in the MagPi magazine issue 26, November 2014.
+What follows here are some notes that relate the programs themselves to an OpenCV article published in the MagPi magazine issue 26, November 2014. They all require X to be running. All these programs can be exited by pressing escape while one of the output windows is focused.
 
 **imageCap.py** - This program covers the first three steps covered in the article:
 
@@ -83,5 +83,8 @@ You'll need to do these steps if you want to run the most advanced program that 
 `sudo cp MagPi/cv2.so /usr/lib/pyshared/python2.7`
 
 Note that this last step changes the version of OpenCV that python uses. You may wish to copy aside the previous cv2.so library file so that you can reinstate it later if you wish.
+
+**Upgrade to OpenCV 2.4.10**
+After upgrading to OpenCV 2.4.9, you may notice that some of the example programs are a little slow and 'laggy'. This seems to be resolved in release 2.4.10. However, to upgrade to that, you'll need to compile it yourself. You can find instructions for doing this on the OpenCV website. Be warned, this takes about 10 hours on the Raspberry Pi. Don't forget to enable build and install of the Python driver. Have fun experimenting.
 
 [[PiTeR Home|Say Hello to PiTeR]]
