@@ -36,9 +36,9 @@ This program opens other windows, one shows the original view, another shows the
 
 [[/Images/colour-ranged.png|width=375px]][[/Images/colour-thresholded.png|width=375px]]
 
- Note that the objective here is to locate a patch in the image, the mask does not have to be perfect. We're going to use this patch to crop the image further on down, and the symbol recognition will be done on the cropped part of the original image, so no detail will be lost.
+ Note that the objective here is to locate a patch in the image, the mask does not have to be perfect. We're going to use this patch to crop the image further on down, and the symbol recognition will be done on the cropped part of the original image, so no detail will be lost. Note that when you exit colour.py, it prints the current settings of the high and low range values. This allows you to copy them from the terminal and paste them into the appropriate place in the following two programs. This makes it easy to customise patch.py and tracking.py for your local lighting environment. You really have to do this to get any kind of good results from the patch and tracking scripts.
 
-**patch.py** - This program incorporates more of the concepts discussed in the article. It takes a set of fixed colour range values and outputs the image captured by the camera. If it finds a patch of colour which passes the filter (as illustrated by colour.py above), it uses the findContours and boundingRect functions discussed in the article to draw a green rectangle around the relevant area in the output image.
+**patch.py** - This program incorporates more of the concepts discussed in the article. It takes a set of fixed colour range values and outputs the image captured by the camera. If it finds a patch of colour which passes the filter (as provided by colour.py above), it uses the findContours and boundingRect functions discussed in the article to draw a green rectangle around the relevant area in the output image.
 
 [[/Images/patch.png|width=500px]]
  
