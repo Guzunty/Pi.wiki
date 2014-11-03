@@ -2,13 +2,11 @@
 
 PiTeR uses OpenCV for his vision system. OpenCV is a really powerful library of computer vision utilities which can run on Linux, Windows and Mac OSX. You can use OpenCV to make your robot do all kinds of extra-ordinary things. Find out much more about OpenCV [here](http://docs.opencv.org/index.html). Many of the examples found here were based on tutorials found on this site under the OpenCV Tutorials link. Much kudos and thanks to the wonderful people at OpenCV who put these tutorials together.
 
-To use OpenCV on your Raspberry Pi, you need to install the packages python-opencv and uv4l.
-
 Video for Linux (v4l) enables easy access to the Raspberry Pi camera. If you do a websearch, you will find other ways to access the camera from OpenCV, including some which have been highlighted on the Raspberry Pi Foundation blog. However in my opinion, using v4l is by far the easiest way to get going. v4l2 is installed by default in the latest raspbian release, but you must start the driver like this:
 
 `sudo modprobe bcm2385-v4l2`
 
-OpenCV itself can be installed using apt:
+To use OpenCV on your Raspberry Pi, you need to install the package python-opencv. This can be installed using apt:
 
 ```
 sudo apt-get update 
