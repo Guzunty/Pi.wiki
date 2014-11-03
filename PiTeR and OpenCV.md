@@ -10,11 +10,14 @@ sudo apt-get upgrade
 sudo apt-get install python-opencv
 ```
 
-Obviously for live vision experiments, OpenCV needs to grab images from your camera. Video for Linux (v4l) enables easy access to the Raspberry Pi camera. If you do a websearch, you will find other ways to access the camera from OpenCV, including some which have been highlighted on the Raspberry Pi Foundation blog. However in my opinion, using v4l is by far the easiest way to get going. v4l2 is installed by default in the latest raspbian release, but you must start the driver like this:
+Obviously for live vision experiments, OpenCV needs to grab images from your camera. Video for Linux (v4l) enables easy access to the Raspberry Pi camera. If you do a websearch, you will find other ways to access the camera from OpenCV, including some which have been highlighted on the Raspberry Pi Foundation blog. However in my opinion, using v4l is by far the easiest way to get going. v4l2 is installed by default in the latest Raspberry Pi firmware release, but you must start the driver like this:
 
 `sudo modprobe bcm2385-v4l2`
 
- 
+If you get a 'FATAL: Module not found.' response, You may need to update your firmware first to get the module installed:
+
+'sudo rpi-update'
+
 The python programs which test PiTeRs visual system are found [here](https://github.com/Guzunty/Pi/tree/master/src/gz_piter/MagPi) in the repository. You don’t need a robot to try these programs for yourself, you just need a Pi camera or webcam.
 
 What follows here are some notes that relate the programs themselves to an OpenCV article published in the MagPi magazine issue 26, November 2014. They all require X to be running. All these programs can be exited by pressing escape while one of the output windows is focused.
