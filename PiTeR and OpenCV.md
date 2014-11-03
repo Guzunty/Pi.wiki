@@ -52,9 +52,9 @@ If everything worked perfectly, the transformed rectangle shown in blue should l
 
 **Important** - Unfortunately, the version of openCV installed by default by apt-get does not include the SURF feature detection that tracking.py relies on. This will be fixed in upcoming revisions of OpenCV, but for now you'll need to manually upgrade to OpenCV 2.4.9 if you wish to run the tracking.py. See the section below called **Upgrade to OpenCV 2.4.9** for the required steps.
 
-The main robot control program **PiTeR.py**, will integrate these experimental programs and use their output to control PiTeR to autonomously find and visit each symbol in a trail. This will appear in GitHub as I complete the integration work ahead of the cub scout meeting in November.
+The main robot control program **PiTeR.py**, integrates these experimental programs and uses their output to control PiTeR to autonomously find and visit each symbol in a trail. Have a look at symbolFinder.py and symbolIdentifier.py in the gz_piter/Python folder to see how this is done.
 
-Once that is complete, I hope to post some pictures here, so watch this space!
+The next event is the cub scout meeting in November. Once that is complete, I hope to post some pictures here, so watch this space!
 
 Wish me luck! :-)
 
