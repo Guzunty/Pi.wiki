@@ -57,6 +57,8 @@ Once that is complete, I hope to post some pictures here, so watch this space!
 
 Wish me luck! :-)
 
+
+[[PiTeR Home|Say Hello to PiTeR]]
 ***
 
 **Upgrade to OpenCV 2.4.9**
@@ -85,6 +87,5 @@ You'll need to do these steps if you want to run the most advanced program that 
 Note that this last step changes the version of OpenCV that python uses. You may wish to copy aside the previous cv2.so library file so that you can reinstate it later if you wish.
 
 **Upgrade to OpenCV 2.4.10**
-After upgrading to OpenCV 2.4.9, you may notice that some of the example programs are a little slow and 'laggy'. This seems to be resolved in release 2.4.10. However, to upgrade to that, you'll need to compile it yourself. You can find instructions for doing this on the OpenCV website. Be warned, this takes about 10 hours on the Raspberry Pi. Don't forget to enable build and install of the Python driver. Have fun experimenting.
 
-[[PiTeR Home|Say Hello to PiTeR]]
+After upgrading to OpenCV 2.4.9, you may notice that some of the example programs are a little slow and 'laggy'. This seems to be resolved in release 2.4.10. However, to upgrade to that, you'll need to compile it yourself. You can find instructions for doing this on the OpenCV website. Be warned, this takes about 10 hours on the Raspberry Pi. Don't forget to enable build and install of the Python driver. Have fun experimenting.
