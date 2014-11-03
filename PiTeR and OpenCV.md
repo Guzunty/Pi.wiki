@@ -49,16 +49,39 @@ This program opens other windows, one shows the original view, another shows the
 
 If everything worked perfectly, the transformed rectangle shown in blue should look as if it lies right on top of the symbol in the camera image, even if the symbol appears at an angle to the camera. It doesn’t always get it perfectly right, but it does so often enough to be impressive in my opinion. Try it! If you have trouble, try stronger lighting. Don't forget though that if you change the lighting, you will likely need to retune the HSV parameters.
 
-**Important** - The version of open cv installed by default by apt-get does not include the SURF feature detection that tracking.py relies on. This will be fixed in upcoming revisions of OpenCV, but for now you'll need to use a prebuilt library supplied in the MagPi folder. It is called **cv2.so**. You'll need to copy it into your python configuration:
-
-`/usr/lib/pyshared/python2.7`
-
-Note that this changes the version of OpenCV that python uses. You may wish to copy aside the previous cv2.so library file so that you can reinstate it later if you wish.
+**Important** - Unfortunately, the version of openCV installed by default by apt-get does not include the SURF feature detection that tracking.py relies on. This will be fixed in upcoming revisions of OpenCV, but for now you'll need to manually upgrade to OpenCV 2.4.9 if you wish to run the tracking.py. See the section below called **Upgrade to OpenCV 2.4.9** for the required steps.
 
 The main robot control program **PiTeR.py**, will integrate these experimental programs and use their output to control PiTeR to autonomously find and visit each symbol in a trail. This will appear in GitHub as I complete the integration work ahead of the cub scout meeting in November.
 
 Once that is complete, I hope to post some pictures here, so watch this space!
 
 Wish me luck! :-)
+
+***
+
+**Upgrade to OpenCV 2.4.9**
+
+You'll need to do these steps if you want to run the most advanced program that does the symbol recognition.
+
+- Clone the prebuilt library files found at:
+
+`git clone https://github.com/Nolaan/libopencv_24`
+- Create a new folder 'opencv' at /usr/local/lib
+
+`sudo mkdir /usr/local/lib/opencv`
+- Copy the cloned files libopencv_*.* to this new folder
+
+`sudo cp libopencv_24/libopencv_* /usr/local/lib/opencv`
+- Add the new libraries to the dynamic linker path:
+
+`export LD_LIBRARY_PATH=/usr/local/lib/opencv` (or add the path to this variable if it is already set)
+- Install new dependency libavformat
+
+`sudo apt-get install libavformat53`
+- Copy prebuilt python library into python configuration
+
+`sudo cp MagPi/cv2.so /usr/lib/pyshared/python2.7`
+
+Note that this last step changes the version of OpenCV that python uses. You may wish to copy aside the previous cv2.so library file so that you can reinstate it later if you wish.
 
 [[PiTeR Home|Say Hello to PiTeR]]
