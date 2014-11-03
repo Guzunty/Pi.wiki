@@ -54,7 +54,7 @@ If everything worked perfectly, the transformed rectangle shown in blue should l
 
 The main robot control program **PiTeR.py**, integrates these experimental programs and uses their output to control PiTeR to autonomously find and visit each symbol in a trail. Have a look at **symbolFinder.py** and **symbolIdentifier.py** in the gz_piter/Python folder to see how this is done.
 
-The next event is the cub scout meeting in November. Once that is complete, I hope to post some pictures here, so watch this space!
+The next event is the cub scout meeting in December. Once that is complete, I hope to post some pictures here, so watch this space!
 
 Wish me luck! :-)
 
