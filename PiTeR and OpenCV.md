@@ -16,7 +16,7 @@ Obviously for live vision experiments, OpenCV needs to grab images from your cam
 
 If you get a 'FATAL: Module not found.' response, You may need to update your firmware first to get the module installed:
 
-'sudo rpi-update'
+`sudo rpi-update`
 
 The python programs which test PiTeRs visual system are found [here](https://github.com/Guzunty/Pi/tree/master/src/gz_piter/MagPi) in the repository. You don’t need a robot to try these programs for yourself, you just need a Pi camera or webcam.
 
