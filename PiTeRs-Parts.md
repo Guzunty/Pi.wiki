@@ -1,3 +1,5 @@
+[[Piter Home|Say Hello to PiTeR]]
+
 Working from the head down, here is a list of PiTeRs parts and where I got them:
 
 - **Ultrasound sensor** HC-SR04, lots of suppliers for this on eBay. I tried an infra-red distance sensor but it didn't work as well in my opinion. IR sensors also get blinded by sunlight.
@@ -22,3 +24,5 @@ Working from the head down, here is a list of PiTeRs parts and where I got them:
 - **Interconnects** These are either breadboard jumper wires both male and female or purpose built wiring harnesses. These are all based on 2.54mm spaced headers male or female as required. I strongly recommend using heat shrink tubing. If you don't, you'll be forever debugging and repairing broken joints.
 
 Whew! Well I think that's about it. Let me know if you need more detail on any parts of the above.
+
+[[Piter Home|Say Hello to PiTeR]]
