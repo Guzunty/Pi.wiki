@@ -1,4 +1,4 @@
-[[Piter Home|Say Hello to PiTeR]]
+[[PiTeR Home|Say Hello to PiTeR]]
 
 Working from the head down, here is a list of PiTeRs parts and where I got them:
 
@@ -26,4 +26,4 @@ Working from the head down, here is a list of PiTeRs parts and where I got them:
 
 Whew! Well I think that's about it. Let me know if you need more detail on any parts of the above.
 
-[[Piter Home|Say Hello to PiTeR]]
+[[PiTeR Home|Say Hello to PiTeR]]
