@@ -3,7 +3,7 @@
 Working from the head down, here is a list of PiTeRs parts and where I got them:
 
 - **Ultrasound sensor** HC-SR04, lots of suppliers for this on eBay. I tried an infra-red distance sensor but it didn't work as well in my opinion. IR sensors also get blinded by sunlight.
-- **Superbright LED's** These are Luxeon Star clones, 3 watt LEDs. I found mine on DealXtreme, but eBay also has them listed. My ones had the anode and cathode markings reversed.
+- **Superbright LED's** These are Luxeon Star clones, 3 watt RGB LEDs. I found mine on DealXtreme, but eBay also has them listed. My ones had the anode and cathode markings reversed.
 - **Raspberry Pi camera** A Pi NoIR would also work and you could substitute the LEDs above with IR LEDs if you wanted to build a 'stealth' avatar robot that could see and manoeuvre in the dark.
 - **Servos** I just used what I had in my bits box, one is a Cirrus the other is a Futaba. Any RC servos will do, though I find they vary greatly in how they respond to the PWM signal. All this means is you have to tweak the software to set centre points and full range limits. The pan servo is let into the top deck. It rotates the tilt servo, which in turn has the head mounted on it.
 - **PiTeRs head** is made of a old used kitchen cutting board. The nylon is easy to cut and bonds well with hot glue.
