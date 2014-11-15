@@ -20,7 +20,7 @@ If you get a 'FATAL: Module not found.' response, You may need to update your fi
 
 The python programs which test PiTeRs visual system are found [here](https://github.com/Guzunty/Pi/tree/master/src/gz_piter/MagPi) in the repository. You don’t need a robot to try these programs for yourself, you just need a Pi camera or webcam. Note that I have so far been unable to get a Pi NoIR camera to work. In theory only the colour balance should be affected, but even with the colour range optimised, the tracking script does not work properly with the NoIR camera. I will continue to experiment with this and report back if I find anything.
 
-What follows here are some notes that relate the programs themselves to an OpenCV article published in the MagPi magazine issue 26, November 2014. They all require X to be running. All these programs can be exited by pressing escape while one of the output windows is focused.
+What follows here are some notes that relate the programs themselves to an OpenCV article published in the MagPi magazine issue 28, November 2014. They all require X to be running. All these programs can be exited by pressing escape while one of the output windows is focused.
 
 **imageCap.py** - This program covers the first three steps covered in the article:
 
