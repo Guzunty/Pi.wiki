@@ -18,7 +18,7 @@ If you get a 'FATAL: Module not found.' response, You may need to update your fi
 
 `sudo rpi-update`
 
-The python programs which test PiTeRs visual system are found [here](https://github.com/Guzunty/Pi/tree/master/src/gz_piter/MagPi) in the repository. You don’t need a robot to try these programs for yourself, you just need a Pi camera or webcam.
+The python programs which test PiTeRs visual system are found [here](https://github.com/Guzunty/Pi/tree/master/src/gz_piter/MagPi) in the repository. You don’t need a robot to try these programs for yourself, you just need a Pi camera or webcam. Note that I have so far been unable to get a Pi NoIR camera to work. In theory only the colour balance should be affected, but even with the colour range optimised, the tracking script does not work properly with the NoIR camera. I will continue to experiment with this and report back if I find anything.
 
 What follows here are some notes that relate the programs themselves to an OpenCV article published in the MagPi magazine issue 26, November 2014. They all require X to be running. All these programs can be exited by pressing escape while one of the output windows is focused.
 
@@ -92,4 +92,4 @@ Note that this last step changes the version of OpenCV that python uses. You may
 
 **Upgrade to OpenCV 2.4.10**
 
-After upgrading to OpenCV 2.4.9, you may notice that some of the example programs are a little slow and 'laggy'. This seems to be resolved in release 2.4.10. However, to upgrade to that, you'll need to compile it yourself. You can find instructions for doing this on the OpenCV website. Be warned, this takes about 10 hours on the Raspberry Pi. Don't forget to enable build and install of the Python driver. Have fun experimenting.
+After upgrading to OpenCV 2.4.9, you may notice that some of the example programs are a little slow and 'laggy'. The performance issue is largely on the output side and is made worse in 2.4.9 because setting the property which sets a smaller image to capture does not work in 2.4.9. This does not seem to be resolved in release 2.4.10 either. We may have to wait for OpenCV 3.0.
