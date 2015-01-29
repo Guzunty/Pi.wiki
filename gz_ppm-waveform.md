@@ -10,4 +10,4 @@ To measure the pulse width and detect the inter frame pulse, a clock is needed. 
 
 [[https://github.com/Guzunty/Pi/raw/master/src/gz_ppm/ppm_wave_la.png|width=1200px]]
 
-This image shows the actual modulated outputs captured on a logic analyser. The actual hardware used to capture this image was A Turnigy 9XR Pro transmitter with an FrSky DJT module and a D4R-II receiver.
+This image shows the actual modulated outputs captured on a logic analyser. The actual hardware used to capture this image was a Turnigy 9XR Pro transmitter with an FrSky DJT module and a D4R-II receiver.
