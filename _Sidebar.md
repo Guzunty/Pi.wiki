@@ -11,5 +11,6 @@
 * [[Test core|gz_test waveform]]
 * [[Arduino interface|gz_arduino waveform]]
 * [[LCD Driver|gz_lcd_driver waveform]]
+* [[PPM Decoderer|gz_ppm waveform]]
 
 [[more info...|Available cores]]
