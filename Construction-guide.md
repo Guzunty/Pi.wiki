@@ -59,7 +59,7 @@ Kit purchasers, please note that the 100 nF capacitors supplied are different th
 ![](./Images/Build steps/Step 10 - Add jumpers.JPG)
 
 * Repeat the resistance readings and if they still all look good, continue to the next step.
-* If any of the readings differ from the above, **do not** connect it to your Raspberry Pi. It might damage it. Instead, repeat your visual inspection of both sides of the PCB with even more care.
+* If any of the readings differ from the above, **do not** connect it to your Raspberry Pi. It might damage it. Instead, repeat your visual inspection of both sides of the PCB with even more care. There is a troubleshooting page [[here|Troubleshooting]].
 
 #Plug in and continue the checks
 * Plug the Guzunty onto the GPIO connector on your Raspberry Pi.
