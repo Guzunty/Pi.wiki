@@ -11,3 +11,5 @@ Guzunty will work with the new Raspberry Pi 2.
 Thank you in advance for your patience.
 
 The Guzunty team
+
+[[<< Back|Home]]
