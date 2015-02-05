@@ -12,4 +12,4 @@ Thank you in advance for your patience.
 
 The Guzunty team
 
-[[<< Back|Home]]
+[[Back|Home]]
