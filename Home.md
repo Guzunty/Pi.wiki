@@ -1,6 +1,6 @@
 **Welcome to the Guzunty Pi Github Community**
 
-[[Support for Raspberry Pi 2|Support for Raspberry Pi 2]]
+[[NEWS! Support for Raspberry Pi 2|Support for Raspberry Pi 2]]
 
 [[Get yourself a kit here!|Buy a Guzunty]]
 
