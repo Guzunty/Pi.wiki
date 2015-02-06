@@ -10,7 +10,7 @@ Guzunty will work with the new Raspberry Pi 2.
 
 Thank you in advance for your patience.
 
-**UPDATE** There is now a Github issue and a branch tracking this work. The issue number is #32 and the branch is "issue32". If you just can't wait, you can switch to this branch and pull the changes to your local Guzunty working folder. Then go to src/gz_load and type "make". This build should work with all Raspberry Pis, old and new. Please let us know if it does not by raising an issue. This version of the software works around the timer issue (1) above by not delaying when toggling the JTAG TCK signal. This makes the load faster on Pi2s, but we don't yet know how stable this will be.
+**UPDATE** There is now a Github issue and a branch tracking this work. The issue number is #32 and the branch is "issue32". If you just can't wait, you can switch to this branch and pull the changes to your local Guzunty working folder. Then go to src/gz_load and type "make". This build should work with all Raspberry Pis, old and new. Please let us know if it does not by adding a comment to issue #32. This version of the software works around the timer issue (1) above by not delaying when toggling the JTAG TCK signal. This makes the load faster on Pi2s, but we don't yet know how stable this will be.
 
 The Guzunty team
 
