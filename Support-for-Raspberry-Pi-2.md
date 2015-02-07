@@ -12,6 +12,8 @@ Thank you in advance for your patience.
 
 **UPDATE** There is now a Github issue and a branch tracking this work. The issue number is #32 and the branch is "issue32". If you just can't wait, you can switch to this branch and pull the changes to your local Guzunty working folder. Then go to src/gz_load and type "make". This build should work with all Raspberry Pis, old and new. Please let us know if it does not by adding a comment to issue #32. This version of the software works around the timer issue (1) above by not delaying when toggling the JTAG TCK signal. This makes the load faster on Pi2s, but we don't yet know how stable this will be.
 
+**UPDATE Feb 7th** Good progress has been made. The loader looks reliable and seems significantly faster on a Pi 2. Both clock and SPI interfaces in gzlib have been verified. We won't be posting further updates here, you can find out the state of progress by looking at issue #32.
+
 The Guzunty team
 
 [[Back|Home]]
