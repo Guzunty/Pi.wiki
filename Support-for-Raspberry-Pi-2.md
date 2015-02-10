@@ -14,6 +14,8 @@ Thank you in advance for your patience.
 
 **UPDATE Feb 7th** Good progress has been made. The loader looks reliable and seems significantly faster on a Pi 2. Both clock and SPI interfaces in gzlib have been verified. We won't be posting further updates here, you can find out the state of progress by looking at issue #32 (click on the exclamation in a circle icon above on the right hand side).
 
+**Update Feb 10th** Only specialised core testing is outstanding at this time, plus backward compatibility testing on older pre-B+ Pi's. An important thing to note is that SPI enabling is now changed in the new device tree based Raspbian. You now need to add "dtparam=spi=on" to your config.txt file in /boot to turn it on. We mention this because many Guzunty cores use SPI to exchange data with your Pi.
+ 
 The Guzunty team
 
 [[Back|Home]]
