@@ -4,7 +4,7 @@ Wow! After a hectic week testing our source and cores with every Pi we could lay
 
 The current master is now suitable for any Raspberry Pi, old or new. If you should find something that does not work, please raise an issue (Exclamation mark in a circle upper right here) and we'll be all over it.
 
-Note that we are not yet able to say that the lcd driver core is working. We have no reason to believe the display core will not work, the delay is because we need to perform major reconfiguration to get it to work with the new device tree based frame buffer driver. This work is being tracked under issue #36.
+Update: The lcd driver core is tested and working on Pi A+, B+ and Pi 2. We have no reason to believe the display core will not work on other Pi models, testing will be completed on these soon. This work is being tracked under issue #36.
 
 Enjoy your Guzunti and Pis of all vintages!
 
