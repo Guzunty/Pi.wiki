@@ -1,6 +1,6 @@
 WOW, thank you all for your support. I have been both surprised and thrilled by the interest in the Guzunty board. Just click on the appropriate link below to be taken to Paypal
 
-**LCD daughterboards:** Back in stock. Just order as a bare PCB below and **add a note** to your payment requesting an LCD daughterboard.
+**LCD daughterboards:** Just order as a bare PCB below and **add a note** to your payment requesting an LCD daughterboard.
 
 [Bare PCB UK Only GBP 3.20 incl. p&p](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=X7QH96GMJXBVE)  
 
