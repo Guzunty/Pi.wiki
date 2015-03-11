@@ -10,8 +10,9 @@ Update: The lcd driver core is tested and working on Pi A+, B+. We have no reaso
 
 - The Pi 2 SPI bus cannot be clocked as fast as the earlier models.
 - The Pi 2 seems to be more sensitive to marginal power supplies and voltage drops than other models when a screen is attached.
+- The display backlight is probably drawing more current than the Pi is specified for. You may want to insert an inline limiting resistor on the adapter board.
 
-Either or both observations may be specific to our own Pi 2 test model, so your mileage as they say, may vary. One symptom to watch out for is a coloured patch flashing on and off in one corner of the display. This indicates an under-voltage condition and you should look at getting a higher throughput supply.
+Either or both of the first two observations may be specific to our own Pi 2 test model, so your mileage as they say, may vary. One symptom to watch out for is a coloured patch flashing on and off in one corner of the display. This indicates an under-voltage condition and you should look at getting a higher throughput supply if you see it.
 
 Enjoy your Guzunti and Pis of all vintages!
 
