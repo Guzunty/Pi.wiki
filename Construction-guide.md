@@ -44,7 +44,7 @@ Kit purchasers, please note that the 100 nF capacitors supplied are different th
 
 #Check your work
 * Examine all solder joints for signs that you might have created a bridge between pads that were not meant to be connected. If you find one, use some solder braid to wick away the excess solder. Be sure to check the soldering on both sides of the PCB.
-* Use a multimeter on connector J3 to check the resistance between 3.3v and 5v. It should be open circuit (i.e. infinite resistance). A digital multimeter will likely show a single '1' digit or say something like 'open' if its a fancy one. An analog multimeter needle should not even twitch.
+* Use a multimeter on connector P3 to check the resistance between 3.3v and 5v. It should be open circuit (i.e. infinite resistance). A digital multimeter will likely show a single '1' digit or say something like 'open' if its a fancy one. An analog multimeter needle should not even twitch.
 * Check between Ground and 5v. This should also be open circuit.
 * Check between Ground and 3.3v. This should *not* be open circuit, but should show a very large value, upwards of 5 MegaOhm. If you hold the measurement for a while, you may see the reading increase.
 * The 5v trace passes close to pins 3 and 4 of J1, so check those too (pins 3 and 4 are one pair up from the bottom of J1). There should be open circuit between both of them and the 5v pin.
