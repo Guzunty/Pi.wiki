@@ -6,7 +6,12 @@ The current master is now suitable for any Raspberry Pi, old or new. If you shou
 
 Update: The lcd driver core is tested and working on Pi A+, B+. We have no reason to believe the display core will not work on other older Pi models, testing will be completed on these soon. This work is being tracked under issue #36.
 
-**IMPORTANT** When testing the LCD display on Pi 2 I noticed the Pi complaining about below nominal voltage, but the display was working as expected. A 2A power supply resolved the voltage warnings, but on reset the following day, the display stopped functioning on any Pi. It could be that the unit was failing anyway and I have ordered a new unit to establish if this was the case. It will take a few weeks for this to arrive, but in the meantime, you should proceed with extreme caution connecting the Sainsmart 320 x 240 display + daughter card to a Raspberry Pi 2. 
+**IMPORTANT** When testing the LCD display on Pi 2 we noticed some problems which at first we thought had caused one of our test screens to fail. We now know it is still working fine. The conclusions we reached after quite bit of testing and research were:
+
+- The Pi 2 SPI bus cannot be clocked as fast as the earlier models.
+- The Pi 2 seems to be more sensitive to marginal power supplies and voltage drops than other models when a screen is attached.
+
+Either or both observations may be specific to our own Pi 2 test model, so your mileage as they say, may vary. One symptom to watch out for is a coloured patch flashing on and off in one corner of the display. This indicates an under-voltage condition and you should look at getting a higher throughput supply.
 
 Enjoy your Guzunti and Pis of all vintages!
 
