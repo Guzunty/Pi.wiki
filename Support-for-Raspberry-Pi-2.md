@@ -8,7 +8,7 @@ Update: The lcd driver core is tested and working on Pi A+, B+. We have no reaso
 
 **IMPORTANT** When testing the LCD display on Pi 2 we noticed some problems which at first we thought had caused one of our test screens to fail. We now know it is still working fine. The conclusions we reached after quite bit of testing and research were:
 
-- The Pi 2 SPI bus cannot be clocked as fast as the earlier models.
+- The Pi 2 SPI bus cannot be clocked as fast as the earlier models, though it still exceeds its specified performance.
 - The Pi 2 seems to be more sensitive to marginal power supplies and voltage drops than other models when a screen is attached.
 - The display backlight may be drawing more current than the Pi is specified for. You may want to insert an inline limiting resistor on the adapter board.
 
