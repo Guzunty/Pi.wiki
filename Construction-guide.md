@@ -81,7 +81,7 @@ You'll be using the following files and utilities:
 #Program and test
 * The CPLD is blank, so you must first program it.
 * `sudo gz_load gz_test.xsvf`
-* Wait for the loader to complete (about 45 seconds). If you see a message like 'TDO mismatch and retries exceeded', you probably forgot to install the programming jumpers. Otherwise the loader should report 'SUCCESS'. If it reports a failure, try disabling the Device Tree support (sudo raspi-config > Advanced Options > Device Tree Support > No), reboot and try again.
+* Wait for the loader to complete (about 45 seconds). If you see a message like 'TDO mismatch and retries exceeded', you probably forgot to install the programming jumpers. Otherwise the loader should report 'SUCCESS'. If the loader reported a failure and the jumpers are correct, try disabling Device Tree support (sudo raspi-config > Advanced Options > Device Tree Support > No), reboot and try again.
 * Now run the tester which simply turns on the hardware clock on GPIO4.
 * `sudo ./gz_test`
 * Check the outputs on the header pins. The pins will alternate between 0v and 3.3v. If you are using a multimeter to do this, please look at the third to last bullet point below.
