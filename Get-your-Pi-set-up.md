@@ -12,7 +12,7 @@ This looks like a lot, but it doesn't take long. Please note that these directio
 # Download and install the bcm2835 library
 Download the bcm2835 library from http://www.open.com.au/mikem/bcm2835/bcm2835-1.17.tar.gz
 * `gunzip bcm2835-1.17.tar.gz`
-* `tar -xvf bcm2835-1.17.tar`
+* `tar -xvf bcm2835-1.17.tar.gz`
 * `cd bcm2835-1.17`
 * `./configure`
 * `make`
