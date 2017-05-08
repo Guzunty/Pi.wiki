@@ -1,15 +1,13 @@
-WOW, thank you all for your support. I have been both surprised and thrilled by the interest in the Guzunty board. Just click on the appropriate link below to be taken to Paypal
+WOW, thank you all for your support. I have been both surprised and thrilled by the interest in the Guzunty board.
 
--**NORTH AMERICAN BUYERS** Mark MacMillan has kindly volunteered to distribute Guzunty in the USA. You can therefore get a Guzunty from him at a much lower postage cost. Please see his eBay listing [here](http://www.ebay.com/dsc/i.html?_sacat=0&LH_TitleDesc=1&_udlo=&_udhi=&_ftrt=901&_ftrv=1&_sabdlo=&_sabdhi=&_samilow=&_samihi=&_sadis=10&_fpos=&_fsct=&LH_SALE_CURRENCY=0&_fss=1&_fsradio=%26LH_SpecificSeller%3D1&_saslop=1&_sasl=cabin-globa&_sop=12&_dmd=1&_ipg=50&_nkw=Guzunty&_in_kw=1&_ex_kw=). Canadian purchasers can also buy from Mark through eBay.
+However, I’m sorry to say that I have been forced to suspend sales of Guzunty kits because of a shortage of the CPLD part that forms the heart of the Guzunty.
 
-**LCD daughterboards:** Just order as a bare PCB below and **add a note** to your payment requesting an LCD daughterboard.
+When Xilinx announced the discontinuation of the PLC44 variant of the XC9572XL two years ago, we knew the clock would be ticking. I am now unable to locate any reliable parts at anything close to its previous price.
 
-[Bare PCB UK Only GBP 3.20 incl. p&p](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=X7QH96GMJXBVE)  
+I will continue to search for a source of parts, but this is likely the end of the design in its current form.
 
-[Complete Kit UK Only GBP 10.00 + GBP 2.20 p&p](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=3A2UUXGP9SRWJ)  
+I do have an alternative design using the surface mount variant of the XC9572XL which will likely be around for the foreseeable future. However, surface mount soldering requires a steady hand that may put a lot of people off.
 
-[Bare PCB Worldwide GBP 2.60 + GBP 3.30 p&p (total about $8.85 US)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=QTHB2C4CMDETY)
+If you are disappointed that the Guzunty is unavailable and would like to see a surface mount variant, please let me know by adding a comment to issue #50 here on the Guzunty GitHub site.
 
-[Complete Kit Worldwide GBP 10.00 + GBP 6.00 p&p (total about $24.50 US)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=5KG8NXBREADG4)
-
-Sorry about the high cost of shipping to overseas destinations. I have broken out the mailing cost so that you can see where your money went. I am working to reduce mailing costs to some parts of the world, please stay tuned.
+Many, many thanks to the many, many people who supported the Guzunty over the years.
